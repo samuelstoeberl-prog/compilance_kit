@@ -1,0 +1,512 @@
+## Datenqualität
+
+Pflichten: 445 · Förderungen: 364 · ungeprüft: 0 · offene Änderungshinweise: 228 · Fehler: 0 · Warnungen: 504
+
+<details><summary>Warnungen</summary>
+
+- Pflicht cookie-consent: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht gewerbesteuer-erklaerung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht jahresabschluss-offenlegung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht elektronische-rechnung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht arbeitsschutz-unterweisung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht dsgvo-datenschutzbeauftragter: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht verpackungsgesetz: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht barrierefreiheit-kundenverkehr: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht abluft-kuechenabzug: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht kassenbon-belegpflicht: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht friseur-hygienevorschriften: Quelle nicht als amtlich bekannt (www.zentralverband-friseure.de)
+- Pflicht friseur-hygienevorschriften: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht sprinkleranlage-pruefung: Quelle nicht als amtlich bekannt (www.vds.de)
+- Pflicht sprinkleranlage-pruefung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht rlt-lueftungsanlage-wartung: Quelle nicht als amtlich bekannt (www.vdi.de)
+- Pflicht leuchtreklame-baugenehmigung: Quelle nicht als amtlich bekannt (www.bauordnungen.de)
+- Pflicht leuchtreklame-baugenehmigung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht nutzungsaenderung-baugenehmigung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht kfz-werkstatt-zulassung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht steuerberaterpflichten: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht rechtsanwalt-berufspflichten: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht architekt-berufspflichten: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-nis-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-bbig: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bgb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-e-rechnung: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-ets-behg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-energieaudit-edl-g: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-smart-meter-msbg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-verpackg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tse-pflicht: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gastro-mwst-7: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-kschg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbzg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbzg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-burlg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-efzg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-nachwg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-agg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tzbfg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tzbfg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-muschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-beeg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-pflegezg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-jarbschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aueg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aentg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betravg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-ix: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-ix-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hag: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbnerfg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-zpo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-nachwg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-beschv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-zpo-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betrvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betrvg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betrvg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ebrg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sebg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-ix-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-asig: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-vii: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbstaettv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betrsichv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-biostoffv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-laermvibrationsarbschv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-psa-bv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-baustellv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dguv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dguv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-arbstaettv-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-arbmedvv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-strlschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gefstoffv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-muschg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-iv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ksvg: Quelle nicht als amtlich bekannt (ksvg.de)
+- Pflicht reg-ksvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ksvg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-iv-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-iv-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-iv-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-vii-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-vii-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-iii: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betravg-2: Quelle nicht als amtlich bekannt (psvag.de)
+- Pflicht reg-betravg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-betravg-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-deuev: Beschreibung wiederholt nur den Titel
+- Pflicht reg-deuev: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-iv-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-brtv: Quelle nicht als amtlich bekannt (soka-bau.de)
+- Pflicht reg-brtv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-brtv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-iii-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-iv-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hgb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hgb-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hgb-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ustg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ao: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gobd: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gobd: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ao-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewstg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-kstg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ao-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-minstg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-minstg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-hgb-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-psttg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-uzk: Beschreibung wiederholt nur den Titel
+- Pflicht reg-uzk: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ustg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg-4: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-estg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-publg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-erbstg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-bdsg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-28: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-28: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-art-33-34: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-33-34: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-art-35: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-35: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ttdsg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bdsg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-44-49: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-44-49: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-nis: Beschreibung wiederholt nur den Titel
+- Pflicht reg-nis: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-3: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-4: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-kritis-dachg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-kritis-dachg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-bsig: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bsig: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-5: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-urhg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-urhg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-6: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-6: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-7: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-7: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tmg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-netzdg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-pangv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bgb-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bgb-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-prodhaftg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-8: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-8: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-uwg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-rl: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-rl: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-uwg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vsbg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-9: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-9: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-rl-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-rl-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-10: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-10: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-11: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-11: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-12: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-12: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-rl: Beschreibung wiederholt nur den Titel
+- Pflicht reg-rl: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-behg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-13: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-13: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-edl-g: Beschreibung wiederholt nur den Titel
+- Pflicht reg-edl-g: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-krwg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-elektrog: Beschreibung wiederholt nur den Titel
+- Pflicht reg-battg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-14: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-14: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-15: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-15: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gefstoffv-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-16: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-16: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-whg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bimschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-geg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bbodschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-nachwv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-17: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-17: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sprengg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-pflschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bimschg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-altfahrzeugv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-altfahrzeugv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eeg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-kwkg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-mastrv: Quelle nicht als amtlich bekannt (marktstammdatenregister.de)
+- Pflicht reg-mastrv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-mastrv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-msbg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-msbg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-envkv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-kav: Beschreibung wiederholt nur den Titel
+- Pflicht reg-enwg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-avbfernwaermev: Beschreibung wiederholt nur den Titel
+- Pflicht reg-avbfernwaermev: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-kwg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-wphg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vag: Beschreibung wiederholt nur den Titel
+- Pflicht reg-zag: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-18: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-vo-18: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-18: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-19: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-19: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gwg-2: Quelle nicht als amtlich bekannt (transparenzregister.de)
+- Pflicht reg-gwg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gwg-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-20: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-20: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-mar: Beschreibung wiederholt nur den Titel
+- Pflicht reg-mar: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-wphg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-21: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-21: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-kagb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-22: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-vo-22: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-22: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-bgb-4: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-bgb-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-zag-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-boershg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-23: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-23: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-stgb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-awg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dual-use-vo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dual-use-vo: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-krwaffkontrg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gwb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-stgb-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vob-b: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vob-b: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gewo-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo-6: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hwo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-hwo-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ihkg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gwb-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gwb-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-inso: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gmbhg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gmbhg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aktg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dcgk: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aktg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-markeng: Beschreibung wiederholt nur den Titel
+- Pflicht reg-patg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-designg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-stberg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-pflvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tkg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-amg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-24: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-24: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ifsg: branchenspezifische Kategorie "Gesundheit" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-ifsg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-apog: Beschreibung wiederholt nur den Titel
+- Pflicht reg-baeo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-v: branchenspezifische Kategorie "Gesundheit" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-sgb-v: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-xi: Beschreibung wiederholt nur den Titel
+- Pflicht reg-heimgesetze: Beschreibung wiederholt nur den Titel
+- Pflicht reg-heimgesetze: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-rilibaek: Quelle nicht als amtlich bekannt (bundesaerztekammer.de)
+- Pflicht reg-rilibaek: Beschreibung wiederholt nur den Titel
+- Pflicht reg-rilibaek: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-vo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bkrfqg: branchenspezifische Kategorie "Transport" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-bkrfqg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ggvseb: branchenspezifische Kategorie "Transport" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-ggvseb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-guekg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-pbefg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bfstrmg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-luftvg: branchenspezifische Kategorie "Transport" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-luftvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-binschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aeg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vo-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-25: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-25: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-lfgb: branchenspezifische Kategorie "Lebensmittelrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-lfgb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-26: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-26: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-vo-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vo-3: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-27: branchenspezifische Kategorie "Lebensmittelrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-vo-27: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-27: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tabakerzg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tabakerzg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-baugb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-baugb: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-weg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-mabv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-schwarzarbg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-schwarzarbg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gefstoffv-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aentg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-28: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-28: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tierschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tiergesg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bwaldg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-duengeg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-29: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-29: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gastg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gastg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ustg-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg-5: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-aentg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gewo-7: Beschreibung wiederholt nur den Titel
+- Pflicht reg-juschg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-30: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-vo-30: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-30: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-1: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-1: Beschreibung wiederholt nur den Titel
+- Pflicht reg-1: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-emvg: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-emvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-fuag: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-fuag: Beschreibung wiederholt nur den Titel
+- Pflicht reg-fuag: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-14: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-14: Beschreibung wiederholt nur den Titel
+- Pflicht reg-14: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-rl-3: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-rl-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-rl-3: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-spielzv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-spielzv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-eu-vo-31: branchenspezifische Kategorie "Produktrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-eu-vo-31: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eu-vo-31: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-brao: Beschreibung wiederholt nur den Titel
+- Pflicht reg-bnoto: Beschreibung wiederholt nur den Titel
+- Pflicht reg-wpo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-stberg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-archg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-archg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-apoapprobo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-apoapprobo: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gewo-8: Beschreibung wiederholt nur den Titel
+- Pflicht reg-iso: branchenspezifische Kategorie "Berufsrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-iso: Quelle nicht als amtlich bekannt (dakks.de)
+- Pflicht reg-iso: Beschreibung wiederholt nur den Titel
+- Pflicht reg-iso: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gluestv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gluestv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-mstv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-mstv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-lpg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-lpg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-bitv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-107: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-107: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-uvgo: Beschreibung wiederholt nur den Titel
+- Pflicht reg-uvgo: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tvgg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tvgg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-vermanlg: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-vermanlg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ksg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vaws: Beschreibung wiederholt nur den Titel
+- Pflicht reg-vaws: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-depv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ta: Beschreibung wiederholt nur den Titel
+- Pflicht reg-abwv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-abfklaerv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-abfklaerv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-altoelv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-altoelv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-astg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-astg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-estg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg-6: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg-7: Beschreibung wiederholt nur den Titel
+- Pflicht reg-fzulg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-montan-mitbestg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-montan-mitbestg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ulak-tv: Quelle nicht als amtlich bekannt (ulak.de)
+- Pflicht reg-ulak-tv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ulak-tv: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ulak-gre: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ulak-gre: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-v-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-geng: Beschreibung wiederholt nur den Titel
+- Pflicht reg-stiftg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-stiftg: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-estg-8: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dfb-spielervermittlero: Quelle nicht als amtlich bekannt (dfb.de)
+- Pflicht reg-dfb-spielervermittlero: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dfb-spielervermittlero: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-gluestv-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gluestv-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-grestg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-energiestg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-9: Beschreibung wiederholt nur den Titel
+- Pflicht reg-art-9: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-chemverbotsv: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gluestv-3: Quelle nicht als amtlich bekannt (oasis-sperrsystem.de)
+- Pflicht reg-gluestv-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gluestv-3: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-dfb-spielervermittlero-2: Quelle nicht als amtlich bekannt (dfb.de)
+- Pflicht reg-dfb-spielervermittlero-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-dfb-spielervermittlero-2: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sag: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sag: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-wohnimmokrrl: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-wohnimmokrrl: Beschreibung wiederholt nur den Titel
+- Pflicht reg-wohnimmokrrl: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-kfzstg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ustg-6: Beschreibung wiederholt nur den Titel
+- Pflicht reg-ao-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-postg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tkg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-div: branchenspezifische Kategorie "Berufsrecht" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-div: Beschreibung wiederholt nur den Titel
+- Pflicht reg-div: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-tkg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-emir: branchenspezifische Kategorie "Finanzmarkt" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-emir: Beschreibung wiederholt nur den Titel
+- Pflicht reg-emir: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-ao-5: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-v-3: branchenspezifische Kategorie "Gesundheit" ohne Branchenzuordnung – wird jedem Profil angezeigt
+- Pflicht reg-sgb-v-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-eeg-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-utp-rl: Beschreibung wiederholt nur den Titel
+- Pflicht reg-utp-rl: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-sgb-2: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-iii-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-sgb-iii-4: Beschreibung wiederholt nur den Titel
+- Pflicht reg-aktg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-gmbhg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-wphg-3: Beschreibung wiederholt nur den Titel
+- Pflicht reg-tvg: Beschreibung wiederholt nur den Titel
+- Pflicht reg-estg-9: Beschreibung wiederholt nur den Titel
+- Pflicht reg-esrs: Quelle nicht als amtlich bekannt (efrag.eu)
+- Pflicht reg-esrs: Beschreibung wiederholt nur den Titel
+- Pflicht reg-esrs: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflicht reg-reach: Beschreibung wiederholt nur den Titel
+- Pflicht reg-reach: Quelle verweist nur auf eine Startseite – konkrete Vorschrift verlinken
+- Pflichten: gleicher Titel bei csrd, reg-csrd
+- Pflichten: gleiche Rechtsgrundlage "eu-vo 2024/1689" bei reg-eu-ai-act, reg-eu-vo-5
+- Pflichten: gleiche Rechtsgrundlage "eu-vo 2022/2554" bei reg-eu-vo-4, reg-eu-vo-19
+- Pflichten: gleiche Rechtsgrundlage "eu-vo 2019/2088" bei reg-eu-vo-11, reg-eu-vo-23
+- Pflichten: gleiche Rechtsgrundlage "stberg §§1ff." bei reg-stberg, reg-stberg-2
+- Pflichten: gleiche Rechtsgrundlage "estg §19a" bei reg-estg-8, reg-estg-9
+- Pflichten: gleiche Rechtsgrundlage "dfb-spielervermittlero 2024" bei reg-dfb-spielervermittlero, reg-dfb-spielervermittlero-2
+- Förderungen: gleicher Titel bei kfw-startgeld, kfw-erp-gruenderkredit-startgeld
+- Pflicht reg-hgb-241a: rechtsformen-Wert "OHG/KG" gibt es im Onboarding nicht – passt zu keinem Profil
+- Pflicht reg-hgb-241a: rechtsformen-Wert "OHG/KG" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung bmu-klimaanpassung-kommunen: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung ausstellungsfoerderung-bkm: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung berliner-projektfonds-kultur: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung ilb-kredit-gruendung-bb: rechtsformen-Wert "OHG/KG" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung elbkulturfonds-hamburg: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung natur-artenschutz-bmuv: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung kulturraumfoerderung-sachsen: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung dkjs-kultur-macht-stark: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung kulturinvestition-laender: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung verbraucherschutz-projekte: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung bertelsmann-stiftung: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung hans-boeckler-stiftung: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+- Förderung demokratie-leben: rechtsformen-Wert "Stiftung" gibt es im Onboarding nicht – passt zu keinem Profil
+
+</details>

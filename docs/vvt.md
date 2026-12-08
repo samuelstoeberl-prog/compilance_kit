@@ -83,6 +83,21 @@ Stand: siehe Git-Historie dieser Datei.
 
 ---
 
+## 6. Verarbeitung: Reichweitenmessung (Vercel Web Analytics)
+
+| Feld | Angabe |
+|---|---|
+| Zweck | Erkennen, welche Seiten genutzt werden (Verbesserung des Angebots) |
+| Datenkategorien | Aufgerufene Seite, Referrer, Browser, Betriebssystem, Gerätetyp, Land (aus der Anfrage abgeleitet); Besuche über einen Hashwert der Anfrage unterschieden, laut Vercel nach 24 Stunden verworfen |
+| Betroffene Personen | Alle Besucher der Website |
+| Empfänger | Vercel Inc. (Auftragsverarbeiter, USA, SCC) |
+| Rechtsgrundlage | Art. 6 Abs. 1 lit. f DSGVO (berechtigte Interessen); ob nach § 25 TDDDG eine Einwilligung nötig ist, ist ungeklärt (siehe docs/SECURITY.md, O2) |
+| Drittlandtransfer | USA – Standardvertragsklauseln (SCC) gem. Art. 46 DSGVO |
+| Löschfrist | Gemäß Vercel-Aufbewahrung für Analytics-Daten |
+| TOMs | Keine Cookies, keine Speicherung auf dem Endgerät; Skript vom eigenen Origin (`/_vercel/insights/`) |
+
+---
+
 ## Offene Punkte / TODO
 
 - [ ] Anthropic-DPA/Drittlandtransfer für Punkt 4 final klären und ggf. in Datenschutzerklärung ergänzen

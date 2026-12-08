@@ -1,32 +1,51 @@
 # ComplianceKit
 
-Ein Tool zur Erleichterung der Bürokratie für Unternehmen im Wirtschaftsstandort Deutschland. Hilft bei der Einhaltung von Regulierungen und der Nutzung von Förderungen.
+Hilft kleinen und mittleren Unternehmen in Deutschland, gesetzliche Pflichten und passende Förderprogramme zu
+finden – mit Link zur amtlichen Quelle und sichtbarem Datenstand. Allgemeine Information, keine Rechtsberatung.
 
-## Features
+## Funktionen
 
-- **Unternehmensprofil**: Erfassen Sie Ihr Unternehmensprofil für personalisierte Empfehlungen.
-- **Regulierungen**: Überblick über relevante gesetzliche Pflichten mit Status-Tracking.
-- **Förderungen**: Entdecken Sie passende Förderprogramme basierend auf Ihrem Profil.
-- **Dokumentengenerator**: Automatische Erstellung von Dokumenten wie Datenschutzerklärungen und Impressen mit KI-Unterstützung.
-- **Antragsassistent**: Geführte Unterstützung bei Förderantragsprozessen.
+- **Unternehmensprofil** mit optionalen Tätigkeitsmerkmalen (z. B. Lkw, Lebensmittel, Gefahrgut)
+- **Pflichten** mit Status (offen / erledigt / nicht relevant), Rechtsgrundlage, Quelle und Änderungshinweisen
+- **Förderprogramme** nach Passung sortiert; Programme mit nicht erreichbarer Seite sind gekennzeichnet
+- **Muster-Dokumente** (DOCX/PDF) mit Platzhaltern
+- **Anmeldung** über Clerk; ohne Anmeldung bleibt das Profil im Browser
+- **Quellen & Stand** (`/quellen`): Datenstand, Methodik, Grenzen
 
-## Tech Stack
+## Tech-Stack
 
-- React 18 + TypeScript
-- Vite
-- Tailwind CSS
-- Anthropic AI SDK für Dokumentengenerierung
-- React Router für Navigation
+React 19, TypeScript, Vite, Tailwind CSS, React Router, Clerk, Vitest. Optionales Backend in `backend/`
+(Express, Postgres) – derzeit nicht deployt.
 
-## Installation
+## Lokal starten
 
-1. Klone das Repository
-2. Installiere Abhängigkeiten: `npm install`
-3. Erstelle `.env.local` mit deinem Anthropic API Key: `VITE_ANTHROPIC_API_KEY=sk-ant-...`
-4. Starte den Dev-Server: `npm run dev`
+```bash
+npm install
+cp .env.example .env.local   # VITE_CLERK_PUBLISHABLE_KEY eintragen (öffentlicher Schlüssel, pk_test_…)
+npx vite                     # nur Frontend; `npm run dev` startet zusätzlich das Backend
+```
 
-## Entwicklung
+`VITE_`-Variablen landen im öffentlichen Bundle. Keine Secrets (API-Schlüssel, Passwörter) als `VITE_` setzen –
+der Build bricht dann ab.
 
-- `npm run build` - Build für Produktion
-- `npm run lint` - Linting
-- `npm run preview` - Vorschau des Builds
+## Prüfen
+
+```bash
+npm run check                # Lint, Tests, Build, Datenqualität (wie die CI)
+npm run check:data -- --verbose
+npm run check:links -- --limit=50
+npm run monitor:rechtsstand -- --dry-run
+```
+
+## Daten
+
+Pflichten und Förderprogramme liegen in `src/data/*.json`. Änderungen laufen nur über Pull Requests; der
+wöchentliche Workflow `.github/workflows/scrape.yml` schlägt Hinweise vor, ein Mensch prüft und merged.
+
+## Doku
+
+- `docs/ARCHITEKTUR.md` – Aufbau und Entscheidungen
+- `docs/BETRIEB.md` – Deployment, Umgebungsvariablen, Datenpflege
+- `docs/DATENQUELLEN.md` – amtliche Quellen, Nutzungsbedingungen, Bewertung
+- `docs/SECURITY.md` – Prüfstand Sicherheit/Datenschutz und offene Punkte
+- `docs/berichte/` – Prüfberichte zum Datenbestand
