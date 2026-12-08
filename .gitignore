@@ -25,3 +25,31 @@ dist-ssr
 .env.local
 .env
 backend/.env
+
+# Scraper
+.scraper-checkpoints/
+scrapers/reports/
+
+# Umgebungsvariablen / Secrets – nur .env.example-Dateien gehören ins Repository
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+
+# Vertrauliche Dokumente (z. B. Rechnungen "INV-…") – niemals einchecken
+INV-*
+INV_*
+INV[0-9]*
+*.INV
+*.pfx
+*.dump
+*.sql.gz
+*[-_]INV[-_.]*
+
+# Lokale Claude-Code-Dateien
+.claude/settings.local.json
+.claude/worktrees/
