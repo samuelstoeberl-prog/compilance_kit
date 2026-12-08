@@ -1,22 +1,16 @@
-// Browser-basierter Fetcher: Playwright (headless Chrome) mit fetch-Fallback.
-// Playwright umgeht JS-Rendering-Schutz und ist schwerer als Bot erkennbar.
+// Fetcher: ehrlicher Bot-User-Agent, kein Stealth, kein Umgehen von Schutzmaßnahmen.
+// Playwright ist optional (SCRAPER_USE_BROWSER=1) nur für JS-gerenderte Seiten.
 
 import * as cheerio from 'cheerio'
+import { USER_AGENT } from './identity.js'
 
-const USER_AGENTS = [
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0',
-  'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_4_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.15',
-]
-
-function randomUA() { return USER_AGENTS[Math.floor(Math.random() * USER_AGENTS.length)] }
+export class BlockedError extends Error {}
 
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms))
 
 // ── Playwright Browser-Pool ───────────────────────────────────────────────────
 let browser: import('playwright').Browser | null = null
-let playwrightAvailable = true
+let playwrightAvailable = process.env.SCRAPER_USE_BROWSER === '1'
 
 async function getBrowser(): Promise<import('playwright').Browser | null> {
   if (!playwrightAvailable) return null
@@ -25,13 +19,6 @@ async function getBrowser(): Promise<import('playwright').Browser | null> {
     const { chromium } = await import('playwright')
     browser = await chromium.launch({
       headless: true,
-      args: [
-        '--no-sandbox',
-        '--disable-setuid-sandbox',
-        '--disable-blink-features=AutomationControlled',
-        '--disable-infobars',
-        '--window-size=1920,1080',
-      ],
     })
     return browser
   } catch {
@@ -46,7 +33,7 @@ async function fetchWithPlaywright(url: string): Promise<string> {
   if (!b) throw new Error('Playwright nicht verfügbar')
 
   const ctx = await b.newContext({
-    userAgent: randomUA(),
+    userAgent: USER_AGENT,
     locale: 'de-DE',
     viewport: { width: 1920, height: 1080 },
     extraHTTPHeaders: {
@@ -67,27 +54,7 @@ async function fetchWithPlaywright(url: string): Promise<string> {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25_000 })
     await page.waitForTimeout(1000)
 
-    // Cookie-Banner akzeptieren (häufige deutsche Button-Texte)
-    for (const selector of [
-      'button:has-text("Alle akzeptieren")',
-      'button:has-text("Akzeptieren")',
-      'button:has-text("Zustimmen")',
-      'button:has-text("Alle Cookies akzeptieren")',
-      'button:has-text("Einverstanden")',
-      'button:has-text("OK")',
-      '[id*="accept"]',
-      '[class*="accept"]',
-      '[id*="cookie"] button',
-    ]) {
-      try {
-        const btn = page.locator(selector).first()
-        if (await btn.isVisible({ timeout: 800 })) {
-          await btn.click()
-          await page.waitForTimeout(600)
-          break
-        }
-      } catch { /* kein Banner → weiter */ }
-    }
+    // Kein automatisches Bestätigen von Cookie-Bannern: Inhalt wird so geladen, wie er ohne Einwilligung erscheint.
 
     return await page.content()
   } finally {
@@ -97,23 +64,12 @@ async function fetchWithPlaywright(url: string): Promise<string> {
 
 async function fetchWithFetch(url: string): Promise<string> {
   const res = await fetch(url, {
-    headers: {
-      'User-Agent': randomUA(),
-      'Accept': 'text/html,application/xhtml+xml',
-      'Accept-Language': 'de-DE,de;q=0.9',
-      'Accept-Encoding': 'gzip, deflate, br',
-      'Cache-Control': 'max-age=0',
-      'Sec-Fetch-Dest': 'document',
-      'Sec-Fetch-Mode': 'navigate',
-    },
+    headers: { 'User-Agent': USER_AGENT, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'de-DE,de;q=0.9' },
     signal: AbortSignal.timeout(20_000),
     redirect: 'follow',
   })
-  if (res.status === 429) {
-    const wait = parseInt(res.headers.get('retry-after') ?? '10') * 1000
-    await sleep(wait)
-    throw new Error(`429 – retry after ${wait}ms`)
-  }
+  // Bei 403/429: nicht umgehen, Domain wird vom Crawler gesperrt.
+  if (res.status === 403 || res.status === 429) throw new BlockedError(`HTTP ${res.status}`)
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   return res.text()
 }
@@ -131,7 +87,7 @@ export async function fetchHtml(url: string, retries = 3): Promise<string> {
       if (/Target page|context or browser has been closed|browser has been closed/i.test(msg)) {
         if (browser) { browser.close().catch(() => {}); browser = null }
       }
-      if (i === retries - 1) throw err
+      if (err instanceof BlockedError || i === retries - 1) throw err
     }
   }
   throw new Error('Max retries reached')

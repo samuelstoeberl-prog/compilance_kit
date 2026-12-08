@@ -43,7 +43,7 @@ function extractMaxBetrag(text: string): number | null {
     pattern.lastIndex = 0
     let m: RegExpExecArray | null
     while ((m = pattern.exec(text)) !== null) {
-      let raw = m[1].replace(/\./g, '').replace(',', '.')
+      const raw = m[1].replace(/\./g, '').replace(',', '.')
       let val = parseFloat(raw)
       if (isNaN(val)) continue
       // Erkenne "Mio." im Match
@@ -232,7 +232,10 @@ export function extractFundingFromPage(page: CrawledPage, html: string): Funding
   return {
     id: toId(title, page.url),
     title: title.slice(0, 120),
-    beschreibung: beschreibung.slice(0, 400),
+    beschreibung: beschreibung.slice(0, 300),
+    quelle_url: page.url,
+    stand: new Date().toISOString().slice(0, 10),
+    pruefstatus: 'ungeprueft',
     typ: detectFundingType(text),
     quelle: detectQuelle(page),
     foerderer: page.domainLabel,
@@ -247,7 +250,7 @@ export function extractFundingFromPage(page: CrawledPage, html: string): Funding
     ],
     gilt_fuer: {
       rechtsformen: ['alle'],
-      mitarbeiter_max: extractMitarbeiterMax(text),
+      mitarbeiter_max: extractMitarbeiterMax(text) ?? undefined,
       umsatz_max: null,
       bundeslaender: extractBundeslaender(page),
     },
@@ -308,7 +311,7 @@ export function extractRegulationFromPage(page: CrawledPage): Regulation | null 
     id: toId(page.title, page.url),
     title: extractPflichtTitle(text, page.title),
     category,
-    beschreibung: extractDescription(text, page.title).slice(0, 400),
+    beschreibung: extractDescription(text, page.title).slice(0, 300),
     rechtsgrundlage: extractRechtsgrundlage(text),
     quelle_url: page.url,
     gilt_fuer: {
@@ -316,6 +319,8 @@ export function extractRegulationFromPage(page: CrawledPage): Regulation | null 
       mitarbeiter_min: extractMitarbeiterMax(text) ?? undefined,
     },
     hat_dokument_generator: false,
+    stand: new Date().toISOString().slice(0, 10),
+    pruefstatus: 'ungeprueft',
   }
 }
 

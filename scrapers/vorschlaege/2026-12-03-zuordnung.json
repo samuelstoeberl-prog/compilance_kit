@@ -1,0 +1,2731 @@
+{
+  "erstellt_am": "2026-12-03",
+  "status": "Vorschlag – nicht angewendet",
+  "hinweis": "Fachliche Einschätzungen, keine Rechtsberatung. Vor dem Anwenden je Eintrag prüfen. Anwenden mit scrapers/apply-vorschlaege.ts.",
+  "merkmale": {
+    "finanzdienstleistungen": "Bank-, Versicherungs-, Zahlungs-, Wertpapier-, Krypto-, Fonds- oder Kreditdienstleistungen (BaFin-Aufsicht)",
+    "kapitalmarkt": "Börsennotiert, Ausgabe von Wertpapieren oder Vermögensanlagen, oder Einsatz von OTC-Derivaten",
+    "arzneimittel_medizinprodukte": "Herstellung, Import oder Vertrieb von Arzneimitteln, Medizinprodukten oder Hilfsmitteln",
+    "apotheke": "Apotheke",
+    "arztpraxis_labor": "Ärztliche Praxis oder medizinisches Labor",
+    "pflege_krankenhaus": "Pflegedienst, Pflegeheim oder Krankenhaus",
+    "nutzfahrzeuge": "Eigene Lkw über 3,5 t oder Busse im gewerblichen Einsatz",
+    "gefahrgut": "Versand, Verpackung oder Beförderung von Gefahrgut",
+    "personenbefoerderung": "Taxi, Mietwagen oder Busverkehr",
+    "luft_schiene_wasser": "Luftfahrt oder gewerblicher Drohneneinsatz, Eisenbahn, Binnenschifffahrt",
+    "lebensmittel": "Herstellung, Verarbeitung oder Verkauf von Lebensmitteln",
+    "bio": "Bio-/Öko-Kennzeichnung von Produkten",
+    "fleisch": "Schlachtung oder Fleischverarbeitung",
+    "tabak": "Herstellung oder Import von Tabak- und Nikotinerzeugnissen",
+    "technische_produkte": "Herstellung oder Import von Maschinen, Elektro-, Funk- oder Druckgeräten oder Aufzügen",
+    "spielzeug": "Herstellung oder Import von Spielzeug",
+    "rechtsberatung": "Rechtsanwalts- oder Notarkanzlei",
+    "steuer_wp": "Steuerberatung oder Wirtschaftsprüfung",
+    "architektur": "Architektur- oder Ingenieurbüro (Kammerberuf)",
+    "sachverstaendige_labore": "Öffentlich bestellte Sachverständige, Prüf- oder Kalibrierlabore"
+  },
+  "semantik_merkmale": "gilt_fuer.merkmale (neu): Eine Pflicht mit Branchen und/oder Merkmalen gilt, wenn die Profil-Branche passt ODER das Profil eines der Merkmale hat. Ohne beides gilt sie wie bisher für alle. Rechtsform, Mitarbeiterzahl und Bundesland bleiben UND-Bedingungen.",
+  "vorschlaege": [
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-kwg",
+      "titel": "BaFin Bankenlizenz (Eigenkapitalanforderungen CRR)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "KWG §§1, 32; CRR",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Erlaubnispflicht nach § 32 KWG trifft nur Kredit- und Finanzdienstleistungsinstitute."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-wphg",
+      "titel": "MiFID II Wertpapierrecht (Wohlverhaltensregeln, Best Execution)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "WpHG; MiFID II RL 2014/65",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Wohlverhaltensregeln (MiFID II/WpHG) richten sich an Wertpapierdienstleistungsunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-vag",
+      "titel": "Versicherungsaufsicht Solvency II (SCR, Berichtspflichten)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "VAG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Solvency II/VAG gilt für Versicherungsunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-zag",
+      "titel": "PSD2 Zahlungsdienste (SCA, Open Banking)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "ZAG; EU-RL 2015/2366",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "ZAG/PSD2 richtet sich an Zahlungs- und E-Geld-Institute.",
+      "hinweis": "Händler nutzen Zahlungsdienste, sind aber nicht Adressat."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-18",
+      "titel": "MiCA Kryptowerte (BaFin-Lizenz, Whitepaper, Reserven)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 2023/1114",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen",
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "MiCA betrifft Anbieter von Kryptowerte-Dienstleistungen und Emittenten von Kryptowerten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-19",
+      "titel": "DORA digitale Resilienz Finanzsektor",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 2022/2554",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "DORA gilt für Finanzunternehmen.",
+      "hinweis": "IT-Dienstleister mit Finanzkunden sind vertraglich betroffen; als „kritische IKT-Drittdienstleister“ nur nach Benennung durch die Aufsicht."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-gwg-2",
+      "titel": "Transparenzregister (wirtschaftlich Berechtigte)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "GwG §§18-26c",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "rechtsformen": [
+          "GmbH",
+          "UG (haftungsbeschränkt)",
+          "AG",
+          "gGmbH (gemeinnützig)",
+          "OHG",
+          "KG",
+          "GmbH & Co. KG",
+          "e.V. (Verein)",
+          "eG (Genossenschaft)"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Keine Finanzmarkt-Pflicht: Mitteilungspflicht an das Transparenzregister gilt für juristische Personen des Privatrechts und eingetragene Personengesellschaften (§ 20 GwG). Darf deshalb NICHT ausgeblendet, sondern nur auf Rechtsformen eingegrenzt werden.",
+      "kategorie_neu": "Compliance",
+      "hinweis": "Einzelunternehmen und e.K. sind nicht verpflichtet. Eine GbR nur, wenn sie im Gesellschaftsregister eingetragen ist (eGbR) – das unterscheidet das Onboarding nicht, daher hier ausgelassen. Bei Vereinen werden Daten teils automatisch aus dem Vereinsregister übernommen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-20",
+      "titel": "Insiderrecht / Marktmissbrauch (MAR)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 596/2014",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Pflichten nach MAR (Insiderlisten, Meldungen) treffen Emittenten von Finanzinstrumenten an Handelsplätzen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-mar",
+      "titel": "Ad-hoc-Meldepflicht (Insiderinformationen unverzüglich)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "MAR Art.17",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Ad-hoc-Pflicht nach Art. 17 MAR trifft nur Emittenten mit handelbaren Finanzinstrumenten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-wphg-2",
+      "titel": "Stimmrechtsmeldepflichten (3/5/10/…/75%)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "WpHG §§33 ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Stimmrechtsmitteilungen betreffen Emittenten und Anteilseigner börsennotierter Gesellschaften."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-21",
+      "titel": "Prospektpflicht bei Wertpapierangeboten ab 8 Mio. €",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 2017/1129",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Prospektpflicht entsteht nur bei öffentlichem Angebot von Wertpapieren."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-kagb",
+      "titel": "Alternative Investmentfonds AIFMD (BaFin-Lizenz, Risikomanagement)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "KAGB; EU-RL 2011/61",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "KAGB/AIFMD betrifft Kapitalverwaltungsgesellschaften."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-22",
+      "titel": "Crowdfunding Regulierung (BaFin-Zulassung, max. 5 Mio. €/Projekt)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 2020/1503",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen",
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Zulassungspflicht trifft Schwarmfinanzierungsplattformen; Projektträger haben Informationspflichten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-bgb-4",
+      "titel": "Bonitätsprüfungspflicht Verbraucherkredite",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "BGB §505a; VKrRL 2023",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Kreditwürdigkeitsprüfung trifft Darlehensgeber bei Verbraucherdarlehen.",
+      "hinweis": "Händler, die selbst Ratenzahlung oder Kredit gewähren, können ebenfalls Darlehensgeber sein."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-zag-2",
+      "titel": "Zahlungsdienste SCA (2 Faktoren bei Online-Zahlung)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "ZAG §55; PSD2 Art.97",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Starke Kundenauthentifizierung ist Pflicht des Zahlungsdienstleisters (§ 55 ZAG).",
+      "hinweis": "Online-Händler müssen SCA über ihren Zahlungsdienstleister unterstützen, sind aber nicht Adressat der Norm."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-boershg",
+      "titel": "Börsenzulassung (Prospekt, laufende Meldepflichten)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "BörsHG §§32 ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Emittenten, die eine Börsenzulassung anstreben oder haben."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-23",
+      "titel": "SFDR Nachhaltigkeitsoffenlegung Finanzprodukte",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EU-VO 2019/2088",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "SFDR richtet sich an Finanzmarktteilnehmer und Finanzberater."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-vermanlg",
+      "titel": "Prospekthaftung Vermögensanlagen (ab 20 Anleger oder 100.000 €)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "VermAnlG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Prospektpflicht nach VermAnlG trifft Anbieter von Vermögensanlagen (z. B. Nachrangdarlehen, Direktinvestments)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-wohnimmokrrl",
+      "titel": "Hypothekenkreditrecht ESIS-Formular (Beratungsprotokoll)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "WohnimmoKrRL 2014/17",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Pflichten treffen Darlehensgeber und Immobiliardarlehensvermittler (§ 34i GewO).",
+      "hinweis": "Immobilienmakler nur, wenn sie zusätzlich Darlehen vermitteln – Merkmal statt Branche „Immobilienwesen“."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-emir",
+      "titel": "Finanztransaktions-Meldepflicht (EMIR: OTC-Derivate an TR melden)",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "EMIR EU-VO 648/2012",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "kapitalmarkt"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Meldepflicht für OTC-Derivate trifft finanzielle und auch nichtfinanzielle Gegenparteien.",
+      "hinweis": "Auch KMU mit Zins- oder Währungsabsicherung können betroffen sein; die Meldung übernimmt oft die Bank."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-wphg-3",
+      "titel": "Wertpapierhandel Aufzeichnungspflichten",
+      "kategorie": "Finanzmarkt",
+      "rechtsgrundlage": "WpHG §§83ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Aufzeichnungspflichten nach §§ 83 ff. WpHG gelten für Wertpapierdienstleistungsunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-amg",
+      "titel": "Arzneimittelgesetz (Zulassung, GMP, Pharmakovigilanz)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "AMG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "arzneimittel_medizinprodukte"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Zulassung, GMP und Pharmakovigilanz treffen pharmazeutische Unternehmer und Hersteller."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-24",
+      "titel": "Medizinprodukte MDR (CE, Benannte Stelle ab Klasse IIa)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "EU-VO 2017/745",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "arzneimittel_medizinprodukte"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "MDR richtet sich an Hersteller, Importeure und Händler von Medizinprodukten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-ifsg",
+      "titel": "Infektionsschutzgesetz Meldepflicht",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "IfSG §§6-9",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Gesundheitswesen & Soziales"
+        ],
+        "merkmale": [
+          "arztpraxis_labor",
+          "pflege_krankenhaus"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Meldepflichtig nach §§ 6–9 IfSG sind v. a. Ärzte, Labore und Leitungen von Pflege- und Gemeinschaftseinrichtungen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-apog",
+      "titel": "Apothekenrecht (Approbation, Rx-Arzneimittelpflicht)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "ApoG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "apotheke"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Apothekenrecht betrifft nur Apotheken."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-baeo",
+      "titel": "Arzt-Approbation + GKV-Kassenzulassung",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "BÄO; SGB V",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "arztpraxis_labor"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Approbation und Kassenzulassung betreffen Ärztinnen und Ärzte.",
+      "hinweis": "Eintrag hat zusätzlich einen offenen Änderungshinweis (BÄPPO nicht mehr veröffentlicht)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-sgb-v",
+      "titel": "Krankenhaus Qualitätsbericht (jährlich, G-BA)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "SGB V §137",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "pflege_krankenhaus"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Qualitätsbericht nach § 137 SGB V betrifft nur Krankenhäuser.",
+      "hinweis": "Merkmal ist gröber als nötig (umfasst auch Pflege); ggf. eigenes Merkmal „Krankenhaus“."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-sgb-xi",
+      "titel": "Pflegeversicherung Versorgungsvertrag",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "SGB XI §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "pflege_krankenhaus"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Versorgungsverträge nach SGB XI betreffen zugelassene Pflegeeinrichtungen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-heimgesetze",
+      "titel": "Heimrecht Pflegeeinrichtungen (Betriebserlaubnis, Personalschlüssel)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "Heimgesetze Länder",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "pflege_krankenhaus"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Heimrecht der Länder betrifft stationäre Pflege- und Betreuungseinrichtungen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-rilibaek",
+      "titel": "Labormedizin Qualitätssicherung (Ringversuche, RiliBäk)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "RiliBäK",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "arztpraxis_labor"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "RiliBÄK gilt für laboratoriumsmedizinische Untersuchungen in Praxen und Laboren."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-sgb-v-3",
+      "titel": "Medizinische Hilfsmittel GKV (Hilfsmittelverzeichnis, Qualitätssicherung)",
+      "kategorie": "Gesundheit",
+      "rechtsgrundlage": "SGB V §§139ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "arzneimittel_medizinprodukte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Betrifft Leistungserbringer für Hilfsmittel (z. B. Sanitätshaus, Hörakustik, Orthopädietechnik).",
+      "hinweis": "Hörakustik und Orthopädietechnik sind oft Handwerksbetriebe – nur über das Merkmal erreichbar."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-vo",
+      "titel": "Fahrpersonalverordnung (Lenk-/Ruhezeiten, digitaler Fahrtenschreiber)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "VO 561/2006; FPersV",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Transport & Logistik"
+        ],
+        "merkmale": [
+          "nutzfahrzeuge"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Lenk- und Ruhezeiten gelten für Fahrzeuge über 3,5 t (Güter) bzw. über 9 Sitzplätze – auch außerhalb der Logistik (Bau, Handel)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-bkrfqg",
+      "titel": "Berufskraftfahrer Qualifikation (Grundqualifikation + Weiterbildung alle 5 J.)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "BKrFQG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Transport & Logistik"
+        ],
+        "merkmale": [
+          "nutzfahrzeuge",
+          "personenbefoerderung"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Qualifikationspflicht für Fahrer im gewerblichen Güter- und Personenverkehr.",
+      "hinweis": "Ausnahmen u. a. für Handwerker, die Material transportieren (§ 1 Abs. 2 BKrFQG)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-ggvseb",
+      "titel": "Gefahrgutrecht ADR (Gefahrzettel, Gefahrgutbeauftragter)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "GGVSEB; ADR",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "gefahrgut"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Gefahrgutrecht betrifft Absender, Verpacker, Verlader und Beförderer – branchenübergreifend.",
+      "hinweis": "Bewusst ohne Branche „Transport & Logistik“: nicht jede Spedition befördert Gefahrgut."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-guekg",
+      "titel": "Güterkraftverkehrserlaubnis EU-Lizenz",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "GüKG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Transport & Logistik"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Erlaubnispflicht für gewerblichen Güterkraftverkehr; Werkverkehr ist ausgenommen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-pbefg",
+      "titel": "Personenbeförderungsgesetz (Bus, Taxi, Mietwagen: Konzession)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "PBefG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "personenbefoerderung"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Genehmigungspflicht für entgeltliche Personenbeförderung (Taxi, Mietwagen, Bus)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-bfstrmg",
+      "titel": "LKW-Maut (ab 3,5 t zGM, alle Bundesstraßen)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "BFStrMG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Transport & Logistik"
+        ],
+        "merkmale": [
+          "nutzfahrzeuge"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Lkw-Maut ab 3,5 t gilt für alle Halter solcher Fahrzeuge, nicht nur Speditionen.",
+      "hinweis": "Ausnahme für Handwerksbetriebe mit Fahrzeugen unter 7,5 t."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-luftvg",
+      "titel": "Luftfahrtrecht (Betriebsgenehmigung LBA, Drohnen)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "LuftVG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "luft_schiene_wasser"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Betrifft Luftfahrtunternehmen und gewerbliche Drohnenbetreiber (z. B. Vermessung, Fotografie, Landwirtschaft)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-binschg",
+      "titel": "Binnenschifffahrtsrecht (Zulassung Schiff, Schifferführerschein)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "BinSchG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "luft_schiene_wasser"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Binnenschifffahrtsunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-aeg",
+      "titel": "Bahnrecht Eisenbahn (Sicherheitsbescheinigung EBA)",
+      "kategorie": "Transport",
+      "rechtsgrundlage": "AEG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "luft_schiene_wasser"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Eisenbahnverkehrs- und Infrastrukturunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-vo-2",
+      "titel": "HACCP-Konzept (Eigenkontrolle, Dokumentation, Schulung)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "VO 852/2004; LMHV",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Gastronomie & Cafés",
+          "Hotellerie & Beherbergung"
+        ],
+        "merkmale": [
+          "lebensmittel",
+          "fleisch"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "HACCP-Pflicht trifft alle Lebensmittelunternehmer nach der Primärproduktion, insbesondere Gastronomie und Beherbergung mit Verpflegung."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-25",
+      "titel": "Lebensmittelkennzeichnung (Zutaten, Allergene, Nährwerte, MHD)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "EU-VO 1169/2011 (LMIV)",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Gastronomie & Cafés",
+          "Hotellerie & Beherbergung"
+        ],
+        "merkmale": [
+          "lebensmittel"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Kennzeichnung inkl. Allergeninformation gilt auch für lose Ware und Speisen in der Gastronomie."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-lfgb",
+      "titel": "LFGB (Inverkehrbringen Lebensmittel und Bedarfsgegenstände)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "LFGB §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Gastronomie & Cafés",
+          "Hotellerie & Beherbergung"
+        ],
+        "merkmale": [
+          "lebensmittel"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "LFGB betrifft das Inverkehrbringen von Lebensmitteln.",
+      "hinweis": "Das LFGB gilt auch für Bedarfsgegenstände und Kosmetik – dafür gibt es kein Merkmal; ggf. ergänzen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-26",
+      "titel": "Bio-Zertifizierung (anerkannte Kontrollstelle, jährliche Kontrolle)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "EU-VO 2018/848",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "bio"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Kontroll- und Zertifizierungspflicht nur bei Bio-/Öko-Kennzeichnung."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-vo-3",
+      "titel": "Fleischhygiene (amtliche Tierärztin, Genusstauglichkeitskennzeichnung)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "VO 854/2004; Tier-LMHV",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "fleisch"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Amtliche Fleischuntersuchung betrifft Schlacht- und Zerlegebetriebe.",
+      "hinweis": "Metzgereien sind oft Handwerksbetriebe – nur über das Merkmal erreichbar."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-27",
+      "titel": "Novel Food Zulassung",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "EU-VO 2015/2283",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "lebensmittel"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Zulassungspflicht betrifft Inverkehrbringer neuartiger Lebensmittel.",
+      "hinweis": "Trifft nur einen kleinen Teil der Lebensmittelunternehmen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-tabakerzg",
+      "titel": "Tabakerzeugniskontrolle (Warnhinweise, Track-and-Trace)",
+      "kategorie": "Lebensmittelrecht",
+      "rechtsgrundlage": "TabakerzG; EU-RL 2014/40",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "tabak"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Warnhinweise und Rückverfolgbarkeit betreffen Hersteller und Importeure von Tabakerzeugnissen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-30",
+      "titel": "Maschinenverordnung (CE, technische Dokumentation)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "EU-VO 2023/1230",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Industrie & Fertigung"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "CE-Pflichten treffen Hersteller, Importeure und Händler von Maschinen.",
+      "hinweis": "Branche „Industrie & Fertigung“ ist breiter als die Zielgruppe (Hinweis „könnte relevant sein“)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-1",
+      "titel": "Niederspannungsrichtlinie LVD (50V–1000V, CE)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "1. ProdSV; LVD 2014/35",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Industrie & Fertigung"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Niederspannungsrichtlinie betrifft Hersteller und Importeure elektrischer Betriebsmittel."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-emvg",
+      "titel": "EMV-Richtlinie (elektromagnetische Emissionen, CE)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "EMVG; EMV-RL 2014/30",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Industrie & Fertigung"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "EMV-Anforderungen betreffen Hersteller und Importeure elektrischer und elektronischer Geräte."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-fuag",
+      "titel": "Funkanlagen-Richtlinie RED (WLAN, Bluetooth, Mobilfunk)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "FuAg; RED 2014/53",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Industrie & Fertigung"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Funkanlagenrichtlinie betrifft Geräte mit Funkschnittstellen (WLAN, Bluetooth, Mobilfunk).",
+      "hinweis": "Auch Hardware-/IoT-Startups (Branche „KI & Hochtechnologie“) – über das Merkmal erreichbar."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-14",
+      "titel": "Druckgeräterichtlinie PED",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "14. ProdSV; DGRL 2014/68",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Druckgeräterichtlinie betrifft nur Hersteller und Importeure von Druckgeräten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-rl-3",
+      "titel": "Aufzugsrichtlinie (neue Aufzüge: CE, Konformitätsprüfung)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "EU-RL 2014/33",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "technische_produkte"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Aufzugsrichtlinie betrifft Montagebetriebe und Hersteller von Aufzügen und Sicherheitsbauteilen."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-spielzv",
+      "titel": "Spielzeugrichtlinie (CE, Sicherheitsanforderungen, Alterseinstufung)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "SpielzV; RL 2009/48/EG",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "spielzeug"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Spielzeugrecht betrifft Hersteller, Importeure und Händler von Spielzeug."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-eu-vo-31",
+      "titel": "Ökodesign-Verordnung ESPR (Mindestanforderungen, gestaffelt ab 2026)",
+      "kategorie": "Produktrecht",
+      "rechtsgrundlage": "EU-VO 2024/1781",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Industrie & Fertigung",
+          "Einzelhandel",
+          "Großhandel",
+          "E-Commerce"
+        ],
+        "mitarbeiter_min": 250
+      },
+      "sicherheit": "niedrig",
+      "begruendung": "Konkrete ESPR-Pflichten entstehen erst durch delegierte Rechtsakte je Produktgruppe; das Vernichtungsverbot unverkaufter Textilien/Schuhe gilt zunächst für große Unternehmen.",
+      "hinweis": "Fachlich prüfen: Schwelle (große Unternehmen) und Zeitpunkte; Beschreibung sollte das Inkrafttreten nach Produktgruppen erklären."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-brao",
+      "titel": "Rechtsanwaltszulassung (Kammermitgliedschaft, Berufspflichten)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "BRAO §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "rechtsberatung"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Zulassung und Berufspflichten betreffen Rechtsanwälte."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-bnoto",
+      "titel": "Notarzulassung (staatliche Bestellung, Amtspflichten)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "BNotO §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "rechtsberatung"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Notare (staatliche Bestellung)."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-wpo",
+      "titel": "Wirtschaftsprüfer Bestellung (WPK, Unabhängigkeitspflichten)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "WPO §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "steuer_wp"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Wirtschaftsprüfer und WP-Gesellschaften."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-stberg-2",
+      "titel": "Steuerberaterzulassung (Kammer, Berufshaftpflicht)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "StBerG §§1ff.",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "steuer_wp"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Betrifft Steuerberater und Steuerberatungsgesellschaften."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-archg",
+      "titel": "Architekt (Kammermitgliedschaft, Studium + Praxis)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "ArchG Länder",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "architektur"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Kammerpflicht und Berufsbezeichnungsschutz betreffen Architekten."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-apoapprobo",
+      "titel": "Apotheker Approbation",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "ApoApprobO",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "apotheke"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Approbationsordnung betrifft Apothekerinnen und Apotheker."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-gewo-8",
+      "titel": "Öffentlich bestellter Sachverständiger",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "GewO §36",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "sachverstaendige_labore"
+        ]
+      },
+      "sicherheit": "hoch",
+      "begruendung": "Öffentliche Bestellung nach § 36 GewO ist freiwillig und betrifft nur bestellte Sachverständige."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-iso",
+      "titel": "DAkkS-Akkreditierung (Prüf-/Kalibrierlabore, QMS)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "ISO 9001; DAkkS",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "alle"
+        ],
+        "merkmale": [
+          "sachverstaendige_labore"
+        ]
+      },
+      "sicherheit": "niedrig",
+      "begruendung": "DAkkS-Akkreditierung betrifft Prüf-, Kalibrier- und Zertifizierungsstellen.",
+      "hinweis": "Akkreditierung ist überwiegend freiwillig (Pflicht nur in bestimmten Bereichen). Prüfen, ob der Eintrag als „Pflicht“ geführt werden sollte; Kategorie eher „Qualität“ als „Berufsrecht“."
+    },
+    {
+      "art": "zuordnung",
+      "datei": "regulations",
+      "id": "reg-div",
+      "titel": "Haftpflichtversicherung Berufsausübung (Pflichtversicherung bestimmter Berufe)",
+      "kategorie": "Berufsrecht",
+      "rechtsgrundlage": "div. Berufsgesetze",
+      "gilt_fuer_alt": {
+        "rechtsformen": [
+          "alle"
+        ],
+        "branchen": [
+          "alle"
+        ]
+      },
+      "gilt_fuer_aenderung": {
+        "branchen": [
+          "Freie Berufe (Recht, Steuern, Architektur)"
+        ],
+        "merkmale": [
+          "rechtsberatung",
+          "steuer_wp",
+          "architektur",
+          "arztpraxis_labor",
+          "finanzdienstleistungen"
+        ]
+      },
+      "sicherheit": "mittel",
+      "begruendung": "Pflicht-Berufshaftpflicht besteht für viele Kammer- und Heilberufe sowie bestimmte Vermittler (z. B. §§ 34d, 34f, 34i GewO).",
+      "hinweis": "Sammeleintrag; besser in konkrete Berufspflichten aufteilen."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "regulations",
+      "id": "reg-drittelbg",
+      "titel": "Aufsichtsrat - Drittelbeteiligung (DrittelbG)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "eG",
+      "neu": [
+        "eG (Genossenschaft)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "§ 1 DrittelbG erfasst Genossenschaften; der Wert „eG“ passt aber zu keiner Onboarding-Auswahl („eG (Genossenschaft)“), daher erscheint der Eintrag derzeit nie für Genossenschaften."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "regulations",
+      "id": "reg-mitbestg",
+      "titel": "Aufsichtsrat - Paritätische Mitbestimmung (MitbestG)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "eG",
+      "neu": [
+        "eG (Genossenschaft)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "§ 1 MitbestG erfasst Genossenschaften; Wert an Onboarding-Auswahl angleichen."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "regulations",
+      "id": "reg-mitbestg",
+      "titel": "Aufsichtsrat - Paritätische Mitbestimmung (MitbestG)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "OHG/KG",
+      "neu": [],
+      "sicherheit": "hoch",
+      "begruendung": "Streichen statt aufteilen: Das MitbestG gilt nicht für OHG/KG. Kapitalgesellschaft & Co. KG wird über § 4 MitbestG erfasst und ist als „GmbH & Co. KG“ bereits enthalten. Eine reine Schreibweisen-Korrektur (→ OHG, KG) wäre fachlich falsch."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "regulations",
+      "id": "reg-hgb-241a",
+      "titel": "Bilanzierungspflicht - Einzelkaufleute (§ 241a HGB)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "OHG/KG",
+      "neu": [
+        "OHG",
+        "KG"
+      ],
+      "sicherheit": "mittel",
+      "begruendung": "Die Beschreibung nennt Personenhandelsgesellschaften ausdrücklich („stets buchführungspflichtig“); der Wert passt aber zu keiner Onboarding-Auswahl."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bmu-klimaanpassung-kommunen",
+      "titel": "Anpassung an den Klimawandel (BMUV Kommunen & NGO)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "ausstellungsfoerderung-bkm",
+      "titel": "Ausstellungsförderung (BKM – Kulturförderung)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "berliner-projektfonds-kultur",
+      "titel": "Berliner Projektfonds Kulturelle Bildung",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "ilb-kredit-gruendung-bb",
+      "titel": "ILB Brandenburg: Gründungskredit",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "OHG/KG",
+      "neu": [
+        "OHG",
+        "KG"
+      ],
+      "sicherheit": "mittel",
+      "begruendung": "Wert „OHG/KG“ gibt es im Onboarding nicht; Förderprogramm richtet sich an gewerbliche Unternehmen, Personengesellschaften sind plausibel – in den Förderbedingungen bestätigen."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "elbkulturfonds-hamburg",
+      "titel": "Elbkulturfonds Hamburg",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "natur-artenschutz-bmuv",
+      "titel": "Bundesprogramm Biologische Vielfalt (BMUV)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kulturraumfoerderung-sachsen",
+      "titel": "Kulturraumförderung Sachsen",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "sportstattenbau-nrw",
+      "titel": "Moderne Sportstätte NRW – Sportstättenbauförderung",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "solidarpakt-sport-bw",
+      "titel": "Solidarpakt Sport Baden-Württemberg",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "foerderung-imkerei",
+      "titel": "Förderung der Imkerei (Bundesministerium / Länder)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "dkjs-kultur-macht-stark",
+      "titel": "DKJS – Kultur macht stark (Bündnisse für Bildung)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kulturinvestition-laender",
+      "titel": "Kulturinvestitionsprogramme der Länder",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "verbraucherschutz-projekte",
+      "titel": "Verbraucherschutz-Projekte (BMUV / Verbraucherzentralen)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bertelsmann-stiftung",
+      "titel": "Bertelsmann Stiftung – Projektförderung Soziale Innovation",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "hans-boeckler-stiftung",
+      "titel": "Hans-Böckler-Stiftung – Mitbestimmungsförderung & Forschung",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "demokratie-leben",
+      "titel": "Demokratie leben! – Partnerschaften für Demokratie (BMFSFJ)",
+      "feld": "gilt_fuer.rechtsformen",
+      "alt": "e.V.",
+      "neu": [
+        "e.V. (Verein)"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Wert „e.V.“ gibt es im Onboarding nicht („e.V. (Verein)“) – Programm erscheint derzeit nie für Vereine."
+    },
+    {
+      "art": "inhalt",
+      "datei": "regulations",
+      "id": "reg-hgb-241a",
+      "titel": "Bilanzierungspflicht - Einzelkaufleute (§ 241a HGB)",
+      "sicherheit": "mittel",
+      "begruendung": "Eintrag vermischt zwei Aussagen: Befreiung für Einzelkaufleute (§ 241a HGB) und Buchführungspflicht für Personenhandelsgesellschaften. Zielgruppe „Einzelunternehmen“ ist zu weit: Kleingewerbetreibende ohne Kaufmannseigenschaft unterliegen nicht der HGB-Buchführung (ggf. § 141 AO).",
+      "empfehlung": "Aufteilen oder umformulieren, z. B. Titel „Buchführungspflicht nach HGB (Kaufleute, Personenhandelsgesellschaften)“; Rechtsformen: e.K., OHG, KG, GmbH & Co. KG; Befreiung nach § 241a als Hinweis für e.K."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "abgasnachristung-hardware",
+      "titel": "Abgasnachrüstung Hardware (Handwerk/KMU)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Kfz & Fahrzeughandel",
+      "neu": [
+        "Einzelhandel"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Kfz & Fahrzeughandel“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "abwaermevermeidung-nutzung",
+      "titel": "Abwärmevermeidung und -nutzung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "abwaermevermeidung-nutzung",
+      "titel": "Abwärmevermeidung und -nutzung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "ki-anwendung-aif",
+      "titel": "KI-Anwendung: Mittelstand innovativ & digital (MID) – KI",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Handel & E-Commerce",
+      "neu": [
+        "Handel / E-Commerce"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Boost-Wert „Handel & E-Commerce“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kfw-kwk-anlagen",
+      "titel": "KfW Kraft-Wärme-Kopplung (KWK-Anlagen)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bmu-klimaanpassung-kommunen",
+      "titel": "Anpassung an den Klimawandel (BMUV Kommunen & NGO)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Bildung & Soziales",
+      "neu": [
+        "Gesundheitswesen & Soziales"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Bildung & Soziales“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "ausstellungsfoerderung-bkm",
+      "titel": "Ausstellungsförderung (BKM – Kulturförderung)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bafa-bundesfoerderung-em-modul4",
+      "titel": "BAFA Bundesförderung Energieberatung Mittelstand – Modul 4 (Energiemanagementsystem)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Logistik & Transport",
+      "neu": [
+        "Transport"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Boost-Wert „Logistik & Transport“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "berliner-projektfonds-kultur",
+      "titel": "Berliner Projektfonds Kulturelle Bildung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "berliner-projektfonds-kultur",
+      "titel": "Berliner Projektfonds Kulturelle Bildung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Bildung & Soziales",
+      "neu": [
+        "Gesundheitswesen & Soziales"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Bildung & Soziales“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "biomasse-anlagen-foerderung",
+      "titel": "Förderung Biomasse-Anlagen (Biogas, Pellets, Hackschnitzel)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bmuv-ressourceneffizienz",
+      "titel": "BMUV: Ressourceneffizienz (ProgRess / NaWi)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bmwk-games-foerderung",
+      "titel": "BMWK: Förderung der deutschen Games-Branche",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kfw-brennstoffzelle-433",
+      "titel": "KfW Brennstoffzelle (Programm 433)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "breitbandausbau-bund",
+      "titel": "Bundesförderung Breitbandausbau (Gigabitprogramm)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Telekommunikation",
+      "neu": [
+        "IT-Dienstleistungen & Software"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Telekommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bmuv-e-lastenraeder",
+      "titel": "BMUV: Förderung von E-Lastenrädern",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Handel & E-Commerce",
+      "neu": [
+        "Handel / E-Commerce"
+      ],
+      "sicherheit": "hoch",
+      "begruendung": "Boost-Wert „Handel & E-Commerce“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "exportinitiative-energie",
+      "titel": "Exportinitiative Energie (BMWK)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "exportinitiative-umwelt",
+      "titel": "Exportinitiative Umwelttechnologien (BMUV)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "forschungszulage-steuer",
+      "titel": "Forschungszulage (FZulG – steuerliche F&E-Förderung)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "forschungszulage-steuer",
+      "titel": "Forschungszulage (FZulG – steuerliche F&E-Förderung)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kmu-innovativ-material",
+      "titel": "KMU-innovativ: Materialforschung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kmu-innovativ-material",
+      "titel": "KMU-innovativ: Materialforschung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kmu-innovativ-pharma",
+      "titel": "KMU-innovativ: Pharma & Medizintechnik",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "umweltinnovationsprogramm",
+      "titel": "Umweltinnovationsprogramm (UIP) – BMUV",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "umweltinnovationsprogramm",
+      "titel": "Umweltinnovationsprogramm (UIP) – BMUV",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "german-accelerator",
+      "titel": "German Accelerator – Internationalisierungsprogramm",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "hessenfilm-foerderung",
+      "titel": "HessenFilm und Medien – Produktionsförderung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "fff-bayern-filmfoerderung",
+      "titel": "FFF Bayern – FilmFernsehFonds Bayern",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "medienboard-berlin-bb",
+      "titel": "Medienboard Berlin-Brandenburg – Filmförderung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "elbkulturfonds-hamburg",
+      "titel": "Elbkulturfonds Hamburg",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "dbu-umweltinnovation",
+      "titel": "DBU – Deutsche Bundesstiftung Umwelt (Projektzuschüsse)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "dbu-green-startup",
+      "titel": "DBU – Green Startup-Programm",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "stark-strukturwandel",
+      "titel": "STARK – Stärkung der Transformationsdynamik und Anpassung in Kohleregionen",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "jtf-just-transition-fund",
+      "titel": "JTF – Just Transition Fund (EU-Strukturfonds für Kohleausstieg)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "photonik-foerderung-bmbf",
+      "titel": "Photonik Forschung Deutschland (BMBF)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "ressourceneffizienz-kredit",
+      "titel": "KfW Ressourceneffizienzprogramm (Kredit)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "zukunftsfonds-startup",
+      "titel": "Zukunftsfonds – Startup-Kapital (KfW, EIF)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "kulturraumfoerderung-sachsen",
+      "titel": "Kulturraumförderung Sachsen",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "baytp-technologieprogramm",
+      "titel": "BayTP – Bayerisches Technologieförderprogramm",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "solar-invest-thueringen",
+      "titel": "Solar Invest Thüringen",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "filmfoerderung-mdm-sachsen",
+      "titel": "MDM – Mitteldeutsche Medienförderung (Sachsen/Thüringen/Sachsen-Anhalt)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "bundesfoerderung-waermenetze",
+      "titel": "Bundesförderung Wärmenetze (BEW)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "h2-mare-offshore",
+      "titel": "H2Mare – Offshore-Wasserstoff (BMBF)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "hyland-wasserstoff-regionen",
+      "titel": "HyLand – Wasserstoffregionen in Deutschland",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "loewe-innovationsgutschein-he",
+      "titel": "LOEWE – Innovationsgutschein Hessen",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "h2-giga-wasserstoff",
+      "titel": "H2Giga – Serienproduktion Elektrolyseure (BMBF)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "h2-giga-wasserstoff",
+      "titel": "H2Giga – Serienproduktion Elektrolyseure (BMBF)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "lese-literaturfoerderung",
+      "titel": "Lese- und Literaturförderung (BKM / Länder)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medien & Kommunikation",
+      "neu": [
+        "Kreativwirtschaft"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medien & Kommunikation“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "markteroeffnung-innovation",
+      "titel": "Markteinführung Innovativer Produkte (BMWi/BMWK)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "eeg-einspeisung",
+      "titel": "EEG – Einspeisevergütung Erneuerbare Energien",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "personalfoerderung-forschung",
+      "titel": "Personalförderung in Forschungsprojekten (BMBF/BMWK)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Medizintechnik",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Medizintechnik“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "projekttraeger-juelich",
+      "titel": "Projektträger Jülich (PtJ) – Förderberatung & Antragsbegleitung",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "berlin-solarplus",
+      "titel": "Berlin Solarplus – Speicher-Zuschuss Berlin",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "hamburg-solarcity",
+      "titel": "Hamburger Masterplan SolarCity",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "smart-cities-modellprojekte",
+      "titel": "Smart Cities Modellprojekte (BMWSB)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Energie & Versorgung",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Energie & Versorgung“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    },
+    {
+      "art": "wertkorrektur",
+      "datei": "fundings",
+      "id": "fnr-nachwachsende-rohstoffe",
+      "titel": "FNR – Nachwachsende Rohstoffe (BMEL)",
+      "feld": "relevanz_boost.branchen",
+      "alt": "Chemie & Pharma",
+      "neu": [
+        "Industrie & Fertigung"
+      ],
+      "sicherheit": "niedrig",
+      "begruendung": "Boost-Wert „Chemie & Pharma“ passt zu keiner Onboarding-Branche; wirkt nur auf die Sortierung."
+    }
+  ]
+}

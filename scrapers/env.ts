@@ -16,7 +16,6 @@ export function loadEnv() {
       const val = t.slice(eq + 1).trim().replace(/^["']|["']$/g, '')
       if (key && !process.env[key]) {
         process.env[key] = val
-        if (key === 'VITE_ANTHROPIC_API_KEY') process.env['ANTHROPIC_API_KEY'] = val
       }
     }
     break

@@ -13,6 +13,8 @@ import { loadEnv } from './env.js'
 import { ALL_REGULATION_DOMAINS, REGULATION_KEYWORDS } from './config/seeds-regulatorik.js'
 import { crawlDomains } from './core/crawler.js'
 import { batchExtractRegulations } from './processors/keyword-extractor.js'
+import { validateRegulation, warningsRegulation } from './core/validate.js'
+import { mergeAdditive, writeReport } from './core/review.js'
 import type { Regulation } from '../src/types.js'
 
 loadEnv()
@@ -29,14 +31,6 @@ const concurrency = parseInt(args.find(a => a.startsWith('--concurrency='))?.spl
 function loadExisting(): Regulation[] {
   if (!existsSync(REGULATIONS_PATH)) return []
   return JSON.parse(readFileSync(REGULATIONS_PATH, 'utf-8'))
-}
-
-function mergeAndSave(existing: Regulation[], fresh: Regulation[]): Regulation[] {
-  const map = new Map(existing.map(r => [r.id, r]))
-  for (const r of fresh) map.set(r.id, r)
-  const merged = Array.from(map.values())
-  writeFileSync(REGULATIONS_PATH, JSON.stringify(merged, null, 2))
-  return merged
 }
 
 async function main() {
@@ -70,12 +64,13 @@ async function main() {
 
   const fresh = batchExtractRegulations(pages)
   const existing = loadExisting()
-  const merged = mergeAndSave(existing, fresh)
+  const r = mergeAdditive(existing, fresh, validateRegulation, ['title', 'rechtsgrundlage', 'quelle_url'])
+  writeFileSync(REGULATIONS_PATH, JSON.stringify(r.merged, null, 2) + '\n')
+  const report = writeReport('regulatorik', r, warningsRegulation)
 
   console.log('\n══ Ergebnis ══════════════════════════════════════════')
-  console.log(`  Vorher  : ${existing.length} Pflichten`)
-  console.log(`  Neu     : ${fresh.length} Pflichten`)
-  console.log(`  Gesamt  : ${merged.length} Pflichten`)
+  console.log(`  Vorher  : ${existing.length} | Neu übernommen: ${r.added.length} | Abgelehnt: ${r.rejected.length} | Duplikate: ${r.duplicates.length} | Abweichungen: ${r.changed.length}`)
+  console.log(`  Report  : ${report}`)
   console.log('═════════════════════════════════════════════════════')
 }
 

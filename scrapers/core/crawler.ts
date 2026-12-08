@@ -1,5 +1,5 @@
-import * as cheerio from 'cheerio'
-import { fetchHtml, extractLinks, extractPageText, closeBrowser } from './fetcher.js'
+import { fetchHtml, extractLinks, extractPageText, closeBrowser, BlockedError } from './fetcher.js'
+import { isAllowed, crawlDelayMs } from './robots.js'
 import { saveCheckpoint, loadCheckpoint, generateRunId } from './checkpoint.js'
 import type { DomainConfig } from '../config/seeds-foerderung.js'
 
@@ -45,7 +45,11 @@ class Semaphore {
     if (this.slots > 0) { this.slots--; return Promise.resolve() }
     return new Promise(r => this.queue.push(r))
   }
-  release() { this.queue.length > 0 ? this.queue.shift()!() : this.slots++ }
+  release() {
+    const next = this.queue.shift()
+    if (next) next()
+    else this.slots++
+  }
 }
 
 export interface CrawlOptions {
@@ -92,6 +96,8 @@ export async function crawlDomains(
   const sem = new Semaphore(concurrency)
   const sleep = (ms: number) => new Promise(r => setTimeout(r, ms))
   let processed = 0
+  const blockedDomains = new Set<string>()
+  let robotsSkipped = 0
 
   async function crawlUrl(item: QItem): Promise<void> {
     await sem.acquire()
@@ -102,6 +108,9 @@ export async function crawlDomains(
       if (!url.startsWith(cfg.origin)) return
       if (cfg.skipPatterns.some(re => re.test(url))) return
       if (visited.size >= cfg.maxPages) return
+
+      if (blockedDomains.has(item.domain)) return
+      if (!(await isAllowed(url))) { robotsSkipped++; return }
 
       visited.add(url)
       process.stdout.write(`  [${cfg.label}] ${url.replace(cfg.origin, '').slice(0, 70)} … `)
@@ -133,9 +142,14 @@ export async function crawlDomains(
         console.log(`  ── Checkpoint: ${pages.length} relevant, ${visited.size} besucht ──`)
       }
 
-      await sleep(delayMs + Math.random() * 400)
+      await sleep(Math.max(delayMs, await crawlDelayMs(item.domain)) + Math.random() * 400)
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err)
+      if (err instanceof BlockedError) {
+        blockedDomains.add(item.domain)
+        console.log(`✗ [BLOCKIERT] ${msg} – Domain wird für diesen Lauf nicht weiter abgerufen`)
+        return
+      }
       // Fehlertypen kategorisieren
       if (/429|rate.limit/i.test(msg)) console.log(`✗ [RATE-LIMIT] ${msg.slice(0, 80)}`)
       else if (/403|forbidden/i.test(msg)) console.log(`✗ [BLOCKED] ${msg.slice(0, 80)}`)
@@ -155,6 +169,8 @@ export async function crawlDomains(
   await closeBrowser()
 
   saveCheckpoint(runId, { runId, startedAt: new Date().toISOString(), visitedUrls: [...visited], pendingQueue: [], results: pages })
+  if (robotsSkipped) console.log(`[Crawler] ${robotsSkipped} URLs wegen robots.txt übersprungen`)
+  if (blockedDomains.size) console.log(`[Crawler] Blockiert/ratenlimitiert: ${[...blockedDomains].join(', ')}`)
   console.log(`\n[Crawler] Fertig – ${pages.length} relevante Seiten von ${visited.size} gecrawlt`)
   return { pages, htmlMap }
 }

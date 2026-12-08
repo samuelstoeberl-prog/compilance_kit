@@ -16,6 +16,8 @@ import { loadEnv } from './env.js'
 import { ALL_FUNDING_DOMAINS, PROGRAM_KEYWORDS } from './config/seeds-foerderung.js'
 import { crawlDomains } from './core/crawler.js'
 import { batchExtractFundings } from './processors/keyword-extractor.js'
+import { validateFunding } from './core/validate.js'
+import { mergeAdditive, writeReport } from './core/review.js'
 import type { Funding } from '../src/types.js'
 
 loadEnv()
@@ -33,14 +35,6 @@ const concurrency = parseInt(args.find(a => a.startsWith('--concurrency='))?.spl
 function loadExisting(): Funding[] {
   if (!existsSync(FUNDINGS_PATH)) return []
   return JSON.parse(readFileSync(FUNDINGS_PATH, 'utf-8'))
-}
-
-function mergeAndSave(existing: Funding[], fresh: Funding[]): Funding[] {
-  const map = new Map(existing.map(f => [f.id, f]))
-  for (const f of fresh) map.set(f.id, f)
-  const merged = Array.from(map.values()).sort((a, b) => (b.max_betrag ?? 0) - (a.max_betrag ?? 0))
-  writeFileSync(FUNDINGS_PATH, JSON.stringify(merged, null, 2))
-  return merged
 }
 
 async function main() {
@@ -77,13 +71,13 @@ async function main() {
 
   const fresh = batchExtractFundings(pages, htmlMap)
   const existing = loadExisting()
-  const merged = mergeAndSave(existing, fresh)
+  const r = mergeAdditive(existing, fresh, validateFunding, ['title', 'max_betrag', 'antrag_url', 'typ'])
+  writeFileSync(FUNDINGS_PATH, JSON.stringify(r.merged, null, 2) + '\n')
+  const report = writeReport('foerderung', r)
 
   console.log('\n══ Ergebnis ══════════════════════════════════════════')
-  console.log(`  Vorher  : ${existing.length} Programme`)
-  console.log(`  Neu     : ${fresh.length} Programme`)
-  console.log(`  Gesamt  : ${merged.length} Programme`)
-  console.log(`  Datei   : ${FUNDINGS_PATH}`)
+  console.log(`  Vorher  : ${existing.length} | Neu übernommen: ${r.added.length} | Abgelehnt: ${r.rejected.length} | Duplikate: ${r.duplicates.length} | Abweichungen: ${r.changed.length}`)
+  console.log(`  Report  : ${report}`)
   console.log('═════════════════════════════════════════════════════')
 }
 
