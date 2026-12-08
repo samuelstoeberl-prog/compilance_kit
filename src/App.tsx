@@ -32,7 +32,7 @@ function ProtectedRoute({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  const { profil, isLoadingProfil } = useProfil()
+  const { isLoadingProfil } = useProfil()
   const { isSignedIn, isLoaded } = useAuth()
 
   if (!isLoaded || isLoadingProfil) return <AuthLoadingSkeleton />
@@ -49,15 +49,9 @@ export default function App() {
         }
       />
 
-      {/* Onboarding: öffentlich – kein Login nötig */}
-      <Route
-        path="/onboarding"
-        element={
-          isSignedIn && profil
-            ? <Navigate to="/dashboard" replace />
-            : <Onboarding />
-        }
-      />
+      {/* Onboarding: öffentlich – kein Login nötig. Mit vorhandenem Profil dient es als Profil-Bearbeitung
+          (Zahnrad und „Tätigkeiten ändern" im Dashboard), daher keine Weiterleitung für Angemeldete. */}
+      <Route path="/onboarding" element={<Onboarding />} />
 
       {/* Preview: Hard-Lock nach Onboarding – zeigt Zahlen, erzwingt Anmeldung */}
       <Route

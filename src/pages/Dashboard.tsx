@@ -86,7 +86,9 @@ function toRegulationMitStatus(r: ApiRegulation): RegulationMitStatus {
 
 export default function Dashboard() {
   const { profil } = useProfil()
-  if (!profil) return <Navigate to="/" replace />
+  // Angemeldet, aber kein Profil (neues Gerät, nach Abmelden): zum Onboarding. Nicht auf "/" –
+  // das leitet Angemeldete wieder hierher und erzeugt eine Endlosschleife.
+  if (!profil) return <Navigate to="/onboarding" replace />
   return <DashboardView profil={profil} />
 }
 
