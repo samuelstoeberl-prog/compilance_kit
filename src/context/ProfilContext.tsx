@@ -67,7 +67,8 @@ export function ProfilProvider({ children }: { children: ReactNode }) {
     fetch(`${import.meta.env.VITE_API_URL ?? ''}/api/health`, {
       signal: AbortSignal.timeout(3000),
     })
-      .then(() => setBackendOnline(true))
+      // Nur eine echte JSON-Antwort zählt: Ohne Backend liefert Vercel für /api/* die SPA-Seite (HTML, Status 200)
+      .then(res => setBackendOnline(res.ok && (res.headers.get('content-type') ?? '').includes('application/json')))
       .catch(() => setBackendOnline(false))
   }, [])
 

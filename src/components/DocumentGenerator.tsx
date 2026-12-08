@@ -496,12 +496,14 @@ export default function DocumentGenerator({ regulation, profil, onComplete, onCl
         </div>
 
         {/* Status banner */}
-        <div className="mx-6 mt-5 rounded-xl p-4 flex gap-3 border bg-teal-light border-teal/30">
-          <span className="text-lg leading-none mt-0.5 text-teal-dark">✓</span>
+        <div className="mx-6 mt-5 rounded-xl p-4 flex gap-3 border bg-amber-light border-amber/30">
+          <span className="text-lg leading-none mt-0.5 text-amber-dark">!</span>
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-sans font-medium text-teal-dark">Vorlage fertig</p>
+            <p className="text-sm font-sans font-medium text-amber-dark">Muster – vor Verwendung prüfen</p>
             <p className="text-xs text-muted-dark font-sans mt-0.5">
-              Vorausgefüllt für: {profil.rechtsform} · {profil.branche} · {profil.bundesland}
+              Vorausgefüllt für: {profil.rechtsform} · {profil.branche} · {profil.bundesland}. Alle [PLATZHALTER]
+              ersetzen und das Dokument an Ihr Unternehmen anpassen; im Zweifel fachlich prüfen lassen.
+              Das Muster ist keine Rechtsberatung.
             </p>
           </div>
         </div>

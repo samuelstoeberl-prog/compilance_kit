@@ -85,9 +85,9 @@ export default function ApplicationWizard({ funding, profil, onClose }: Props) {
                   <span className={`text-2xl ${isEligible ? 'text-teal-dark' : 'text-amber-dark'}`}>{isEligible ? '✓' : '!'}</span>
                   <div>
                     <p className={`font-sans font-semibold text-sm ${isEligible ? 'text-teal-dark' : 'text-amber-dark'}`}>
-                      {isEligible ? 'Sie sind voraussichtlich antragsberechtigt' : 'Bitte Ausschlusskriterien manuell prüfen'}
+                      {isEligible ? 'Nach Ihren Profilangaben kein Ausschlussgrund erkannt' : 'Bitte Ausschlusskriterien manuell prüfen'}
                     </p>
-                    <p className="text-muted-dark text-xs font-sans mt-0.5">Angaben basieren auf Ihrem Unternehmensprofil</p>
+                    <p className="text-muted-dark text-xs font-sans mt-0.5">Vereinfachte Prüfung anhand Ihres Profils. Über die Förderfähigkeit entscheidet allein der Förderer.</p>
                   </div>
                 </div>
               </div>
@@ -172,10 +172,10 @@ export default function ApplicationWizard({ funding, profil, onClose }: Props) {
 
               <a href={funding.antrag_url} target="_blank" rel="noopener noreferrer"
                 className="block w-full bg-ink text-sand-light py-3 rounded-lg text-sm font-sans font-semibold text-center hover:bg-ink-light transition-colors">
-                Jetzt Antrag stellen →
+                Zur offiziellen Programmseite →
               </a>
               <p className="text-xs text-muted-dark font-sans text-center">
-                Sie werden zur offiziellen Antragsseite weitergeleitet.
+                Sie verlassen ComplianceKit. Bitte prüfen Sie dort die aktuellen Bedingungen und Fristen.
               </p>
             </div>
           )}
