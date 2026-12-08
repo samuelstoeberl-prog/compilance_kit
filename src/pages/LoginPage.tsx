@@ -54,7 +54,7 @@ export default function LoginPage() {
         {/* Footer */}
         <div className="relative border-t border-ink-border pt-5">
           <p className="text-muted text-xs font-mono leading-relaxed">
-            Datenschutz nach DSGVO · Hosting in Deutschland ·
+            Datenschutzhinweise nach DSGVO ·
             Daten werden nicht weiterverkauft
           </p>
         </div>

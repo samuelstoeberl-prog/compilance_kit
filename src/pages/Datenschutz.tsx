@@ -12,7 +12,8 @@ const BETREIBER = {
 // ──────────────────────────────────────────────────────────────────────────────
 
 export default function Datenschutz() {
-  const stand = new Date().toLocaleDateString('de-DE', { month: 'long', year: 'numeric' })
+  // Fester Stand: bei inhaltlichen Änderungen dieser Seite anpassen (kein automatisches "heute")
+  const stand = 'Dezember 2026'
 
   return (
     <div className="min-h-screen bg-sand-light">
@@ -40,8 +41,9 @@ export default function Datenschutz() {
               in Ihrem Browser (localStorage) – diese Daten verlassen Ihr Gerät nicht. Mit Login werden
               Ihr Unternehmensprofil und Ihr Compliance-Status zusätzlich in einer Cloud-Datenbank
               (Neon, USA) gespeichert, damit Sie geräteübergreifend darauf zugreifen können. Die
-              Anmeldung selbst läuft über Clerk, gehostet wird die App über Vercel. Es findet kein
-              Tracking, keine Analyse-Software und kein Einsatz von Marketing-Cookies statt.
+              Anmeldung selbst läuft über Clerk, gehostet wird die App über Vercel. Für eine
+              cookielose Reichweitenmessung nutzen wir Vercel Web Analytics (siehe 3 d). Es gibt kein
+              seitenübergreifendes Tracking und keine Marketing-Cookies.
             </p>
           </section>
 
@@ -123,6 +125,19 @@ export default function Datenschutz() {
                   </a>
                 </p>
               </div>
+
+              <div>
+                <p className="font-medium text-ink">d) Vercel Web Analytics (Vercel Inc., Anschrift wie unter c)</p>
+                <p className="mt-1">
+                  Verarbeitete Daten: aufgerufene Seite, verweisende Seite (Referrer), Browser, Betriebssystem,
+                  Gerätetyp und ungefähre Herkunft (Land). Es werden keine Cookies gesetzt und keine Daten auf
+                  Ihrem Gerät gespeichert. Besuche werden über einen aus der Anfrage gebildeten Hashwert
+                  unterschieden, der nach Angaben von Vercel nach 24 Stunden verworfen wird.
+                </p>
+                <p>Zweck: Reichweitenmessung, um zu erkennen, welche Seiten genutzt werden</p>
+                <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Verbesserung des Angebots)</p>
+                <p>Drittlandtransfer (USA): Standardvertragsklauseln (SCC) gemäß Art. 46 DSGVO</p>
+              </div>
             </div>
           </Section>
 
@@ -134,7 +149,8 @@ export default function Datenschutz() {
             </p>
             <p className="mt-3"><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> — Berechtigte Interessen</p>
             <p className="mt-1 text-muted-dark">
-              Sicherer und stabiler Betrieb der Anwendung (technische Zugriffslogs über Vercel).
+              Sicherer und stabiler Betrieb der Anwendung (technische Zugriffslogs über Vercel) sowie
+              cookielose Reichweitenmessung (Vercel Web Analytics).
             </p>
           </Section>
 
