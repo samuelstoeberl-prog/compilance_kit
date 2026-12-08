@@ -11,6 +11,7 @@ export default function SiteFooter() {
           zuständigen Stellen.
         </p>
         <nav className="flex gap-4 flex-shrink-0" aria-label="Rechtliches">
+          <Link to="/quellen" className="hover:text-ink">Quellen &amp; Stand</Link>
           <Link to="/datenschutz" className="hover:text-ink">Datenschutz</Link>
           <Link to="/impressum" className="hover:text-ink">Impressum</Link>
         </nav>

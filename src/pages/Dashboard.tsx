@@ -1,15 +1,15 @@
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import { useNavigate, Link } from 'react-router-dom'
+import { useNavigate, Navigate, Link } from 'react-router-dom'
 import { useProfil } from '../context/ProfilContext'
 import { filterRegulations, sortedFundings } from '../utils/filter'
 import { fetchFundings, fetchRegulations, type ApiFunding, type ApiRegulation } from '../api/client'
 import ApplicationWizard from '../components/ApplicationWizard'
 import DocumentGenerator, { buildDocument } from '../components/DocumentGenerator'
 import { downloadAsPDF, downloadAsDOCX } from '../utils/exportDoc'
-import regulationData from '../data/regulations.json'
-import fundingData from '../data/fundings.json'
+import { useDatenbestand, datenMeta, formatDatum } from '../data/loader'
+import { HerkunftHinweis } from '../components/Herkunft'
 import { CheckCircle, TrendingUp, Settings } from 'lucide-react'
-import type { Regulation, Funding, PflichtStatus, FundingMitScore, RegulationMitStatus, DokumentTyp } from '../types'
+import type { PflichtStatus, FundingMitScore, RegulationMitStatus, DokumentTyp, UnternehmensProfil } from '../types'
 
 type Tab = 'pflichten' | 'foerderungen' | 'dokumente'
 type StatusFilter = 'alle' | 'offen' | 'erledigt' | 'nicht_relevant'
@@ -60,6 +60,10 @@ const DOK_ABBR: Record<string, string> = {
   'arbeitsschutz-unterweisung':'AU',
 }
 
+function domainOf(url: string) {
+  try { return new URL(url).hostname.replace(/^www\./, '') } catch { return url }
+}
+
 // Konvertiert API-Typen in lokale Typen für Wizard/Generator-Kompatibilität
 function toFundingMitScore(f: ApiFunding): FundingMitScore {
   return {
@@ -81,8 +85,15 @@ function toRegulationMitStatus(r: ApiRegulation): RegulationMitStatus {
 }
 
 export default function Dashboard() {
-  const { profil, companyId, backendOnline, statusMap, setStatus, docTimestamps, setDocGenerated } = useProfil()
+  const { profil } = useProfil()
+  if (!profil) return <Navigate to="/" replace />
+  return <DashboardView profil={profil} />
+}
+
+function DashboardView({ profil }: { profil: UnternehmensProfil }) {
+  const { companyId, backendOnline, statusMap, setStatus, docTimestamps, setDocGenerated } = useProfil()
   const navigate = useNavigate()
+  const { daten, fehler: datenFehler, erneut: datenErneut } = useDatenbestand()
 
   // Daten-State
   const [apiRegs, setApiRegs] = useState<ApiRegulation[] | null>(null)
@@ -98,8 +109,6 @@ export default function Dashboard() {
   const [wizard, setWizard] = useState<FundingMitScore | null>(null)
   const [docGen, setDocGen] = useState<RegulationMitStatus | null>(null)
 
-  if (!profil) { navigate('/'); return null }
-
   // ── Daten laden: Backend wenn online, sonst lokale JSON ─────────────────────
   const loadData = useCallback(async () => {
     if (!backendOnline || !companyId) return
@@ -112,7 +121,7 @@ export default function Dashboard() {
       setApiFunds(fundsRes.items)
       setApiRegs(regsRes.items)
     } catch (err) {
-      console.warn('[Dashboard] API-Fehler, Fallback auf lokale Daten:', err)
+      console.warn('[Dashboard] Server-Fehler, Fallback auf lokale Daten:', err instanceof Error ? err.message : err)
     } finally {
       setLoading(false)
     }
@@ -123,13 +132,19 @@ export default function Dashboard() {
   // ── Datenquellen: API (primär) oder lokale JSON (Fallback) ───────────────────
   const allRegs: RegulationMitStatus[] = useMemo(() => {
     if (apiRegs) return apiRegs.map(toRegulationMitStatus)
-    return filterRegulations(regulationData as Regulation[], profil, statusMap)
-  }, [apiRegs, profil, statusMap])
+    return daten ? filterRegulations(daten.regulations, profil, statusMap) : []
+  }, [apiRegs, daten, profil, statusMap])
 
   const allFundings: FundingMitScore[] = useMemo(() => {
     if (apiFunds) return apiFunds.map(toFundingMitScore)
-    return sortedFundings(fundingData as Funding[], profil)
-  }, [apiFunds, profil])
+    if (!daten) return []
+    // Einträge mit offenem Hinweis (z. B. Programmseite nicht erreichbar) ans Ende, Reihenfolge sonst nach Score
+    return sortedFundings(daten.fundings, profil)
+      .sort((a, b) => Number(!!a.aenderungshinweis) - Number(!!b.aenderungshinweis))
+  }, [apiFunds, daten, profil])
+
+  const fundingsMitHinweis = useMemo(() => allFundings.filter(f => f.aenderungshinweis).length, [allFundings])
+  const regsMitHinweis = useMemo(() => allRegs.filter(r => r.aenderungshinweis).length, [allRegs])
 
   const dokRegs = useMemo(() => allRegs.filter(r => r.hat_dokument_generator), [allRegs])
 
@@ -172,47 +187,54 @@ export default function Dashboard() {
   )
 
   return (
-    <div className="min-h-screen bg-sand-light font-sans">
+    <div className="min-h-screen bg-sand-light font-sans flex flex-col">
 
       {/* Header */}
-      <header className="bg-white border-b border-sand-border px-8 py-4 flex items-center justify-between shadow-sm">
+      <header className="bg-white border-b border-sand-border px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
         <div className="flex items-center gap-4">
           <span className="font-serif text-ink text-xl font-bold">ComplianceKit</span>
-          <span className="text-sand-border text-lg">|</span>
-          <span className="text-sm text-muted font-sans">Compliance & Förderungen für KMU</span>
+          <span className="hidden sm:inline text-sand-border text-lg">|</span>
+          <span className="hidden sm:inline text-sm text-muted font-sans">Pflichten &amp; Förderungen für KMU</span>
         </div>
         <div className="flex items-center gap-3">
           <button onClick={() => navigate('/onboarding')}
             className="flex items-center gap-3 hover:opacity-70 transition-opacity text-sm font-sans bg-sand-light px-4 py-2 rounded-lg">
             <Settings size={16} />
             <span className="text-ink font-medium">{profil.name}</span>
-            <span className="text-muted">·</span>
-            <span className="text-muted">{profil.bundesland}</span>
-            <span className="text-muted">·</span>
-            <span className="text-muted">{profil.mitarbeiter} MA</span>
+            <span className="hidden md:inline text-muted">·</span>
+            <span className="hidden md:inline text-muted">{profil.bundesland}</span>
+            <span className="hidden md:inline text-muted">·</span>
+            <span className="hidden md:inline text-muted">{profil.mitarbeiter} MA</span>
           </button>
         </div>
       </header>
 
+      {datenFehler && (
+        <div role="alert" className="bg-danger-light border-b border-danger/30 px-4 sm:px-8 py-2 text-xs text-danger font-sans flex items-center gap-3">
+          Die Daten konnten nicht geladen werden. Bitte Verbindung prüfen.
+          <button onClick={datenErneut} className="underline">Erneut versuchen</button>
+        </div>
+      )}
+
       {/* Lade-Indikator */}
-      {loading && (
+      {(loading || (!daten && !datenFehler && !apiRegs)) && (
         <div className="h-0.5 bg-sand-border">
           <div className="h-full bg-teal animate-pulse w-full" />
         </div>
       )}
 
       {/* Tabs */}
-      <nav className="bg-white border-b border-sand-border px-6 flex gap-2">
+      <nav className="bg-white border-b border-sand-border px-2 sm:px-6 flex gap-2 overflow-x-auto">
         {tabBtn('pflichten',   'Pflichten',   allRegs.length,    <CheckCircle size={18} />)}
         {tabBtn('foerderungen','Förderungen', allFundings.length, <TrendingUp size={18} />)}
       </nav>
 
-      <div className="max-w-6xl mx-auto px-8 py-8">
+      <div className="max-w-6xl w-full mx-auto px-4 sm:px-8 py-8">
 
         {/* ── PFLICHTEN ── */}
         {activeTab === 'pflichten' && (
-          <div className="flex gap-6">
-            <aside className="w-48 flex-shrink-0 space-y-5">
+          <div className="flex flex-col md:flex-row gap-6">
+            <aside className="w-full md:w-48 flex-shrink-0 space-y-5">
               {/* Progress */}
               <div className="bg-white border border-sand-border rounded-xl p-4">
                 <div className="text-4xl font-serif text-ink leading-none">{pct}%</div>
@@ -223,7 +245,7 @@ export default function Dashboard() {
                   <div className="bg-ink h-1.5 rounded-full transition-all" style={{ width: `${pct}%` }} />
                 </div>
                 {backendOnline && companyId && (
-                  <p className="text-xs font-mono text-muted mt-2">↑ Live-Sync aktiv</p>
+                  <p className="text-xs font-mono text-muted mt-2">Auf dem Server gespeichert</p>
                 )}
               </div>
 
@@ -243,8 +265,16 @@ export default function Dashboard() {
                 ))}
               </div>
 
-              {/* Kategorie filter */}
-              <div>
+              {/* Kategorie filter – mobil als Auswahlfeld, ab md als Liste */}
+              <label className="block md:hidden">
+                <span className="text-xs font-mono text-muted uppercase tracking-wider px-1 mb-1 block">Kategorie</span>
+                <select value={kategorieFilter} onChange={e => setKategorieFilter(e.target.value)}
+                  className="w-full bg-white border border-sand-border rounded-lg px-3 py-2 text-sm text-ink font-sans">
+                  <option value="alle">Alle</option>
+                  {kategorien.map(k => <option key={k} value={k}>{k}</option>)}
+                </select>
+              </label>
+              <div className="hidden md:block">
                 <p className="text-xs font-mono text-muted uppercase tracking-wider px-1 mb-1">Kategorie</p>
                 <button onClick={() => setKategorieFilter('alle')}
                   className={`w-full text-left px-2.5 py-1.5 rounded-lg text-sm transition-colors ${
@@ -260,8 +290,25 @@ export default function Dashboard() {
             </aside>
 
             <main className="flex-1 min-w-0">
-              <div className="flex items-center justify-between mb-6">
-                <h1 className="font-serif text-2xl text-ink font-bold">Compliance-Pflichten</h1>
+              <div className="mb-6">
+                <h1 className="font-serif text-2xl text-ink font-bold">Ihre gesetzlichen Pflichten (Auswahl)</h1>
+                {regsMitHinweis > 0 && (
+                  <p className="text-xs font-sans text-amber-dark mt-1">
+                    {regsMitHinweis} Einträge mit Änderungshinweis – dort hat sich die zugrunde liegende Vorschrift oder Quelle geändert; die Darstellung ist noch nicht überarbeitet.
+                  </p>
+                )}
+                <p className="text-xs font-sans mt-1 text-muted-dark">
+                  {profil.merkmale?.length
+                    ? <>Berücksichtigte Tätigkeiten: {profil.merkmale.length} · </>
+                    : <>Manche Pflichten hängen an einer Tätigkeit (z. B. eigene Lkw, Lebensmittel, Gefahrgut) und werden erst angezeigt, wenn Sie sie angeben · </>}
+                  <Link to="/onboarding?schritt=3" className="underline hover:text-ink">
+                    {profil.merkmale?.length ? 'Tätigkeiten ändern' : 'Tätigkeiten angeben'}
+                  </Link>
+                </p>
+                <p className="text-xs text-muted font-sans mt-1">
+                  Vereinfachte Auswahl anhand Ihres Profils · Redaktionsstand {formatDatum(datenMeta.regulations.redaktionsstand)} ·{' '}
+                  <Link to="/quellen" className="underline hover:text-ink">Quellen &amp; Methodik</Link>
+                </p>
               </div>
 
               {/* Search */}
@@ -269,7 +316,7 @@ export default function Dashboard() {
                 <svg className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
                 </svg>
-                <input type="text" placeholder="Suchen..." value={search} onChange={e => setSearch(e.target.value)}
+                <input type="search" aria-label="Pflichten durchsuchen" placeholder="Suchen..." value={search} onChange={e => setSearch(e.target.value)}
                   className="w-full bg-white border border-sand-border rounded-lg pl-9 pr-4 py-2 text-sm text-ink placeholder-muted focus:outline-none focus:border-ink-border font-sans" />
                 {search && (
                   <button onClick={() => setSearch('')} className="absolute right-3 top-1/2 -translate-y-1/2 text-muted hover:text-ink text-lg leading-none">×</button>
@@ -286,7 +333,8 @@ export default function Dashboard() {
                         const next: PflichtStatus = reg.status === 'offen' ? 'erledigt'
                           : reg.status === 'erledigt' ? 'nicht_relevant' : 'offen'
                         setStatus(reg.id, next)
-                      }} title="Status wechseln"
+                      }} title="Status wechseln (offen → erledigt → nicht relevant)"
+                        aria-label={`Status: ${reg.status === 'erledigt' ? 'erledigt' : reg.status === 'nicht_relevant' ? 'nicht relevant' : 'offen'} – wechseln`}
                         className={`w-6 h-6 rounded-full flex-shrink-0 flex items-center justify-center text-xs font-bold transition-colors mt-0.5 ${
                           reg.status === 'erledigt' ? 'bg-teal text-white'
                           : reg.status === 'nicht_relevant' ? 'bg-sand-mid text-muted'
@@ -305,9 +353,17 @@ export default function Dashboard() {
                           </span>
                         </div>
                         <p className="text-xs text-muted-dark font-sans mt-0.5 leading-relaxed">{reg.beschreibung}</p>
-                        <div className="flex items-center gap-3 mt-1.5">
+                        <div className="flex items-center flex-wrap gap-x-3 gap-y-1 mt-1.5">
                           <span className="text-xs font-mono text-muted">{reg.rechtsgrundlage}</span>
+                          {reg.quelle_url && (
+                            <a href={reg.quelle_url} target="_blank" rel="noopener noreferrer"
+                              className="text-xs text-muted hover:text-ink transition-colors font-sans">
+                              {domainOf(reg.quelle_url)} ↗
+                            </a>
+                          )}
+                          {reg.stand && <span className="text-xs text-muted font-mono">Stand: {formatDatum(reg.stand)}</span>}
                         </div>
+                        <HerkunftHinweis eintrag={reg} />
                       </div>
 
                       {reg.hat_dokument_generator && (
@@ -332,15 +388,27 @@ export default function Dashboard() {
         {/* ── FÖRDERUNGEN ── */}
         {activeTab === 'foerderungen' && (
           <div>
-            <div className="flex items-center justify-between mb-5">
-              <h1 className="font-serif text-2xl text-ink font-bold">Förderungen & Steuervorteile</h1>
-              <span className="text-sm font-mono text-muted-dark">{allFundings.length} passende Programme</span>
+            <div className="flex flex-wrap items-end justify-between gap-2 mb-5">
+              <div>
+                <h1 className="font-serif text-2xl text-ink font-bold">Förderungen &amp; Steuervorteile</h1>
+                <p className="text-xs text-muted font-sans mt-1">
+                  Konditionen ändern sich häufig – maßgeblich ist die Seite des Förderers · Redaktionsstand {formatDatum(datenMeta.fundings.redaktionsstand)} ·{' '}
+                  <Link to="/quellen" className="underline hover:text-ink">Quellen &amp; Methodik</Link>
+                </p>
+              </div>
+              <span className="text-sm font-mono text-muted-dark">{allFundings.length} Programme, die passen könnten</span>
             </div>
+            {fundingsMitHinweis > 0 && (
+              <p className="mb-4 text-xs font-sans bg-amber-light text-amber-dark border border-amber/30 rounded-lg px-3 py-2">
+                Bei {fundingsMitHinweis} dieser Programme ist die verlinkte Programmseite derzeit nicht erreichbar oder es wurde eine
+                Änderung erkannt. Diese Einträge stehen am Ende der Liste und sind gekennzeichnet – bitte vor einer Entscheidung beim Förderer prüfen.
+              </p>
+            )}
             <div className="space-y-3">
               {allFundings.map(f => (
                 <div key={f.id} className="bg-white border border-sand-border rounded-xl hover:border-sand transition-colors">
-                  <div className="p-5 flex items-start gap-4">
-                    <div className={`flex-shrink-0 w-11 h-11 rounded-xl flex flex-col items-center justify-center border ${
+                  <div className="p-5 flex flex-col sm:flex-row sm:items-start gap-4">
+                    <div title="Übereinstimmung mit Ihrem Profil (vereinfachte Bewertung, keine Bewilligungschance)" className={`flex-shrink-0 w-11 h-11 rounded-xl flex flex-col items-center justify-center border ${
                       f.score >= 80 ? 'bg-teal-light border-teal/30'
                       : f.score >= 60 ? 'bg-amber-light border-amber/30'
                       : 'bg-sand-mid border-sand-border'
@@ -367,12 +435,20 @@ export default function Dashboard() {
                           {f.zins && ` · ${f.zins}`}
                         </p>
                       )}
+                      <HerkunftHinweis eintrag={f} />
                     </div>
 
-                    <a href={f.antrag_url} target="_blank" rel="noopener noreferrer"
-                      className="flex-shrink-0 text-xs bg-ink text-sand-light px-3 py-2 rounded-lg font-sans font-medium hover:bg-ink-light transition-colors whitespace-nowrap">
-                      Direkt beantragen ↗
-                    </a>
+                    <div className="flex-shrink-0 flex sm:flex-col items-center sm:items-end gap-2">
+                      <button onClick={() => setWizard(f)}
+                        className="text-xs bg-ink text-sand-light px-3 py-2 rounded-lg font-sans font-medium hover:bg-ink-light transition-colors whitespace-nowrap">
+                        Antrag vorbereiten
+                      </button>
+                      <a href={f.antrag_url} target="_blank" rel="noopener noreferrer"
+                        className="text-xs border border-sand-border text-ink px-3 py-2 rounded-lg font-sans hover:border-ink transition-colors whitespace-nowrap">
+                        Zum Programm ↗
+                      </a>
+                      {f.stand && <span className="text-[10px] text-muted font-mono">Stand: {formatDatum(f.stand)}</span>}
+                    </div>
                   </div>
                 </div>
               ))}
@@ -392,8 +468,8 @@ export default function Dashboard() {
             return true
           })
           return (
-            <div className="flex gap-0">
-              <aside className="w-64 flex-shrink-0 border-r border-sand-border pr-8 space-y-6 pt-1">
+            <div className="flex flex-col md:flex-row gap-6 md:gap-0">
+              <aside className="w-full md:w-64 flex-shrink-0 md:border-r border-sand-border md:pr-8 space-y-6 pt-1">
                 <div>
                   <div className="text-5xl font-serif text-ink leading-none">{genCount}/{dokRegs.length}</div>
                   <div className="text-xs font-mono text-muted uppercase tracking-widest mt-1">Generiert</div>
@@ -413,8 +489,11 @@ export default function Dashboard() {
                 </div>
               </aside>
 
-              <main className="flex-1 pl-8">
-                <h1 className="font-serif text-2xl text-ink font-bold mb-6">Compliance-Dokumente</h1>
+              <main className="flex-1 md:pl-8">
+                <h1 className="font-serif text-2xl text-ink font-bold">Muster-Dokumente</h1>
+                <p className="text-xs text-muted font-sans mt-1 mb-6">
+                  Vorausgefüllte Muster als Ausgangspunkt. Vor Verwendung Platzhalter ersetzen und an Ihr Unternehmen anpassen; keine Rechtsberatung.
+                </p>
                 <div className="divide-y divide-sand-border border-t border-sand-border">
                   {filtered.map(reg => {
                     const abbr = DOK_ABBR[reg.dokument_typ ?? ''] ?? '??'
@@ -451,7 +530,7 @@ export default function Dashboard() {
                               className="text-xs font-mono border border-teal/40 bg-teal-light text-teal-dark px-3 py-1.5 rounded hover:bg-teal/20 transition-colors">PDF ↗</button>
                           </div>
                         ) : (
-                          <button onClick={() => handleDownload('docx')}
+                          <button onClick={() => setDocGen(reg)}
                             className="text-xs font-mono border border-sand-border text-muted-dark px-3 py-1.5 rounded hover:border-ink hover:text-ink transition-colors flex-shrink-0">
                             Generieren →
                           </button>
@@ -480,6 +559,8 @@ export default function Dashboard() {
             <Link to="/datenschutz" className="hover:text-ink transition-colors">Datenschutz</Link>
             <span className="text-sand-border">|</span>
             <Link to="/statistik" className="hover:text-ink transition-colors">Statistik</Link>
+            <span className="text-sand-border">|</span>
+            <Link to="/quellen" className="hover:text-ink transition-colors">Quellen &amp; Stand</Link>
           </div>
         </div>
       </footer>
@@ -489,7 +570,7 @@ export default function Dashboard() {
         <DocumentGenerator
           regulation={docGen}
           profil={profil}
-          onComplete={id => { setStatus(id, 'erledigt'); setDocGen(null) }}
+          onComplete={id => { setDocGenerated(id); setStatus(id, 'erledigt'); setDocGen(null) }}
           onClose={() => setDocGen(null)}
         />
       )}

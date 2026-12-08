@@ -9,6 +9,7 @@ import LoginPage from './pages/LoginPage'
 import Impressum from './pages/Impressum'
 import Datenschutz from './pages/Datenschutz'
 import Statistik from './pages/Statistik'
+import Quellen from './pages/Quellen'
 
 function AuthLoadingSkeleton() {
   return (
@@ -86,6 +87,7 @@ export default function App() {
       <Route path="/impressum"   element={<Impressum />} />
       <Route path="/datenschutz" element={<Datenschutz />} />
       <Route path="/statistik"   element={<Statistik />} />
+      <Route path="/quellen"     element={<Quellen />} />
     </Routes>
   )
 }
