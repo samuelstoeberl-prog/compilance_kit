@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Navigate } from 'react-router-dom'
 import { SignIn } from '@clerk/clerk-react'
 import { useProfil } from '../context/ProfilContext'
 import { sortedFundings, filterRegulations } from '../utils/filter'
@@ -11,13 +11,11 @@ export default function PreviewPage() {
   const { profil } = useProfil()
   const navigate = useNavigate()
 
-  if (!profil) {
-    navigate('/onboarding')
-    return null
-  }
+  // Hooks vor jedem frühen Return aufrufen (Rules of Hooks)
+  const fundings = useMemo(() => (profil ? sortedFundings(fundingData as Funding[], profil) : []), [profil])
+  const regulations = useMemo(() => (profil ? filterRegulations(regulationData as Regulation[], profil, {}) : []), [profil])
 
-  const fundings = useMemo(() => sortedFundings(fundingData as Funding[], profil), [profil])
-  const regulations = useMemo(() => filterRegulations(regulationData as Regulation[], profil, {}), [profil])
+  if (!profil) return <Navigate to="/onboarding" replace />
   const offenCount = regulations.filter(r => r.status !== 'nicht_relevant').length
 
   return (

@@ -9,6 +9,7 @@ interface Props {
   onClose: () => void
 }
 
+// eslint-disable-next-line react-refresh/only-export-components -- betrifft nur Hot Reload in der Entwicklung
 export { buildDocument }
 
 const DOK_LABELS: Record<DokumentTyp, string> = {

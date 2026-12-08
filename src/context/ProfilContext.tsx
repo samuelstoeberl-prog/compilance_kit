@@ -77,7 +77,8 @@ export function ProfilProvider({ children }: { children: ReactNode }) {
     if (!clerkLoaded) return
 
     if (!userId) {
-      // Nutzer ausgeloggt – alles zurücksetzen
+      // Nutzer ausgeloggt – alles zurücksetzen (bewusstes Zurücksetzen nach Logout)
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setProfilState(null)
       setCompanyId(null)
       setStatusMap({})
@@ -183,6 +184,7 @@ export function ProfilProvider({ children }: { children: ReactNode }) {
   )
 }
 
+// eslint-disable-next-line react-refresh/only-export-components -- betrifft nur Hot Reload in der Entwicklung
 export function useProfil() {
   const ctx = useContext(ProfilContext)
   if (!ctx) throw new Error('useProfil must be used within ProfilProvider')

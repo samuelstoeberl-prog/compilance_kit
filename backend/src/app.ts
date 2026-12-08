@@ -46,7 +46,8 @@ app.use('/api/user', userRouter)
 // 404-Fallback
 app.use((req, res) => res.status(404).json({ error: `Route nicht gefunden: ${req.path}` }))
 
-// Globaler Fehler-Handler
+// Globaler Fehler-Handler (Express erkennt Fehler-Middleware nur an vier Parametern)
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 app.use((err: Error, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
   console.error('[Unhandled Error]', err)
   res.status(500).json({ error: 'Interner Serverfehler' })
