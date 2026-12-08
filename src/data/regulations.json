@@ -5,7 +5,7 @@
     "category": "Datenschutz",
     "beschreibung": "Datenschutzerklärung auf der Website und Verarbeitungsverzeichnis müssen vorliegen.",
     "rechtsgrundlage": "Art. 13 DSGVO",
-    "quelle_url": "https://dsgvo-gesetz.de/art-13-dsgvo/",
+    "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -200,7 +200,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.baua.de/"
+    }
   },
   {
     "id": "erste-hilfe-einrichtung",
@@ -221,7 +227,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "brandschutz-feuerschutz",
@@ -585,7 +597,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.baua.de/"
+    }
   },
   {
     "id": "meisterpflicht-handwerk",
@@ -652,7 +670,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "agb-ecommerce",
@@ -725,7 +749,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bzst.de/"
+    }
   },
   {
     "id": "berufsgenossenschaft-anmeldung",
@@ -788,7 +818,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bmas.de/"
+    }
   },
   {
     "id": "datev-buchfuehrungspflicht",
@@ -857,7 +893,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.baua.de/"
+    }
   },
   {
     "id": "sicherheitsbeauftragter",
@@ -878,7 +920,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "unfallmeldepflicht-bg",
@@ -899,7 +947,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "dguv-v3-elektropruefung",
@@ -920,7 +974,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "arbeitsstätten-grundpflichten",
@@ -1016,7 +1076,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.baua.de/"
+    }
   },
   {
     "id": "psa-bereitstellung",
@@ -1041,7 +1107,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "gewerbeabfallverordnung",
@@ -1049,7 +1121,7 @@
     "category": "Umwelt",
     "beschreibung": "Gewerbliche Abfälle müssen getrennt gesammelt und nachweisbar entsorgt werden (Papier, Glas, Kunststoff, Biomüll). Betriebe müssen Entsorgungsnachweise führen und auf Anfrage der Behörde vorlegen.",
     "rechtsgrundlage": "GewAbfV §3–§7",
-    "quelle_url": "https://www.gesetze-im-internet.de/gewabfv/",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewabfv_2017/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1087,7 +1159,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.umweltbundesamt.de/"
+    }
   },
   {
     "id": "schornsteinfeger-heizungspruefung",
@@ -1132,7 +1210,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "schaedlingsbekaempfung-dokumentation",
@@ -1248,7 +1332,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.dguv.de/"
+    }
   },
   {
     "id": "adr-gefahrguttransport",
@@ -1256,7 +1346,7 @@
     "category": "Recht",
     "beschreibung": "Unternehmen, die gefährliche Güter transportieren oder versenden, müssen ab bestimmten Mengen einen Gefahrgutbeauftragten mit ADR-Schein bestellen. Fahrer brauchen ADR-Schulungsbescheinigung.",
     "rechtsgrundlage": "GbV §1 / ADR Abschnitt 1.8.3",
-    "quelle_url": "https://www.gesetze-im-internet.de/ggvse/",
+    "quelle_url": "https://www.gesetze-im-internet.de/ggvseb/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1296,7 +1386,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.baua.de/"
+    }
   },
   {
     "id": "reach-sicherheitsdatenblatt",
@@ -1341,7 +1437,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bfarm.de/"
+    }
   },
   {
     "id": "btmg-betaeubungsmittel",
@@ -1370,7 +1472,7 @@
     "category": "Betriebssicherheit",
     "beschreibung": "Neubauten und wesentlich umgebaute Betriebsstätten mit Kundenverkehr müssen nach Landesbauordnung barrierefrei zugänglich sein (Rampen, stufenlose Eingänge, barrierefreie WC). Bestandsschutz gilt für Altbauten.",
     "rechtsgrundlage": "§39 MBO / Landesbauordnungen / DIN 18040-1",
-    "quelle_url": "https://www.bmk.gv.at/themen/bauen/barrierefreiheit.html",
+    "quelle_url": "https://www.bundesfachstelle-barrierefreiheit.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1487,7 +1589,7 @@
     "category": "Umwelt",
     "beschreibung": "Betriebe, bei denen Altöle anfallen (Kfz-Werkstätten, Industrie), müssen diese getrennt sammeln und ausschließlich über zugelassene Entsorgungsfachbetriebe entsorgen. Entsorgungsnachweis ist 3 Jahre aufzubewahren.",
     "rechtsgrundlage": "AltölV §2 / §5",
-    "quelle_url": "https://www.gesetze-im-internet.de/altoelv/",
+    "quelle_url": "https://www.gesetze-im-internet.de/alt_lv/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1544,7 +1646,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (Domain nicht auflösbar).",
+      "quelle_url": "https://www.zentralverband-friseure.de/"
+    }
   },
   {
     "id": "taetowierer-hygiene",
@@ -1566,7 +1674,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "kosmetik-eu-verordnung",
@@ -1596,7 +1710,7 @@
     "category": "Gewerbezulassung",
     "beschreibung": "Apotheken müssen klimatisierte Lagerräume (2–8 °C Kühlkette), verschlossene Giftzimmer (§15 ApBetrO), tägliche Temperaturkontrollen und eine approbierte Apothekenleitung vorweisen. Regelmäßige Besichtigung durch Pharmazieaufsicht.",
     "rechtsgrundlage": "ApBetrO §4–§16",
-    "quelle_url": "https://www.gesetze-im-internet.de/apobetrordg/",
+    "quelle_url": "https://www.gesetze-im-internet.de/apobetro_1987/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1729,7 +1843,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.vdi.de/"
+    }
   },
   {
     "id": "clp-gefahrstoffkennzeichnung",
@@ -1778,7 +1898,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.umweltbundesamt.de/"
+    }
   },
   {
     "id": "leuchtreklame-baugenehmigung",
@@ -1811,7 +1937,7 @@
     "category": "Recht",
     "beschreibung": "Wer Räume für einen anderen Zweck nutzt als genehmigt (z.B. Lager zu Büro, Wohnung zu Praxis), benötigt eine Nutzungsänderungsgenehmigung. Ohne Genehmigung drohen Rückbauforderungen und Bußgelder.",
     "rechtsgrundlage": "Landesbauordnungen §61–§63",
-    "quelle_url": "https://www.bmk.gv.at",
+    "quelle_url": "https://www.bauministerkonferenz.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -1871,7 +1997,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "kfz-werkstatt-zulassung",
@@ -2096,7 +2228,7 @@
     "category": "Datenschutz",
     "beschreibung": "Wer personenbezogene Daten im Auftrag verarbeitet (Cloud-Dienste, IT-Dienstleister, Steuerberater, Lohnbuchhaltung) muss mit dem Auftraggeber einen schriftlichen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO abschließen.",
     "rechtsgrundlage": "Art. 28 DSGVO",
-    "quelle_url": "https://dsgvo-gesetz.de/art-28-dsgvo/",
+    "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2113,9 +2245,9 @@
   },
   {
     "id": "reg-kschg",
-    "title": "Kuendigungsschutzgesetz",
+    "title": "Kündigungsschutzgesetz",
     "category": "Arbeitsrecht",
-    "beschreibung": "Schutz vor sozial ungerechtfertigten Kuendigungen in Betrieben mit mehr als 10 Beschaeftigten. Arbeitgeber muss personenbedingte, verhaltensbedingte oder betriebsbedingte Gruende nachweisen. Bei Massenentlassung: Anzeigepflicht nach §§ 17-22 KSchG.",
+    "beschreibung": "Schutz vor sozial ungerechtfertigten Kündigungen in Betrieben mit mehr als 10 Beschäftigten. Arbeitgeber muss personenbedingte, verhaltensbedingte oder betriebsbedingte Gründe nachweisen. Bei Massenentlassung: Anzeigepflicht nach §§ 17-22 KSchG.",
     "rechtsgrundlage": "§ 23 KSchG",
     "quelle_url": "https://www.gesetze-im-internet.de/kschg/",
     "gilt_fuer": {
@@ -2133,7 +2265,7 @@
     "id": "reg-betrvg-1",
     "title": "Betriebsrat - Wahlrecht",
     "category": "Arbeitsrecht",
-    "beschreibung": "In Betrieben mit mindestens 5 staendigen wahlberechtigten Arbeitnehmern kann ein Betriebsrat gewaehlt werden. Arbeitgeber muss Wahl ermoeglichen, vertrauensvoll zusammenarbeiten und informieren. Wahl alle 4 Jahre.",
+    "beschreibung": "In Betrieben mit mindestens 5 ständigen wahlberechtigten Arbeitnehmern kann ein Betriebsrat gewählt werden. Arbeitgeber muss Wahl ermöglichen, vertrauensvoll zusammenarbeiten und informieren. Wahl alle 4 Jahre.",
     "rechtsgrundlage": "§ 1 BetrVG",
     "quelle_url": "https://www.gesetze-im-internet.de/betrvg/",
     "gilt_fuer": {
@@ -2151,7 +2283,7 @@
     "id": "reg-betrvg-38",
     "title": "Betriebsratsmitglieder - Freistellung",
     "category": "Arbeitsrecht",
-    "beschreibung": "Ab 200 Beschaeftigten sind Betriebsratsmitglieder von der Arbeitsleistung freizustellen. Staffelung: 200-499: 1; 500-899: 2; 900-1499: 3; 1500-1999: 4 Freistellungen usw. Entgelt wird weiter gezahlt.",
+    "beschreibung": "Ab 200 Beschäftigten sind Betriebsratsmitglieder von der Arbeitsleistung freizustellen. Staffelung: 200-499: 1; 500-899: 2; 900-1499: 3; 1500-1999: 4 Freistellungen usw. Entgelt wird weiter gezahlt.",
     "rechtsgrundlage": "§ 38 Abs. 1 BetrVG",
     "quelle_url": "https://www.gesetze-im-internet.de/betrvg/__38.html",
     "gilt_fuer": {
@@ -2169,7 +2301,7 @@
     "id": "reg-dsb",
     "title": "Betrieblicher Datenschutzbeauftragter (DSB)",
     "category": "Datenschutz",
-    "beschreibung": "Unternehmen mit mehr als 20 Personen, die staendig mit automatisierter Verarbeitung personenbezogener Daten beschaeftigt sind, muessen einen DSB bestellen. Unabhaengig davon gilt die Pflicht bei bestimmten Hochrisikooperationen.",
+    "beschreibung": "Unternehmen mit mehr als 20 Personen, die ständig mit automatisierter Verarbeitung personenbezogener Daten beschäftigt sind, müssen einen DSB bestellen. Unabhängig davon gilt die Pflicht bei bestimmten Hochrisikooperationen.",
     "rechtsgrundlage": "§ 38 BDSG i.V.m. Art. 37-39 DSGVO",
     "quelle_url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
     "gilt_fuer": {
@@ -2187,7 +2319,7 @@
     "id": "reg-sgb-ix-schwerb",
     "title": "Schwerbehindertenquote (5 %)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Arbeitgeber mit jahresdurchschnittlich mindestens 20 Arbeitsplaetzen muessen 5 % der Plaetze mit schwerbehinderten Menschen besetzen. Ausgleichsabgabe 140-720 EUR/Monat/Platz. Jahresmeldung bis 31. Maerz.",
+    "beschreibung": "Arbeitgeber mit jahresdurchschnittlich mindestens 20 Arbeitsplätzen müssen 5 % der Plätze mit schwerbehinderten Menschen besetzen. Ausgleichsabgabe 140-720 EUR/Monat/Platz. Jahresmeldung bis 31. März.",
     "rechtsgrundlage": "§§ 154, 160 SGB IX",
     "quelle_url": "https://www.gesetze-im-internet.de/sgb_9_2018/",
     "gilt_fuer": {
@@ -2205,7 +2337,7 @@
     "id": "reg-sib-sgb-vii",
     "title": "Sicherheitsbeauftragter (§ 22 SGB VII)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Arbeitgeber mit mehr als 20 Arbeitnehmern muessen Sicherheitsbeauftragte bestellen. Anzahl und Qualifikation richten sich nach Art und Groesse des Betriebs gemaess Unfallverhuetungsvorschriften.",
+    "beschreibung": "Arbeitgeber mit mehr als 20 Arbeitnehmern müssen Sicherheitsbeauftragte bestellen. Anzahl und Qualifikation richten sich nach Art und Größe des Betriebs gemäß Unfallverhütungsvorschriften.",
     "rechtsgrundlage": "§ 22 SGB VII",
     "quelle_url": "https://www.gesetze-im-internet.de/sgb_7/",
     "gilt_fuer": {
@@ -2223,7 +2355,7 @@
     "id": "reg-fpfzg",
     "title": "Familienpflegezeit (FPfZG)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Beschaeftigte bei Arbeitgebern mit mehr als 25 Arbeitnehmern koennen ihre Arbeitszeit fuer bis zu 24 Monate reduzieren (mind. 15 h/Woche) zur Pflege naher Angehoerige. Rueckkehrrecht gesetzlich gesichert.",
+    "beschreibung": "Beschäftigte bei Arbeitgebern mit mehr als 25 Arbeitnehmern können ihre Arbeitszeit für bis zu 24 Monate reduzieren (mind. 15 h/Woche) zur Pflege naher Angehörige. Rückkehrrecht gesetzlich gesichert.",
     "rechtsgrundlage": "§ 2 FPfZG",
     "quelle_url": "https://www.gesetze-im-internet.de/fpfzg/",
     "gilt_fuer": {
@@ -2241,7 +2373,7 @@
     "id": "reg-entgtranspg",
     "title": "Entgelttransparenzgesetz",
     "category": "Arbeitsrecht",
-    "beschreibung": "Beschaeftigte koennen Auskunft ueber Vergleichsentgelte verlangen. Ab 2026 gilt EU-Lohntransparenzrichtlinie: Schwellenwert sinkt auf 100 MA. Stellenausschreibungen muessen ab 2026 eine Gehaltsrange enthalten.",
+    "beschreibung": "Beschäftigte können Auskunft über Vergleichsentgelte verlangen. Ab 2026 gilt EU-Lohntransparenzrichtlinie: Schwellenwert sinkt auf 100 MA. Stellenausschreibungen müssen ab 2026 eine Gehaltsrange enthalten.",
     "rechtsgrundlage": "§§ 10 ff. EntgTranspG; EU-RL 2023/970 (ab Juni 2026)",
     "quelle_url": "https://www.gesetze-im-internet.de/entgtranspg/",
     "gilt_fuer": {
@@ -2259,16 +2391,14 @@
     "id": "reg-drittelbg",
     "title": "Aufsichtsrat - Drittelbeteiligung (DrittelbG)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Kapitalgesellschaften mit 500 bis 2.000 Arbeitnehmern muessen Aufsichtsrat einrichten, in dem ein Drittel der Mitglieder von Arbeitnehmern gewaehlt wird.",
+    "beschreibung": "Kapitalgesellschaften mit 500 bis 2.000 Arbeitnehmern müssen Aufsichtsrat einrichten, in dem ein Drittel der Mitglieder von Arbeitnehmern gewählt wird.",
     "rechtsgrundlage": "§ 1 DrittelbG",
     "quelle_url": "https://www.gesetze-im-internet.de/drittelbg/",
     "gilt_fuer": {
       "rechtsformen": [
         "GmbH",
         "AG",
-        "AG",
-        "AG",
-        "eG"
+        "eG (Genossenschaft)"
       ],
       "branchen": [
         "alle"
@@ -2279,21 +2409,17 @@
   },
   {
     "id": "reg-mitbestg",
-    "title": "Aufsichtsrat - Paritaetische Mitbestimmung (MitbestG)",
+    "title": "Aufsichtsrat - Paritätische Mitbestimmung (MitbestG)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Unternehmen mit mehr als 2.000 Arbeitnehmern muessen paritaetisch besetzten Aufsichtsrat einrichten (50/50). Im Vorstand zwingend ein Arbeitsdirektor.",
+    "beschreibung": "Unternehmen mit mehr als 2.000 Arbeitnehmern müssen paritätisch besetzten Aufsichtsrat einrichten (50/50). Im Vorstand zwingend ein Arbeitsdirektor.",
     "rechtsgrundlage": "§ 1 MitbestG",
     "quelle_url": "https://www.gesetze-im-internet.de/mitbestg/",
     "gilt_fuer": {
       "rechtsformen": [
         "GmbH",
         "AG",
-        "AG",
-        "AG",
-        "OHG/KG",
-        "OHG/KG",
         "GmbH & Co. KG",
-        "eG"
+        "eG (Genossenschaft)"
       ],
       "branchen": [
         "alle"
@@ -2306,7 +2432,7 @@
     "id": "reg-hinschg",
     "title": "Hinweisgeberschutzgesetz - Interne Meldestelle",
     "category": "Compliance",
-    "beschreibung": "Unternehmen mit 50 oder mehr Beschaeftigten muessen interne Meldestellen fuer Whistleblowing einrichten. Eingangsbestaetigung 7 Tage, Rueckmeldung 3 Monate, Vertraulichkeit. Repressalien verboten.",
+    "beschreibung": "Unternehmen mit 50 oder mehr Beschäftigten müssen interne Meldestellen für Whistleblowing einrichten. Eingangsbestätigung 7 Tage, Rückmeldung 3 Monate, Vertraulichkeit. Repressalien verboten.",
     "rechtsgrundlage": "§§ 12-14 HinSchG",
     "quelle_url": "https://www.gesetze-im-internet.de/hinschg/",
     "gilt_fuer": {
@@ -2324,7 +2450,7 @@
     "id": "reg-milog",
     "title": "Gesetzlicher Mindestlohn (MiLoG)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Alle Arbeitnehmer haben Anspruch auf gesetzlichen Mindestlohn. Ab 01.01.2026: 13,90 EUR/h. Ausnahmen: Auszubildende, Pflichtpraktika bis 3 Monate, unter 18-Jaehrige ohne Berufsabschluss. Aufzeichnungspflicht bei Minijobbern.",
+    "beschreibung": "Alle Arbeitnehmer haben Anspruch auf gesetzlichen Mindestlohn. Ab 01.01.2026: 13,90 EUR/h. Ausnahmen: Auszubildende, Pflichtpraktika bis 3 Monate, unter 18-Jährige ohne Berufsabschluss. Aufzeichnungspflicht bei Minijobbern.",
     "rechtsgrundlage": "§ 1 MiLoG; Mindestlohnkommissions-Beschluss 2025",
     "quelle_url": "https://www.gesetze-im-internet.de/milog/",
     "gilt_fuer": {
@@ -2342,7 +2468,7 @@
     "id": "reg-lksg",
     "title": "Lieferkettensorgfaltspflichtengesetz",
     "category": "Reporting",
-    "beschreibung": "Unternehmen mit mindestens 1.000 in Deutschland beschaeftigten Arbeitnehmern muessen menschenrechtliche und umweltbezogene Sorgfaltspflichten in globalen Lieferketten einhalten. Jaehrlicher Bericht an BAFA.",
+    "beschreibung": "Unternehmen mit mindestens 1.000 in Deutschland beschäftigten Arbeitnehmern müssen menschenrechtliche und umweltbezogene Sorgfaltspflichten in globalen Lieferketten einhalten. Jährlicher Bericht an BAFA.",
     "rechtsgrundlage": "§§ 1 ff. LkSG",
     "quelle_url": "https://www.gesetze-im-internet.de/lksg/",
     "gilt_fuer": {
@@ -2360,7 +2486,7 @@
     "id": "reg-csrd",
     "title": "CSRD - Nachhaltigkeitsberichterstattung",
     "category": "Reporting",
-    "beschreibung": "Grosse Unternehmen muessen Nachhaltigkeitsbericht nach ESRS erstellen und pruefen lassen. Ab GJ 2025: mind. 2 von 3 Kriterien: > 250 MA, > 50 Mio. EUR Umsatz, > 25 Mio. EUR Bilanzsumme.",
+    "beschreibung": "Grosse Unternehmen müssen Nachhaltigkeitsbericht nach ESRS erstellen und prüfen lassen. Ab GJ 2025: mind. 2 von 3 Kriterien: > 250 MA, > 50 Mio. EUR Umsatz, > 25 Mio. EUR Bilanzsumme.",
     "rechtsgrundlage": "EU-RL 2022/2464 (CSRD); §§ 289b ff. HGB (DE)",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022L2464",
     "gilt_fuer": {
@@ -2382,7 +2508,7 @@
     "id": "reg-nis-2",
     "title": "NIS-2-Richtlinie - Cybersicherheitspflichten",
     "category": "IT-Sicherheit",
-    "beschreibung": "Unternehmen in 18 kritischen Sektoren muessen Cybersicherheitsmassnahmen ergreifen. Wesentliche Einrichtungen: > 250 MA und > 50 Mio. EUR Umsatz. Wichtige Einrichtungen: > 50 MA und > 10 Mio. EUR Umsatz. Vorfallsmeldung: 24h Fruehwarnung, 72h Vollmeldung.",
+    "beschreibung": "Unternehmen in 18 kritischen Sektoren müssen Cybersicherheitsmassnahmen ergreifen. Wesentliche Einrichtungen: > 250 MA und > 50 Mio. EUR Umsatz. Wichtige Einrichtungen: > 50 MA und > 10 Mio. EUR Umsatz. Vorfallsmeldung: 24h Frühwarnung, 72h Vollmeldung.",
     "rechtsgrundlage": "EU-RL 2022/2555 (NIS-2); NIS2UmsuCG (DE, 2025)",
     "quelle_url": "https://www.bsi.bund.de",
     "gilt_fuer": {
@@ -2414,7 +2540,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Berufsausbildungsgesetz (Mindestausbildungsvergütung)",
     "rechtsgrundlage": "BBiG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bbig_2005",
+    "quelle_url": "https://www.gesetze-im-internet.de/bbig_2005",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2431,7 +2557,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebsübergang Unterrichtungspflicht",
     "rechtsgrundlage": "BGB §613a",
-    "quelle_url": "https://gesetze-im-internet.de/bgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/bgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2446,7 +2572,7 @@
     "id": "reg-eu-ai-act",
     "title": "EU KI-Verordnung (AI Act)",
     "category": "IT-Sicherheit",
-    "beschreibung": "KI-Systeme werden nach Risikoklassen klassifiziert. Hochrisiko-KI benoetigt Konformitaetsbewertung. Verboten ab Feb. 2025: Social Scoring, manipulative KI, Echtzeit-Biometrie in der Oeffentlichkeit.",
+    "beschreibung": "KI-Systeme werden nach Risikoklassen klassifiziert. Hochrisiko-KI benötigt Konformitätsbewertung. Verboten ab Feb. 2025: Social Scoring, manipulative KI, Echtzeit-Biometrie in der Öffentlichkeit.",
     "rechtsgrundlage": "EU-VO 2024/1689",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689",
     "gilt_fuer": {
@@ -2470,7 +2596,7 @@
     "id": "reg-e-rechnung",
     "title": "E-Rechnungspflicht (B2B)",
     "category": "Steuer",
-    "beschreibung": "Phase 1 (01.01.2025): Empfangspflicht fuer alle Unternehmen. Phase 2 (01.01.2027): Versandpflicht fuer Unternehmen mit Vorjahresumsatz > 800.000 EUR. Phase 3 (01.01.2028): Versandpflicht fuer alle.",
+    "beschreibung": "Phase 1 (01.01.2025): Empfangspflicht für alle Unternehmen. Phase 2 (01.01.2027): Versandpflicht für Unternehmen mit Vorjahresumsatz > 800.000 EUR. Phase 3 (01.01.2028): Versandpflicht für alle.",
     "rechtsgrundlage": "§ 14 UStG (Wachstumschancengesetz 2024)",
     "quelle_url": "https://www.bundesfinanzministerium.de",
     "gilt_fuer": {
@@ -2486,9 +2612,9 @@
   },
   {
     "id": "reg-bfsg",
-    "title": "Barrierefreiheitsstaerkungsgesetz (BFSG)",
+    "title": "Barrierefreiheitsstärkungsgesetz (BFSG)",
     "category": "Verbraucherschutz",
-    "beschreibung": "Produkte und Dienstleistungen fuer Verbraucher muessen barrierefrei sein. Ausnahme: Kleinstunternehmen < 10 MA UND < 2 Mio. EUR Umsatz. WCAG 2.1 Level AA als Mindeststandard.",
+    "beschreibung": "Produkte und Dienstleistungen für Verbraucher müssen barrierefrei sein. Ausnahme: Kleinstunternehmen < 10 MA UND < 2 Mio. EUR Umsatz. WCAG 2.1 Level AA als Mindeststandard.",
     "rechtsgrundlage": "BFSG; EU-RL 2019/882 (EAA)",
     "quelle_url": "https://www.gesetze-im-internet.de/bfsg/",
     "gilt_fuer": {
@@ -2510,7 +2636,7 @@
     "id": "reg-hgb-241a",
     "title": "Bilanzierungspflicht - Einzelkaufleute (§ 241a HGB)",
     "category": "Steuer",
-    "beschreibung": "Einzelkaufleute sind befreit bei Unterschreitung beider Grenzen: Jahresumsatz <= 800.000 EUR und Jahresueberschuss <= 80.000 EUR. Personenhandelsgesellschaften stets buchfuehrungspflichtig.",
+    "beschreibung": "Einzelkaufleute sind befreit bei Unterschreitung beider Grenzen: Jahresumsatz <= 800.000 EUR und Jahresüberschuss <= 80.000 EUR. Personenhandelsgesellschaften stets buchführungspflichtig.",
     "rechtsgrundlage": "§§ 238, 241a HGB; § 141 AO",
     "quelle_url": "https://www.gesetze-im-internet.de/hgb/__241a.html",
     "gilt_fuer": {
@@ -2530,7 +2656,7 @@
     "id": "reg-hgb-325",
     "title": "Jahresabschluss-Offenlegung (§ 325 HGB)",
     "category": "Steuer",
-    "beschreibung": "Kapitalgesellschaften muessen Jahresabschluesse beim Bundesanzeiger einreichen. Frist: 12 Monate nach Geschaeftsjahresende. Ordnungsgeldverfahren durch Bundesamt fuer Justiz.",
+    "beschreibung": "Kapitalgesellschaften müssen Jahresabschlüsse beim Bundesanzeiger einreichen. Frist: 12 Monate nach Geschäftsjahresende. Ordnungsgeldverfahren durch Bundesamt für Justiz.",
     "rechtsgrundlage": "§ 325 HGB",
     "quelle_url": "https://www.gesetze-im-internet.de/hgb/__325.html",
     "gilt_fuer": {
@@ -2550,9 +2676,9 @@
   },
   {
     "id": "reg-hgb-267",
-    "title": "HGB-Groessenklassen (§ 267 HGB)",
+    "title": "HGB-Größenklassen (§ 267 HGB)",
     "category": "Steuer",
-    "beschreibung": "Kapitalgesellschaften werden in 4 Groessenklassen eingeteilt (Schwellenwerte ab GJ 2024). Klein: <= 7,5 Mio. EUR BS / <= 15 Mio. EUR UE / <= 50 MA. Mittel: <= 25 Mio. EUR BS / <= 50 Mio. EUR UE / <= 250 MA.",
+    "beschreibung": "Kapitalgesellschaften werden in 4 Größenklassen eingeteilt (Schwellenwerte ab GJ 2024). Klein: <= 7,5 Mio. EUR BS / <= 15 Mio. EUR UE / <= 50 MA. Mittel: <= 25 Mio. EUR BS / <= 50 Mio. EUR UE / <= 250 MA.",
     "rechtsgrundlage": "§§ 267, 267a HGB",
     "quelle_url": "https://www.gesetze-im-internet.de/hgb/__267.html",
     "gilt_fuer": {
@@ -2572,9 +2698,9 @@
   },
   {
     "id": "reg-wp-pflicht-316",
-    "title": "Jahresabschluss-Pflichtpruefung (§ 316 HGB)",
+    "title": "Jahresabschluss-Pflichtprüfung (§ 316 HGB)",
     "category": "Steuer",
-    "beschreibung": "Mittelgrosse und grosse Kapitalgesellschaften muessen Jahresabschluss durch Wirtschaftspruefer pruefen lassen. Kapitalmarktorientierte Unternehmen stets als grosse Gesellschaften behandelt.",
+    "beschreibung": "Mittelgrosse und grosse Kapitalgesellschaften müssen Jahresabschluss durch Wirtschaftsprüfer prüfen lassen. Kapitalmarktorientierte Unternehmen stets als grosse Gesellschaften behandelt.",
     "rechtsgrundlage": "§ 316 HGB",
     "quelle_url": "https://www.gesetze-im-internet.de/hgb/__316.html",
     "gilt_fuer": {
@@ -2596,7 +2722,7 @@
     "id": "reg-cbcr-offenlegung",
     "title": "Ertragsteuer-Informationsbericht (§ 342b HGB)",
     "category": "Steuer",
-    "beschreibung": "Grosse Unternehmen mit Umsatzerloesen > 750 Mio. EUR in zwei aufeinanderfolgenden GJ muessen jaehrlich Ertragsteuer-Informationsbericht veroeffentlichen (Public CbCR).",
+    "beschreibung": "Grosse Unternehmen mit Umsatzerlösen > 750 Mio. EUR in zwei aufeinanderfolgenden GJ müssen jährlich Ertragsteuer-Informationsbericht veröffentlichen (Public CbCR).",
     "rechtsgrundlage": "§§ 342b-342k HGB; EU-RL 2021/2101",
     "quelle_url": "https://www.gesetze-im-internet.de/hgb/__342b.html",
     "gilt_fuer": {
@@ -2617,7 +2743,7 @@
     "id": "reg-eu-ets-behg",
     "title": "CO2-Bepreisung - EU-Emissionshandel und BEHG",
     "category": "Umwelt",
-    "beschreibung": "Betreiber von Anlagen in Energie, Industrie, Luftfahrt und Schifffahrt muessen CO2-Zertifikate abgeben. Nationales BEHG: CO2-Preis 55 EUR/t (2025) fuer Gebaeude, Waerme und Verkehr.",
+    "beschreibung": "Betreiber von Anlagen in Energie, Industrie, Luftfahrt und Schifffahrt müssen CO2-Zertifikate abgeben. Nationales BEHG: CO2-Preis 55 EUR/t (2025) für Gebäude, Wärme und Verkehr.",
     "rechtsgrundlage": "EU-RL 2003/87/EG (ETS); TEHG (DE); BEHG",
     "quelle_url": "https://www.dehst.de",
     "gilt_fuer": {
@@ -2638,7 +2764,7 @@
     "id": "reg-energieaudit-edl-g",
     "title": "Energieaudit - EDL-G (alle 4 Jahre)",
     "category": "Umwelt",
-    "beschreibung": "Nicht-KMU (mehr als 250 MA ODER mehr als 50 Mio. EUR Umsatz) muessen alle vier Jahre Energieaudit nach DIN EN 16247 durchfuehren. Alternativ: ISO 50001 oder EMAS.",
+    "beschreibung": "Nicht-KMU (mehr als 250 MA ODER mehr als 50 Mio. EUR Umsatz) müssen alle vier Jahre Energieaudit nach DIN EN 16247 durchführen. Alternativ: ISO 50001 oder EMAS.",
     "rechtsgrundlage": "§ 8 EDL-G; EU-RL 2012/27/EU (EED)",
     "quelle_url": "https://www.bafa.de",
     "gilt_fuer": {
@@ -2656,7 +2782,7 @@
     "id": "reg-smart-meter-msbg",
     "title": "Smart-Meter-Pflicht (MsbG)",
     "category": "Umwelt",
-    "beschreibung": "Letztverbraucher mit Jahresstromverbrauch 6.000-100.000 kWh sowie Betreiber von EEG-/KWK-Anlagen ab 7 kW muessen Smart Meter einbauen lassen (Duldungspflicht).",
+    "beschreibung": "Letztverbraucher mit Jahresstromverbrauch 6.000-100.000 kWh sowie Betreiber von EEG-/KWK-Anlagen ab 7 kW müssen Smart Meter einbauen lassen (Duldungspflicht).",
     "rechtsgrundlage": "§§ 29-32 MsbG",
     "quelle_url": "https://www.bundesnetzagentur.de",
     "gilt_fuer": {
@@ -2667,13 +2793,19 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bundesnetzagentur.de/"
+    }
   },
   {
     "id": "reg-verpackg",
     "title": "Verpackungsgesetz - LUCID-Registrierungspflicht",
     "category": "Umwelt",
-    "beschreibung": "Hersteller von Verpackungen muessen sich im LUCID-Register registrieren und Verpackungen bei einem dualen System lizenzieren. Vollstaendigkeitserklaerung bis 15. Mai des Folgejahres.",
+    "beschreibung": "Hersteller von Verpackungen müssen sich im LUCID-Register registrieren und Verpackungen bei einem dualen System lizenzieren. Vollständigkeitserklärung bis 15. Mai des Folgejahres.",
     "rechtsgrundlage": "VerpackG; §§ 9, 15-17 VerpackG",
     "quelle_url": "https://www.verpackungsregister.org",
     "gilt_fuer": {
@@ -2696,7 +2828,7 @@
     "id": "reg-eudr",
     "title": "Entwaldungsfreie Lieferkette (EUDR)",
     "category": "Umwelt",
-    "beschreibung": "Unternehmen die Rinder, Kakao, Kaffee, Palmoel, Soja, Holz oder Kautschuk in die EU bringen muessen Entwaldungsfreiheit nachweisen. Georeferenzierte Herkunftsflaechen erforderlich.",
+    "beschreibung": "Unternehmen die Rinder, Kakao, Kaffee, Palmöl, Soja, Holz oder Kautschuk in die EU bringen müssen Entwaldungsfreiheit nachweisen. Georeferenzierte Herkunftsflächen erforderlich.",
     "rechtsgrundlage": "EU-VO 2023/1115 (EUDR)",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1115",
     "gilt_fuer": {
@@ -2717,7 +2849,7 @@
     "id": "reg-hwo-meisterpflicht",
     "title": "Meisterpflicht im zugelassenen Handwerk (HwO)",
     "category": "Arbeitsrecht",
-    "beschreibung": "In 41 zulassungspflichtigen Handwerken der Anlage A darf ein Betrieb nur gefuehrt werden wenn Inhaber oder Betriebsleiter die Meisterpruefung abgelegt hat.",
+    "beschreibung": "In 41 zulassungspflichtigen Handwerken der Anlage A darf ein Betrieb nur geführt werden wenn Inhaber oder Betriebsleiter die Meisterprüfung abgelegt hat.",
     "rechtsgrundlage": "§§ 1, 7, 8 HwO; Anlage A HwO",
     "quelle_url": "https://www.gesetze-im-internet.de/hwo/",
     "gilt_fuer": {
@@ -2740,7 +2872,7 @@
     "id": "reg-tse-pflicht",
     "title": "Elektronische Kassensysteme - TSE-Pflicht und Meldepflicht",
     "category": "Steuer",
-    "beschreibung": "Alle Unternehmen mit elektronischen Kassensystemen muessen diese mit zertifizierter TSE ausstatten und bis 31.07.2025 beim Finanzamt melden. Belegausgabepflicht. Aufbewahrungspflicht: 10 Jahre.",
+    "beschreibung": "Alle Unternehmen mit elektronischen Kassensystemen müssen diese mit zertifizierter TSE ausstatten und bis 31.07.2025 beim Finanzamt melden. Belegausgabepflicht. Aufbewahrungspflicht: 10 Jahre.",
     "rechtsgrundlage": "§ 146a AO; KassenSichV",
     "quelle_url": "https://www.bundesfinanzministerium.de",
     "gilt_fuer": {
@@ -2760,9 +2892,9 @@
   },
   {
     "id": "reg-gastro-mwst-7",
-    "title": "Gastronomie - Ermaessigter Umsatzsteuersatz 7 % auf Speisen",
+    "title": "Gastronomie - Ermäßigter Umsatzsteuersatz 7 % auf Speisen",
     "category": "Steuer",
-    "beschreibung": "Seit 01.01.2026 gilt dauerhaft 7 % auf Restaurant- und Verpflegungsdienstleistungen (Speisen). Getraenke bleiben beim Regelsteuersatz 19 %.",
+    "beschreibung": "Seit 01.01.2026 gilt dauerhaft 7 % auf Restaurant- und Verpflegungsdienstleistungen (Speisen). Getränke bleiben beim Regelsteuersatz 19 %.",
     "rechtsgrundlage": "§ 12 Abs. 2 Nr. 1 UStG; Steuerenderungsgesetz 2025",
     "quelle_url": "https://www.bundesfinanzministerium.de",
     "gilt_fuer": {
@@ -2784,7 +2916,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Massenentlassungsanzeige bei BA",
     "rechtsgrundlage": "KSchG §§17-22",
-    "quelle_url": "https://gesetze-im-internet.de/kschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/kschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2798,11 +2930,11 @@
   },
   {
     "id": "reg-branchenmindestlohn",
-    "title": "Branchenmindestloehne (AEntG)",
+    "title": "Branchenmindestlöhne (AEntG)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Branchenspezifische Mindestloehne gelten verbindlich fuer alle in Deutschland taetigen Arbeitgeber. Bau: ab April 2025 angepasst; Elektrohandwerk: 14,41 EUR/h; Dachdeckerhandwerk: 14,96-16,60 EUR/h; Gebaeudereiniger: 15-18,40 EUR/h.",
+    "beschreibung": "Branchenspezifische Mindestlöhne gelten verbindlich für alle in Deutschland tätigen Arbeitgeber. Bau: ab April 2025 angepasst; Elektrohandwerk: 14,41 EUR/h; Dachdeckerhandwerk: 14,96-16,60 EUR/h; Gebäudereiniger: 15-18,40 EUR/h.",
     "rechtsgrundlage": "§§ 3-8 AEntG; branchenspezifische Mindestlohn-TV",
-    "quelle_url": "https://www.gesetze-im-internet.de/aentg/",
+    "quelle_url": "https://www.gesetze-im-internet.de/aentg_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2821,11 +2953,11 @@
   },
   {
     "id": "reg-schwarzarbg-2a",
-    "title": "Schwarzarbeitsbekaempfung - Schriftformpflicht Arbeitsvertrag",
+    "title": "Schwarzarbeitsbekämpfung - Schriftformpflicht Arbeitsvertrag",
     "category": "Arbeitsrecht",
-    "beschreibung": "In Hochrisikobranchen (Bau, Gaststaettengewerbe, Gebaeudereinigung, Spedition, Fleischwirtschaft) muessen wesentliche Arbeitsbedingungen schriftlich festgehalten werden. Arbeitszeitaufzeichnung taeglich.",
+    "beschreibung": "In Hochrisikobranchen (Bau, Gaststättengewerbe, Gebäudereinigung, Spedition, Fleischwirtschaft) müssen wesentliche Arbeitsbedingungen schriftlich festgehalten werden. Arbeitszeitaufzeichnung täglich.",
     "rechtsgrundlage": "§ 2a SchwarzArbG; § 2 NachwG",
-    "quelle_url": "https://www.gesetze-im-internet.de/schwarzarbg/",
+    "quelle_url": "https://www.gesetze-im-internet.de/schwarzarbg_2004/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2845,9 +2977,9 @@
     "id": "reg-gefstoffv-asbest",
     "title": "Gefahrstoffverordnung - Asbest-Drei-Zonen-Modell",
     "category": "Arbeitsrecht",
-    "beschreibung": "Ueberarbeitetes Drei-Zonen-Modell fuer Asbestarbeiten (2025): Rote Zone (> 100.000 Fasern/m3), Gelbe Zone (10.000-100.000), Gruene Zone (< 10.000). Sachkundenachweis und Behoerdenanzeige bleiben erforderlich.",
+    "beschreibung": "Überarbeitetes Drei-Zonen-Modell für Asbestarbeiten (2025): Rote Zone (> 100.000 Fasern/m3), Gelbe Zone (10.000-100.000), Grüne Zone (< 10.000). Sachkundenachweis und Behördenanzeige bleiben erforderlich.",
     "rechtsgrundlage": "GefStoffV; TRGS 519; TRGS 910",
-    "quelle_url": "https://www.gesetze-im-internet.de/gefstoffv/",
+    "quelle_url": "https://www.gesetze-im-internet.de/gefstoffv_2010/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2863,11 +2995,11 @@
   },
   {
     "id": "reg-beg-iv-nachwg",
-    "title": "Digitaler Arbeitsvertrag (Buerokratieentlastungsgesetz IV)",
+    "title": "Digitaler Arbeitsvertrag (Bürokratieentlastungsgesetz IV)",
     "category": "Arbeitsrecht",
-    "beschreibung": "Seit 2025 koennen Arbeitsvertraege vollstaendig in Textform abgeschlossen werden. Nachweis wesentlicher Arbeitsbedingungen innerhalb 7 Tagen. Ausnahme: § 2a SchwarzArbG-Branchen muessen Schriftform wahren.",
+    "beschreibung": "Seit 2025 können Arbeitsverträge vollständig in Textform abgeschlossen werden. Nachweis wesentlicher Arbeitsbedingungen innerhalb 7 Tagen. Ausnahme: § 2a SchwarzArbG-Branchen müssen Schriftform wahren.",
     "rechtsgrundlage": "§ 2 NachwG (neu); BEG IV 2025",
-    "quelle_url": "https://www.gesetze-im-internet.de/nachweisgesetz/",
+    "quelle_url": "https://www.gesetze-im-internet.de/nachwg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2883,7 +3015,7 @@
     "id": "reg-dsa",
     "title": "EU Digital Services Act (DSA)",
     "category": "Verbraucherschutz",
-    "beschreibung": "DSA regelt Pflichten fuer Vermittlungsdienste. Alle: klares Impressum, Meldestelle fuer illegale Inhalte. Marktplaetze: Haendleridentitaeten pruefen. Sehr grosse Plattformen (> 45 Mio. EU-Nutzer): Risikoanalyse, Algorithmus-Transparenz.",
+    "beschreibung": "DSA regelt Pflichten für Vermittlungsdienste. Alle: klares Impressum, Meldestelle für illegale Inhalte. Marktplätze: Händleridentitäten prüfen. Sehr grosse Plattformen (> 45 Mio. EU-Nutzer): Risikoanalyse, Algorithmus-Transparenz.",
     "rechtsgrundlage": "EU-VO 2022/2065 (DSA)",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065",
     "gilt_fuer": {
@@ -2904,7 +3036,7 @@
     "id": "reg-dsgvo",
     "title": "DSGVO - Datenschutz-Grundverordnung",
     "category": "Datenschutz",
-    "beschreibung": "Die DSGVO gilt fuer alle Verantwortlichen die personenbezogene Daten verarbeiten. Kernpflichten: Rechtmaessige Grundlage, Datenschutzerklaerung, Verzeichnis der Verarbeitungstaetigkeiten, Datenpannenmeldung binnen 72h, Betroffenenrechte.",
+    "beschreibung": "Die DSGVO gilt für alle Verantwortlichen die personenbezogene Daten verarbeiten. Kernpflichten: Rechtmäßige Grundlage, Datenschutzerklärung, Verzeichnis der Verarbeitungstätigkeiten, Datenpannenmeldung binnen 72h, Betroffenenrechte.",
     "rechtsgrundlage": "EU-VO 2016/679 (DSGVO); BDSG",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679",
     "gilt_fuer": {
@@ -2920,9 +3052,9 @@
   },
   {
     "id": "reg-gwg",
-    "title": "Geldwaeschegesetz - Sorgfaltspflichten und Verdachtsmeldung",
+    "title": "Geldwäschegesetz - Sorgfaltspflichten und Verdachtsmeldung",
     "category": "Compliance",
-    "beschreibung": "Verpflichtete (Kreditinstitute, Finanzdienstleister, Rechtsanwaelte, Steuerberater, Notare, Immobilienmakler, Gueterhaendler ab 10.000 EUR Barzahlung, Kryptounternehmen) muessen Risikoanalyse, KYC, Verdachtsmeldung an FIU und 5-jaehrige Aufzeichnung sicherstellen.",
+    "beschreibung": "Verpflichtete (Kreditinstitute, Finanzdienstleister, Rechtsanwälte, Steuerberater, Notare, Immobilienmakler, Güterhändler ab 10.000 EUR Barzahlung, Kryptounternehmen) müssen Risikoanalyse, KYC, Verdachtsmeldung an FIU und 5-jährige Aufzeichnung sicherstellen.",
     "rechtsgrundlage": "§§ 1-58 GwG; EU-AMLD IV-VI",
     "quelle_url": "https://www.gesetze-im-internet.de/gwg_2017/",
     "gilt_fuer": {
@@ -2948,7 +3080,7 @@
     "id": "reg-prodsg-gpsr",
     "title": "Produktsicherheitsgesetz / EU-Produktsicherheitsverordnung (GPSR)",
     "category": "Verbraucherschutz",
-    "beschreibung": "Hersteller, Importeure und Haendler muessen sicherstellen dass ihre Produkte sicher sind. CE-Kennzeichnung, technische Unterlagen, Rueckverfolgbarkeit. Online-Marktplaetze muessen Sicherheitsnachweise einfordern.",
+    "beschreibung": "Hersteller, Importeure und Händler müssen sicherstellen dass ihre Produkte sicher sind. CE-Kennzeichnung, technische Unterlagen, Rückverfolgbarkeit. Online-Marktplätze müssen Sicherheitsnachweise einfordern.",
     "rechtsgrundlage": "EU-VO 2023/988 (GPSR); ProdSG",
     "quelle_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R0988",
     "gilt_fuer": {
@@ -2970,11 +3102,11 @@
   },
   {
     "id": "reg-gaststaettenrecht-laender",
-    "title": "Gaststaettenrecht - Erlaubnispflicht und Betriebsvorschriften",
-    "category": "Steuer",
-    "beschreibung": "Der Betrieb einer Gaststaette erfordert in den meisten Bundeslaendern eine behoerdliche Erlaubnis. Voraussetzungen: persoenliche Zuverlaessigkeit, Sachkundenachweis, HACCP-Konzept, Nichtraucherschutz, Jugendschutz.",
-    "rechtsgrundlage": "BayGastG; GaststaettenG Laender; GewO §§ 14 ff.; LMHV",
-    "quelle_url": "",
+    "title": "Gaststättenrecht – Erlaubnispflicht und Betriebsvorschriften",
+    "category": "Gewerbezulassung",
+    "beschreibung": "Der Betrieb einer Gaststätte erfordert je nach Bundesland eine behördliche Erlaubnis oder Anzeige. Typische Anforderungen: persönliche Zuverlässigkeit, Unterrichtungsnachweis (Lebensmittelhygiene), Nichtraucher- und Jugendschutz. Maßgeblich ist das jeweilige Landesrecht.",
+    "rechtsgrundlage": "GastG bzw. Landesgaststättengesetze; GewO",
+    "quelle_url": "https://www.gesetze-im-internet.de/gastg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -2993,7 +3125,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitszeitgesetz (max. 8h/Tag, 11h Ruhezeit)",
     "rechtsgrundlage": "ArbZG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/arbzg",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbzg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3010,7 +3142,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Sonn- und Feiertagsschutz",
     "rechtsgrundlage": "ArbZG §§9-13",
-    "quelle_url": "https://gesetze-im-internet.de/arbzg",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbzg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3027,7 +3159,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Bundesurlaubsgesetz (min. 24 Werktage)",
     "rechtsgrundlage": "BUrlG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/burlg",
+    "quelle_url": "https://www.gesetze-im-internet.de/burlg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3044,7 +3176,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Entgeltfortzahlung im Krankheitsfall (6 Wochen)",
     "rechtsgrundlage": "EFZG §§1-7",
-    "quelle_url": "https://gesetze-im-internet.de/entgfg",
+    "quelle_url": "https://www.gesetze-im-internet.de/entgfg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3061,7 +3193,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Nachweisgesetz (Arbeitsbedingungen schriftlich)",
     "rechtsgrundlage": "NachwG",
-    "quelle_url": "https://gesetze-im-internet.de/nachweisgesetz",
+    "quelle_url": "https://www.gesetze-im-internet.de/nachwg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3078,7 +3210,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Allgemeines Gleichbehandlungsgesetz",
     "rechtsgrundlage": "AGG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/agg",
+    "quelle_url": "https://www.gesetze-im-internet.de/agg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3095,7 +3227,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Teilzeit- und Befristungsgesetz (Teilzeitanspruch)",
     "rechtsgrundlage": "TzBfG §8",
-    "quelle_url": "https://gesetze-im-internet.de/tzbfg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tzbfg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3113,7 +3245,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Brückenteilzeit (1–5 Jahre befristet)",
     "rechtsgrundlage": "TzBfG §9a",
-    "quelle_url": "https://gesetze-im-internet.de/tzbfg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tzbfg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3131,7 +3263,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Mutterschutzgesetz (Beschäftigungsverbote, Kündigungsschutz)",
     "rechtsgrundlage": "MuSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/muschg_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/muschg_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3148,7 +3280,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Elternzeit",
     "rechtsgrundlage": "BEEG §15",
-    "quelle_url": "https://gesetze-im-internet.de/beeg",
+    "quelle_url": "https://www.gesetze-im-internet.de/beeg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3165,7 +3297,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Pflegezeit (bis 6 Monate)",
     "rechtsgrundlage": "PflegeZG",
-    "quelle_url": "https://gesetze-im-internet.de/pflegezg",
+    "quelle_url": "https://www.gesetze-im-internet.de/pflegezg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3183,7 +3315,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Jugendarbeitsschutzgesetz",
     "rechtsgrundlage": "JArbSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/jarbschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/jarbschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3200,7 +3332,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitnehmerüberlassungsgesetz (Erlaubnispflicht, max. 18 Monate, Equal Pay ab 9 Monate)",
     "rechtsgrundlage": "AÜG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/aueeg",
+    "quelle_url": "https://www.gesetze-im-internet.de/a_g/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3217,7 +3349,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitnehmer-Entsendegesetz (Branchenmindestlöhne)",
     "rechtsgrundlage": "AEntG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/aentg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aentg_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3234,7 +3366,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebliche Altersversorgung (Unverfallbarkeit, PSV)",
     "rechtsgrundlage": "BetrAVG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/betravg",
+    "quelle_url": "https://www.gesetze-im-internet.de/betravg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3251,7 +3383,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Schwerbehindertenquote 5% (Ausgleichsabgabe 140–720 €/Monat)",
     "rechtsgrundlage": "SGB IX §§154, 160",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_9_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_9_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3269,7 +3401,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Schwerbehinderung Kündigungsschutz (Zustimmung Integrationsamt)",
     "rechtsgrundlage": "SGB IX §§168-175",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_9_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_9_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3284,9 +3416,9 @@
     "id": "reg-sgb-ix-3",
     "title": "Betriebliches Eingliederungsmanagement BEM",
     "category": "Arbeitsrecht",
-    "beschreibung": "Betriebliches Eingliederungsmanagement BEM",
+    "beschreibung": "Sind Beschäftigte innerhalb eines Jahres länger als sechs Wochen ununterbrochen oder wiederholt arbeitsunfähig, muss der Arbeitgeber ein betriebliches Eingliederungsmanagement (BEM) anbieten.",
     "rechtsgrundlage": "SGB IX §167 Abs.2",
-    "quelle_url": "",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_9_2018/__167.html",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3303,7 +3435,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Heimarbeitsgesetz",
     "rechtsgrundlage": "HAG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/hag",
+    "quelle_url": "https://www.gesetze-im-internet.de/hag",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3320,7 +3452,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitnehmererfindungsgesetz (Vergütungspflicht)",
     "rechtsgrundlage": "ArbNErfG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/arbnerfg",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbnerfg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3337,7 +3469,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Lohnpfändung (Abführungspflicht)",
     "rechtsgrundlage": "ZPO §850",
-    "quelle_url": "https://gesetze-im-internet.de/zpo",
+    "quelle_url": "https://www.gesetze-im-internet.de/zpo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3354,7 +3486,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitszeugnis (einfach/qualifiziert)",
     "rechtsgrundlage": "GewO §109",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3371,7 +3503,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Digitaler Arbeitsvertrag (BEG IV, seit 2025)",
     "rechtsgrundlage": "NachwG §2",
-    "quelle_url": "https://gesetze-im-internet.de/nachweisgesetz",
+    "quelle_url": "https://www.gesetze-im-internet.de/nachwg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3388,7 +3520,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Saisonarbeit aus Drittstaaten (max. 8 Monate)",
     "rechtsgrundlage": "BeschV §15a",
-    "quelle_url": "https://gesetze-im-internet.de/beschv_2013",
+    "quelle_url": "https://www.gesetze-im-internet.de/beschv_2013",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3405,7 +3537,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Lohnpfändungsschutz Nettolohn",
     "rechtsgrundlage": "ZPO §850c",
-    "quelle_url": "https://gesetze-im-internet.de/zpo",
+    "quelle_url": "https://www.gesetze-im-internet.de/zpo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3422,7 +3554,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebsrat (Wahlrecht ab 5 AN)",
     "rechtsgrundlage": "BetrVG §1",
-    "quelle_url": "https://gesetze-im-internet.de/betrvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/betrvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3440,7 +3572,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebsrat Freistellung (ab 200 MA gestaffelt)",
     "rechtsgrundlage": "BetrVG §38",
-    "quelle_url": "https://gesetze-im-internet.de/betrvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/betrvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3458,7 +3590,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Sozialplan und Interessenausgleich",
     "rechtsgrundlage": "BetrVG §§111-113",
-    "quelle_url": "https://gesetze-im-internet.de/betrvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/betrvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3476,7 +3608,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Europäischer Betriebsrat",
     "rechtsgrundlage": "EBRG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/ebrg",
+    "quelle_url": "https://www.gesetze-im-internet.de/ebrg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3494,7 +3626,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "SE-Arbeitnehmerbeteiligung",
     "rechtsgrundlage": "SEBG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sebg",
+    "quelle_url": "https://www.gesetze-im-internet.de/sebg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3511,7 +3643,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Schwerbehindertenvertretung",
     "rechtsgrundlage": "SGB IX §§177ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_9_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_9_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3529,7 +3661,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Gefährdungsbeurteilung aller Arbeitsplätze (inkl. psychische Belastung)",
     "rechtsgrundlage": "ArbSchG §§5-6",
-    "quelle_url": "https://gesetze-im-internet.de/arbschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3546,7 +3678,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebsärzte und SIFA bestellen",
     "rechtsgrundlage": "ASiG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/asig",
+    "quelle_url": "https://www.gesetze-im-internet.de/asig",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3563,7 +3695,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Sicherheitsbeauftragter",
     "rechtsgrundlage": "SGB VII §22",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_7",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_7",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3581,7 +3713,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitsstättenverordnung (Beleuchtung, Lüftung, Temperatur, WCs)",
     "rechtsgrundlage": "ArbStättV",
-    "quelle_url": "https://gesetze-im-internet.de/arbstaettv_2004",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbst_ttv_2004/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3598,7 +3730,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Betriebssicherheitsverordnung (Arbeitsmittel, Druckbehälter, Aufzüge)",
     "rechtsgrundlage": "BetrSichV",
-    "quelle_url": "https://gesetze-im-internet.de/betrsichv",
+    "quelle_url": "https://www.gesetze-im-internet.de/betrsichv_2015/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3615,7 +3747,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Biostoffverordnung (Viren, Bakterien, Pilze am Arbeitsplatz)",
     "rechtsgrundlage": "BioStoffV",
-    "quelle_url": "https://gesetze-im-internet.de/biostoffv",
+    "quelle_url": "https://www.gesetze-im-internet.de/biostoffv_2013/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3632,7 +3764,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Lärm- und Vibrations-Arbeitsschutzverordnung",
     "rechtsgrundlage": "LärmVibrationsArbSchV",
-    "quelle_url": "https://gesetze-im-internet.de/laermvibrations-arbschv",
+    "quelle_url": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3649,7 +3781,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "PSA-Benutzungsverordnung (kostenlose Bereitstellung)",
     "rechtsgrundlage": "PSA-BV",
-    "quelle_url": "https://gesetze-im-internet.de/psa-bv",
+    "quelle_url": "https://www.gesetze-im-internet.de/psa-bv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3666,7 +3798,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Baustellenverordnung (SiGeKo, Sicherheitsplan)",
     "rechtsgrundlage": "BaustellV",
-    "quelle_url": "https://gesetze-im-internet.de/baustellv",
+    "quelle_url": "https://www.gesetze-im-internet.de/baustellv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3700,7 +3832,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Bildschirmarbeitsplatz (Blendschutz, Sehtest, Ergonomie)",
     "rechtsgrundlage": "ArbStättV ASR A6",
-    "quelle_url": "https://gesetze-im-internet.de/arbstaettv_2004",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbst_ttv_2004/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3717,7 +3849,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Arbeitsmedizinische Pflichtuntersuchungen (Lärm, Gefahrstoffe, Nacht)",
     "rechtsgrundlage": "ArbMedVV §§3-5",
-    "quelle_url": "https://gesetze-im-internet.de/arbmedvv",
+    "quelle_url": "https://www.gesetze-im-internet.de/arbmedvv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3734,7 +3866,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Strahlenschutzgesetz (Genehmigung + Strahlenschutzbeauftragter)",
     "rechtsgrundlage": "StrlSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/strlschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/strlschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3751,7 +3883,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "ATEX Explosionsschutz (Zoneneinteilung, Ex-Dokument)",
     "rechtsgrundlage": "GefStoffV §15; ATEX 2014/34/EU",
-    "quelle_url": "https://gesetze-im-internet.de/gefstoffv",
+    "quelle_url": "https://www.gesetze-im-internet.de/gefstoffv_2010/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3768,7 +3900,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Mutterschutz Gefährdungsbeurteilung",
     "rechtsgrundlage": "MuSchG §10",
-    "quelle_url": "https://gesetze-im-internet.de/muschg_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/muschg_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3785,7 +3917,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "SV-Meldepflicht und Beitragsabführung (GKV/RV/AV/PV)",
     "rechtsgrundlage": "SGB IV §§28a ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_4",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_4",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3836,7 +3968,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Midijob Übergangsbereich (603–2.000 €)",
     "rechtsgrundlage": "SGB IV §20 Abs.2",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_4",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_4",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3870,7 +4002,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Insolvenzgeldumlage (0,06% Bruttoentgelt)",
     "rechtsgrundlage": "SGB III §358",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_3",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_3",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3904,7 +4036,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "DEÜV-Meldeverfahren (Jahresmeldung bis 15.2.)",
     "rechtsgrundlage": "DEÜV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3921,7 +4053,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Entsendung A1-Bescheinigung (vor Entsendung)",
     "rechtsgrundlage": "SGB IV §4; VO 883/2004",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_4",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_4",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3955,7 +4087,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Kurzarbeitergeld Anzeige bei BA",
     "rechtsgrundlage": "SGB III §95",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_3",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_3",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3972,7 +4104,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Sozialversicherung Praktikanten (ab 3 Monate: SV-pflichtig)",
     "rechtsgrundlage": "SGB IV §7",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_4",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_4",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -3989,7 +4121,7 @@
     "category": "Steuer",
     "beschreibung": "Buchführungspflicht (Kaufleute, Bilanzierung)",
     "rechtsgrundlage": "HGB §§238, 241a",
-    "quelle_url": "https://gesetze-im-internet.de/hgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/hgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4006,7 +4138,7 @@
     "category": "Steuer",
     "beschreibung": "Jahresabschluss Offenlegung im Unternehmensregister",
     "rechtsgrundlage": "HGB §325",
-    "quelle_url": "https://gesetze-im-internet.de/hgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/hgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4023,7 +4155,7 @@
     "category": "Steuer",
     "beschreibung": "Pflichtprüfung durch Wirtschaftsprüfer",
     "rechtsgrundlage": "HGB §316",
-    "quelle_url": "https://gesetze-im-internet.de/hgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/hgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4058,7 +4190,7 @@
     "category": "Steuer",
     "beschreibung": "Umsatzsteuervoranmeldung (monatlich/quartalsweise, ELSTER)",
     "rechtsgrundlage": "UStG §18",
-    "quelle_url": "https://gesetze-im-internet.de/ustg_1980",
+    "quelle_url": "https://www.gesetze-im-internet.de/ustg_1980",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4075,7 +4207,7 @@
     "category": "Steuer",
     "beschreibung": "Lohnsteueranmeldung (ELSTER, AG haftet)",
     "rechtsgrundlage": "EStG §41a",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4092,7 +4224,7 @@
     "category": "Steuer",
     "beschreibung": "Aufbewahrungspflichten (10 J. Buchungsbelege, 6 J. sonstige)",
     "rechtsgrundlage": "AO §147; HGB §257",
-    "quelle_url": "https://gesetze-im-internet.de/ao_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/ao_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4126,7 +4258,7 @@
     "category": "Steuer",
     "beschreibung": "Kassensicherungsverordnung TSE (ELSTER-Meldung, Belegpflicht)",
     "rechtsgrundlage": "AO §146a; KassenSichV",
-    "quelle_url": "https://gesetze-im-internet.de/ao_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/ao_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4143,7 +4275,7 @@
     "category": "Steuer",
     "beschreibung": "Gewerbesteuer (Erklärung, Vorauszahlungen)",
     "rechtsgrundlage": "GewStG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/gewstg",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewstg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4160,7 +4292,7 @@
     "category": "Steuer",
     "beschreibung": "Körperschaftsteuer 15% + Soli",
     "rechtsgrundlage": "KStG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/kstg_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/kstg_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4177,7 +4309,7 @@
     "category": "Steuer",
     "beschreibung": "Verrechnungspreisdokumentation",
     "rechtsgrundlage": "AO §90 Abs.3; GAufzV",
-    "quelle_url": "https://gesetze-im-internet.de/ao_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/ao_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4211,7 +4343,7 @@
     "category": "Steuer",
     "beschreibung": "CbCR Ertragsteuer-Informationsbericht",
     "rechtsgrundlage": "HGB §§342b-342k",
-    "quelle_url": "https://gesetze-im-internet.de/hgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/hgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4228,7 +4360,7 @@
     "category": "Steuer",
     "beschreibung": "DAC7 Plattformmeldepflicht",
     "rechtsgrundlage": "PStTG; EU-RL 2021/514",
-    "quelle_url": "https://gesetze-im-internet.de/psttg",
+    "quelle_url": "https://www.gesetze-im-internet.de/psttg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4262,7 +4394,7 @@
     "category": "Steuer",
     "beschreibung": "Kleinunternehmerregelung USt (bis 25.000 € Vorjahresumsatz)",
     "rechtsgrundlage": "UStG §19",
-    "quelle_url": "https://gesetze-im-internet.de/ustg_1980",
+    "quelle_url": "https://www.gesetze-im-internet.de/ustg_1980",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4296,7 +4428,7 @@
     "category": "Steuer",
     "beschreibung": "ESt-Vorauszahlungen (15.3./15.6./15.9./15.12.)",
     "rechtsgrundlage": "EStG §37",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4330,7 +4462,7 @@
     "category": "Steuer",
     "beschreibung": "Publizitätsgesetz (Offenlegung große Nicht-KapGes)",
     "rechtsgrundlage": "PublG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/publg",
+    "quelle_url": "https://www.gesetze-im-internet.de/publg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4348,7 +4480,7 @@
     "category": "Steuer",
     "beschreibung": "Erbschaftsteuer Unternehmen (Verschonung 85%/100%, Behaltensfrist 7 J.)",
     "rechtsgrundlage": "ErbStG §§13a-13c",
-    "quelle_url": "https://gesetze-im-internet.de/erbstg_1974",
+    "quelle_url": "https://www.gesetze-im-internet.de/erbstg_1974",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4382,7 +4514,7 @@
     "category": "Datenschutz",
     "beschreibung": "Datenschutzbeauftragter DSB",
     "rechtsgrundlage": "BDSG §38; Art.37 DSGVO",
-    "quelle_url": "https://gesetze-im-internet.de/bdsg_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/bdsg_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4451,7 +4583,7 @@
     "category": "Datenschutz",
     "beschreibung": "Cookie-Pflicht/Einwilligung",
     "rechtsgrundlage": "TTDSG §25",
-    "quelle_url": "https://gesetze-im-internet.de/ttdsg",
+    "quelle_url": "https://www.gesetze-im-internet.de/ttdsg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4468,7 +4600,7 @@
     "category": "Datenschutz",
     "beschreibung": "Videoüberwachung (berechtigtes Interesse, Hinweispflicht)",
     "rechtsgrundlage": "BDSG §4; Art.6 DSGVO",
-    "quelle_url": "https://gesetze-im-internet.de/bdsg_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/bdsg_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4605,7 +4737,7 @@
     "category": "IT-Sicherheit",
     "beschreibung": "Datenbankschutz Urheberrecht",
     "rechtsgrundlage": "UrhG §§87a ff.",
-    "quelle_url": "https://gesetze-im-internet.de/urhg",
+    "quelle_url": "https://www.gesetze-im-internet.de/urhg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4622,7 +4754,7 @@
     "category": "IT-Sicherheit",
     "beschreibung": "Software-Lizenzrecht (Nutzung nur im Lizenzrahmen)",
     "rechtsgrundlage": "UrhG §69a",
-    "quelle_url": "https://gesetze-im-internet.de/urhg",
+    "quelle_url": "https://www.gesetze-im-internet.de/urhg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4673,7 +4805,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Impressumspflicht (Name, Anschrift, Kontakt)",
     "rechtsgrundlage": "TMG §5",
-    "quelle_url": "https://gesetze-im-internet.de/tmg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tmg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4682,7 +4814,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-netzdg",
@@ -4690,7 +4828,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Netzwerkdurchsetzungsgesetz NetzDG",
     "rechtsgrundlage": "NetzDG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/netzdg",
+    "quelle_url": "https://www.gesetze-im-internet.de/netzdg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4707,7 +4845,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Preisangabenverordnung PAngV (Gesamtpreis inkl. MwSt)",
     "rechtsgrundlage": "PAngV",
-    "quelle_url": "https://gesetze-im-internet.de/pangv",
+    "quelle_url": "https://www.gesetze-im-internet.de/pangv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4716,7 +4854,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-bgb-2",
@@ -4724,7 +4868,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Widerrufsrecht Online-Handel (14 Tage)",
     "rechtsgrundlage": "BGB §§312 ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/bgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4741,7 +4885,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "AGB-Recht (Transparenz, keine unangemessene Benachteiligung)",
     "rechtsgrundlage": "BGB §§305-310",
-    "quelle_url": "https://gesetze-im-internet.de/bgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/bgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4758,7 +4902,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Produkthaftung (Haftung ohne Verschulden)",
     "rechtsgrundlage": "ProdHaftG; EU-RL 2024/2853",
-    "quelle_url": "https://gesetze-im-internet.de/prodhaftg",
+    "quelle_url": "https://www.gesetze-im-internet.de/prodhaftg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4792,7 +4936,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Unlauterer Wettbewerb UWG (Werbung, Geschäftspraktiken)",
     "rechtsgrundlage": "UWG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/uwg_2004",
+    "quelle_url": "https://www.gesetze-im-internet.de/uwg_2004",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4826,7 +4970,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "E-Mail/Telefon-Werbung (Einwilligungspflicht)",
     "rechtsgrundlage": "UWG §7",
-    "quelle_url": "https://gesetze-im-internet.de/uwg_2004",
+    "quelle_url": "https://www.gesetze-im-internet.de/uwg_2004",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4843,7 +4987,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Verbraucherstreitbeilegung (Hinweispflicht)",
     "rechtsgrundlage": "VSBG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/vsbg",
+    "quelle_url": "https://www.gesetze-im-internet.de/vsbg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -4964,7 +5108,7 @@
     "category": "Umwelt",
     "beschreibung": "Nationales CO2-Preissystem BEHG (55 €/t 2025)",
     "rechtsgrundlage": "BEHG",
-    "quelle_url": "https://gesetze-im-internet.de/behg",
+    "quelle_url": "https://www.gesetze-im-internet.de/behg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5016,7 +5160,7 @@
     "category": "Umwelt",
     "beschreibung": "Kreislaufwirtschaftsgesetz (Abfallvermeidung, Nachweise gef. Abfall)",
     "rechtsgrundlage": "KrWG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/krwg",
+    "quelle_url": "https://www.gesetze-im-internet.de/krwg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5033,7 +5177,7 @@
     "category": "Umwelt",
     "beschreibung": "ElektroG (EAR-Registrierung, Rücknahmepflicht WEEE)",
     "rechtsgrundlage": "ElektroG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/elektrog_2015",
+    "quelle_url": "https://www.gesetze-im-internet.de/elektrog_2015",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5050,7 +5194,7 @@
     "category": "Umwelt",
     "beschreibung": "Batteriegesetz / EU-Batterie-VO (Rücknahme, Recycling, digit. Pass ab 2026)",
     "rechtsgrundlage": "BattG; EU-VO 2023/1542",
-    "quelle_url": "https://gesetze-im-internet.de/battg",
+    "quelle_url": "https://www.gesetze-im-internet.de/battg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5059,7 +5203,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-eu-vo-14",
@@ -5101,7 +5251,7 @@
     "category": "Umwelt",
     "beschreibung": "Gefahrstoffverordnung (Gefährdungsbeurteilung, Sicherheitsdatenblatt)",
     "rechtsgrundlage": "GefStoffV",
-    "quelle_url": "https://gesetze-im-internet.de/gefstoffv",
+    "quelle_url": "https://www.gesetze-im-internet.de/gefstoffv_2010/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5135,7 +5285,7 @@
     "category": "Umwelt",
     "beschreibung": "Wasserrecht Einleitungserlaubnis",
     "rechtsgrundlage": "WHG §§8ff.",
-    "quelle_url": "https://gesetze-im-internet.de/whg",
+    "quelle_url": "https://www.gesetze-im-internet.de/whg_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5152,7 +5302,7 @@
     "category": "Umwelt",
     "beschreibung": "BImSchG Anlagengenehmigung",
     "rechtsgrundlage": "BImSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bimschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bimschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5169,7 +5319,7 @@
     "category": "Umwelt",
     "beschreibung": "GEG Gebäudeenergiegesetz (Neubaustandards, Heizungsaustausch, Energieausweis)",
     "rechtsgrundlage": "GEG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/geg",
+    "quelle_url": "https://www.gesetze-im-internet.de/geg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5186,7 +5336,7 @@
     "category": "Umwelt",
     "beschreibung": "Bodenschutz / Altlastensanierung",
     "rechtsgrundlage": "BBodSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bbodschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bbodschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5203,7 +5353,7 @@
     "category": "Umwelt",
     "beschreibung": "Abfallentsorgungsnachweis gef. Abfälle",
     "rechtsgrundlage": "NachwV",
-    "quelle_url": "https://gesetze-im-internet.de/nachwv",
+    "quelle_url": "https://www.gesetze-im-internet.de/nachwv_2007/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5237,7 +5387,7 @@
     "category": "Umwelt",
     "beschreibung": "Sprengstoffrecht (Erlaubnis, Sachkunde)",
     "rechtsgrundlage": "SprengG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sprengstg",
+    "quelle_url": "https://www.gesetze-im-internet.de/sprengg_1976/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5254,7 +5404,7 @@
     "category": "Umwelt",
     "beschreibung": "Pflanzenschutzmittelrecht (Zulassung BVL, Sachkundepflicht)",
     "rechtsgrundlage": "PflSchG §25; VO 1107/2009",
-    "quelle_url": "https://gesetze-im-internet.de/pflschg_2012",
+    "quelle_url": "https://www.gesetze-im-internet.de/pflschg_2012",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5271,7 +5421,7 @@
     "category": "Umwelt",
     "beschreibung": "Biokraftstoffquote / THG-Minderungsquote (8,25% Energiegehalt 2025)",
     "rechtsgrundlage": "BImSchG §§37a ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bimschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bimschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5288,7 +5438,7 @@
     "category": "Umwelt",
     "beschreibung": "Altfahrzeugverordnung (Rücknahme, Recycling 95%)",
     "rechtsgrundlage": "AltfahrzeugV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5305,7 +5455,7 @@
     "category": "Umwelt",
     "beschreibung": "EEG Einspeisevergütung (Registrierung MaStR, Direktvermarktung)",
     "rechtsgrundlage": "EEG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/eeg_2023",
+    "quelle_url": "https://www.gesetze-im-internet.de/eeg_2014/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5322,7 +5472,7 @@
     "category": "Umwelt",
     "beschreibung": "KWKG Kraft-Wärme-Kopplung (Zuschlagszahlungen, BAFA)",
     "rechtsgrundlage": "KWKG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/kwkg_2016",
+    "quelle_url": "https://www.gesetze-im-internet.de/kwkg_2016",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5365,7 +5515,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://bundesnetzagentur.de/"
+    }
   },
   {
     "id": "reg-envkv",
@@ -5373,7 +5529,7 @@
     "category": "Umwelt",
     "beschreibung": "Energieverbrauchskennzeichnung A-G (Elektrogeräte)",
     "rechtsgrundlage": "EnVKV; EU-VO 2017/1369",
-    "quelle_url": "https://gesetze-im-internet.de/envkv",
+    "quelle_url": "https://www.gesetze-im-internet.de/envkv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5382,7 +5538,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-kav",
@@ -5390,7 +5552,7 @@
     "category": "Umwelt",
     "beschreibung": "Konzessionsabgabe (Energieversorger an Gemeinden)",
     "rechtsgrundlage": "KAV",
-    "quelle_url": "https://gesetze-im-internet.de/kav",
+    "quelle_url": "https://www.gesetze-im-internet.de/kav",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5407,7 +5569,7 @@
     "category": "Umwelt",
     "beschreibung": "Netzentgelttransparenz (Genehmigungspflicht BNetzA)",
     "rechtsgrundlage": "EnWG §20a",
-    "quelle_url": "https://gesetze-im-internet.de/enwg_2005",
+    "quelle_url": "https://www.gesetze-im-internet.de/enwg_2005",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5424,7 +5586,7 @@
     "category": "Umwelt",
     "beschreibung": "Fernwärme Preisregelung (Anschluss- und Versorgungspflicht)",
     "rechtsgrundlage": "AVBFernwärmeV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5441,13 +5603,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "BaFin Bankenlizenz (Eigenkapitalanforderungen CRR)",
     "rechtsgrundlage": "KWG §§1, 32; CRR",
-    "quelle_url": "https://gesetze-im-internet.de/kredwg",
+    "quelle_url": "https://www.gesetze-im-internet.de/kredwg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5458,13 +5623,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "MiFID II Wertpapierrecht (Wohlverhaltensregeln, Best Execution)",
     "rechtsgrundlage": "WpHG; MiFID II RL 2014/65",
-    "quelle_url": "https://gesetze-im-internet.de/wphg",
+    "quelle_url": "https://www.gesetze-im-internet.de/wphg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5475,13 +5643,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Versicherungsaufsicht Solvency II (SCR, Berichtspflichten)",
     "rechtsgrundlage": "VAG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/vag_2016",
+    "quelle_url": "https://www.gesetze-im-internet.de/vag_2016",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5492,13 +5663,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "PSD2 Zahlungsdienste (SCA, Open Banking)",
     "rechtsgrundlage": "ZAG; EU-RL 2015/2366",
-    "quelle_url": "https://gesetze-im-internet.de/zag_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/zag_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5533,6 +5707,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5540,13 +5717,21 @@
   {
     "id": "reg-gwg-2",
     "title": "Transparenzregister (wirtschaftlich Berechtigte)",
-    "category": "Finanzmarkt",
+    "category": "Compliance",
     "beschreibung": "Transparenzregister (wirtschaftlich Berechtigte)",
     "rechtsgrundlage": "GwG §§18-26c",
     "quelle_url": "https://transparenzregister.de",
     "gilt_fuer": {
       "rechtsformen": [
-        "alle"
+        "GmbH",
+        "UG (haftungsbeschränkt)",
+        "AG",
+        "gGmbH (gemeinnützig)",
+        "OHG",
+        "KG",
+        "GmbH & Co. KG",
+        "e.V. (Verein)",
+        "eG (Genossenschaft)"
       ],
       "branchen": [
         "alle"
@@ -5567,6 +5752,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "kapitalmarkt"
       ]
     },
     "hat_dokument_generator": false
@@ -5584,6 +5772,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "kapitalmarkt"
       ]
     },
     "hat_dokument_generator": false
@@ -5594,13 +5785,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Stimmrechtsmeldepflichten (3/5/10/…/75%)",
     "rechtsgrundlage": "WpHG §§33 ff.",
-    "quelle_url": "https://gesetze-im-internet.de/wphg",
+    "quelle_url": "https://www.gesetze-im-internet.de/wphg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "kapitalmarkt"
       ]
     },
     "hat_dokument_generator": false
@@ -5618,6 +5812,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "kapitalmarkt"
       ]
     },
     "hat_dokument_generator": false
@@ -5628,13 +5825,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Alternative Investmentfonds AIFMD (BaFin-Lizenz, Risikomanagement)",
     "rechtsgrundlage": "KAGB; EU-RL 2011/61",
-    "quelle_url": "https://gesetze-im-internet.de/kagb",
+    "quelle_url": "https://www.gesetze-im-internet.de/kagb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5662,7 +5862,7 @@
     "category": "Finanzmarkt",
     "beschreibung": "Bonitätsprüfungspflicht Verbraucherkredite",
     "rechtsgrundlage": "BGB §505a; VKrRL 2023",
-    "quelle_url": "https://gesetze-im-internet.de/bgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/bgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5679,13 +5879,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Zahlungsdienste SCA (2 Faktoren bei Online-Zahlung)",
     "rechtsgrundlage": "ZAG §55; PSD2 Art.97",
-    "quelle_url": "https://gesetze-im-internet.de/zag_2018",
+    "quelle_url": "https://www.gesetze-im-internet.de/zag_2018",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5696,13 +5899,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Börsenzulassung (Prospekt, laufende Meldepflichten)",
     "rechtsgrundlage": "BörsHG §§32 ff.",
-    "quelle_url": "https://gesetze-im-internet.de/boersehg",
+    "quelle_url": "https://www.gesetze-im-internet.de/b_rsg_2007/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "kapitalmarkt"
       ]
     },
     "hat_dokument_generator": false
@@ -5720,6 +5926,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -5730,7 +5939,7 @@
     "category": "Compliance",
     "beschreibung": "Antikorruption (Bestechung im Geschäftsverkehr strafbar)",
     "rechtsgrundlage": "StGB §§299-335b",
-    "quelle_url": "https://gesetze-im-internet.de/stgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/stgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5747,7 +5956,7 @@
     "category": "Compliance",
     "beschreibung": "Sanktionslisten-Prüfpflicht (EU/UN/US vor Geschäftsbeziehung)",
     "rechtsgrundlage": "AWG §17; EU-Sanktionsrecht",
-    "quelle_url": "https://gesetze-im-internet.de/awg_2013",
+    "quelle_url": "https://www.gesetze-im-internet.de/awg_2013",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5781,7 +5990,7 @@
     "category": "Compliance",
     "beschreibung": "Rüstungsexportkontrolle",
     "rechtsgrundlage": "KrWaffKontrG; AWG; AWV",
-    "quelle_url": "https://gesetze-im-internet.de/krwaffkontrg",
+    "quelle_url": "https://www.gesetze-im-internet.de/krwaffkontrg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5798,7 +6007,7 @@
     "category": "Compliance",
     "beschreibung": "Vergabe öffentlicher Aufträge (EU-Schwellenwerte)",
     "rechtsgrundlage": "GWB §§97ff.; VgV",
-    "quelle_url": "https://gesetze-im-internet.de/gwb",
+    "quelle_url": "https://www.gesetze-im-internet.de/gwb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5815,7 +6024,7 @@
     "category": "Compliance",
     "beschreibung": "Berufsgeheimnisschutz (Ärzte, Anwälte, Steuerberater)",
     "rechtsgrundlage": "StGB §203",
-    "quelle_url": "https://gesetze-im-internet.de/stgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/stgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5832,7 +6041,7 @@
     "category": "Compliance",
     "beschreibung": "VOB/B öffentliche Bauverträge (Abnahme, Mängelhaftung, Kündigung)",
     "rechtsgrundlage": "VOB/B",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5849,7 +6058,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Gewerbeanmeldung (Beginn, Änderung, Aufgabe)",
     "rechtsgrundlage": "GewO §14",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5866,7 +6075,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Bewachungsgewerbe (Zuverlässigkeit, IHK-Sachkundeprüfung)",
     "rechtsgrundlage": "GewO §34a; BewachV",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5883,7 +6092,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Immobilienmaklererlaubnis",
     "rechtsgrundlage": "GewO §34c",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5900,7 +6109,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Versicherungsvermittlung (IHK-Registrierung, Haftpflicht)",
     "rechtsgrundlage": "GewO §34d",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5917,7 +6126,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Finanzanlagenvermittlung (DIRANICO-Registrierung)",
     "rechtsgrundlage": "GewO §34f",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5934,7 +6143,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Meisterpflicht (41 Handwerke)",
     "rechtsgrundlage": "HwO §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/hwo",
+    "quelle_url": "https://www.gesetze-im-internet.de/hwo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5951,7 +6160,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Handwerkskammer Pflichtmitgliedschaft",
     "rechtsgrundlage": "HwO §§90ff.",
-    "quelle_url": "https://gesetze-im-internet.de/hwo",
+    "quelle_url": "https://www.gesetze-im-internet.de/hwo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5968,7 +6177,7 @@
     "category": "Gewerberecht",
     "beschreibung": "IHK Pflichtmitgliedschaft",
     "rechtsgrundlage": "IHKG §2",
-    "quelle_url": "https://gesetze-im-internet.de/ihkg",
+    "quelle_url": "https://www.gesetze-im-internet.de/ihkg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -5985,7 +6194,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Kartellverbot (Preisabsprachen)",
     "rechtsgrundlage": "GWB §1; Art.101 AEUV",
-    "quelle_url": "https://gesetze-im-internet.de/gwb",
+    "quelle_url": "https://www.gesetze-im-internet.de/gwb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6002,7 +6211,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Fusionskontrolle (ab 25 Mio. € DE-Umsatz beim BKartA)",
     "rechtsgrundlage": "GWB §§35-43",
-    "quelle_url": "https://gesetze-im-internet.de/gwb",
+    "quelle_url": "https://www.gesetze-im-internet.de/gwb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6019,7 +6228,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Insolvenzantragspflicht (max. 3 Wochen)",
     "rechtsgrundlage": "InsO §15a",
-    "quelle_url": "https://gesetze-im-internet.de/inso",
+    "quelle_url": "https://www.gesetze-im-internet.de/inso",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6036,7 +6245,7 @@
     "category": "Gewerberecht",
     "beschreibung": "GmbH-Gründung (min. 25.000 € Stammkapital, HR-Eintragung)",
     "rechtsgrundlage": "GmbHG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/gmbhg",
+    "quelle_url": "https://www.gesetze-im-internet.de/gmbhg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6053,7 +6262,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Haftung Geschäftsführer (persönlich bei Pflichtverletzung)",
     "rechtsgrundlage": "GmbHG §43",
-    "quelle_url": "https://gesetze-im-internet.de/gmbhg",
+    "quelle_url": "https://www.gesetze-im-internet.de/gmbhg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6070,7 +6279,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Vorstandshaftung AG (Business Judgement Rule)",
     "rechtsgrundlage": "AktG §93",
-    "quelle_url": "https://gesetze-im-internet.de/aktg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aktg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6087,7 +6296,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Corporate Governance DCGK (comply-or-explain)",
     "rechtsgrundlage": "DCGK; AktG §161",
-    "quelle_url": "https://gesetze-im-internet.de/aktg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aktg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6104,7 +6313,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Vergütungsbericht Vorstand (jährlich, HV-Abstimmung)",
     "rechtsgrundlage": "AktG §162; EU-AktionärsRL",
-    "quelle_url": "https://gesetze-im-internet.de/aktg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aktg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6121,7 +6330,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Markenschutz (Benutzungspflicht 5 J., DPMA-Anmeldung)",
     "rechtsgrundlage": "MarkenG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/markeng",
+    "quelle_url": "https://www.gesetze-im-internet.de/markeng",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6138,7 +6347,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Patentrecht (20 J. Schutz, DPMA-Anmeldung, Jahresgebühren)",
     "rechtsgrundlage": "PatG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/patg",
+    "quelle_url": "https://www.gesetze-im-internet.de/patg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6155,7 +6364,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Designrecht (25 J. Schutz, DPMA-Eintragung)",
     "rechtsgrundlage": "DesignG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/geschmmg",
+    "quelle_url": "https://www.gesetze-im-internet.de/geschmmg_2004/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6172,7 +6381,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Steuerberaterzulassung (Kammermitgliedschaft, Berufshaftpflicht)",
     "rechtsgrundlage": "StBerG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/stberg",
+    "quelle_url": "https://www.gesetze-im-internet.de/stberg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6189,7 +6398,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Pflichtversicherung KFZ (Haftpflicht, Mindestdeckungssummen)",
     "rechtsgrundlage": "PflVG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/pflvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/pflvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6206,7 +6415,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Telekommunikation Anzeige bei BNetzA",
     "rechtsgrundlage": "TKG §3",
-    "quelle_url": "https://gesetze-im-internet.de/tkg_2021",
+    "quelle_url": "https://www.gesetze-im-internet.de/tkg_2021",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6223,13 +6432,16 @@
     "category": "Gesundheit",
     "beschreibung": "Arzneimittelgesetz (Zulassung, GMP, Pharmakovigilanz)",
     "rechtsgrundlage": "AMG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/amg_1976",
+    "quelle_url": "https://www.gesetze-im-internet.de/amg_1976",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "arzneimittel_medizinprodukte"
       ]
     },
     "hat_dokument_generator": false
@@ -6247,6 +6459,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "arzneimittel_medizinprodukte"
       ]
     },
     "hat_dokument_generator": false
@@ -6257,7 +6472,7 @@
     "category": "Gesundheit",
     "beschreibung": "Infektionsschutzgesetz Meldepflicht",
     "rechtsgrundlage": "IfSG §§6-9",
-    "quelle_url": "https://gesetze-im-internet.de/ifsg",
+    "quelle_url": "https://www.gesetze-im-internet.de/ifsg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6274,13 +6489,16 @@
     "category": "Gesundheit",
     "beschreibung": "Apothekenrecht (Approbation, Rx-Arzneimittelpflicht)",
     "rechtsgrundlage": "ApoG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/apog",
+    "quelle_url": "https://www.gesetze-im-internet.de/apog",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "apotheke"
       ]
     },
     "hat_dokument_generator": false
@@ -6291,16 +6509,25 @@
     "category": "Gesundheit",
     "beschreibung": "Arzt-Approbation + GKV-Kassenzulassung",
     "rechtsgrundlage": "BÄO; SGB V",
-    "quelle_url": "https://gesetze-im-internet.de/baeppo",
+    "quelle_url": "https://www.gesetze-im-internet.de/baeppo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "arztpraxis_labor"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-sgb-v",
@@ -6308,7 +6535,7 @@
     "category": "Gesundheit",
     "beschreibung": "Krankenhaus Qualitätsbericht (jährlich, G-BA)",
     "rechtsgrundlage": "SGB V §137",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_5",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_5",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6325,13 +6552,16 @@
     "category": "Gesundheit",
     "beschreibung": "Pflegeversicherung Versorgungsvertrag",
     "rechtsgrundlage": "SGB XI §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_11",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_11",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "pflege_krankenhaus"
       ]
     },
     "hat_dokument_generator": false
@@ -6342,13 +6572,16 @@
     "category": "Gesundheit",
     "beschreibung": "Heimrecht Pflegeeinrichtungen (Betriebserlaubnis, Personalschlüssel)",
     "rechtsgrundlage": "Heimgesetze Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "pflege_krankenhaus"
       ]
     },
     "hat_dokument_generator": false
@@ -6366,6 +6599,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "arztpraxis_labor"
       ]
     },
     "hat_dokument_generator": false
@@ -6376,13 +6612,16 @@
     "category": "Transport",
     "beschreibung": "Fahrpersonalverordnung (Lenk-/Ruhezeiten, digitaler Fahrtenschreiber)",
     "rechtsgrundlage": "VO 561/2006; FPersV",
-    "quelle_url": "https://gesetze-im-internet.de/fpersv",
+    "quelle_url": "https://www.gesetze-im-internet.de/fpersv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
-        "alle"
+        "Transport & Logistik"
+      ],
+      "merkmale": [
+        "nutzfahrzeuge"
       ]
     },
     "hat_dokument_generator": false
@@ -6393,7 +6632,7 @@
     "category": "Transport",
     "beschreibung": "Berufskraftfahrer Qualifikation (Grundqualifikation + Weiterbildung alle 5 J.)",
     "rechtsgrundlage": "BKrFQG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bkrfqg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bkrfqg_2020/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6410,7 +6649,7 @@
     "category": "Transport",
     "beschreibung": "Gefahrgutrecht ADR (Gefahrzettel, Gefahrgutbeauftragter)",
     "rechtsgrundlage": "GGVSEB; ADR",
-    "quelle_url": "https://gesetze-im-internet.de/ggvseb",
+    "quelle_url": "https://www.gesetze-im-internet.de/ggvseb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6427,13 +6666,13 @@
     "category": "Transport",
     "beschreibung": "Güterkraftverkehrserlaubnis EU-Lizenz",
     "rechtsgrundlage": "GüKG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/guerkg",
+    "quelle_url": "https://www.gesetze-im-internet.de/g_kg_1998/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
-        "alle"
+        "Transport & Logistik"
       ]
     },
     "hat_dokument_generator": false
@@ -6444,13 +6683,16 @@
     "category": "Transport",
     "beschreibung": "Personenbeförderungsgesetz (Bus, Taxi, Mietwagen: Konzession)",
     "rechtsgrundlage": "PBefG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/pbefg",
+    "quelle_url": "https://www.gesetze-im-internet.de/pbefg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "personenbefoerderung"
       ]
     },
     "hat_dokument_generator": false
@@ -6461,13 +6703,16 @@
     "category": "Transport",
     "beschreibung": "LKW-Maut (ab 3,5 t zGM, alle Bundesstraßen)",
     "rechtsgrundlage": "BFStrMG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bfstrmg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bfstrmg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
-        "alle"
+        "Transport & Logistik"
+      ],
+      "merkmale": [
+        "nutzfahrzeuge"
       ]
     },
     "hat_dokument_generator": false
@@ -6478,7 +6723,7 @@
     "category": "Transport",
     "beschreibung": "Luftfahrtrecht (Betriebsgenehmigung LBA, Drohnen)",
     "rechtsgrundlage": "LuftVG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/luftvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/luftvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6495,13 +6740,16 @@
     "category": "Transport",
     "beschreibung": "Binnenschifffahrtsrecht (Zulassung Schiff, Schifferführerschein)",
     "rechtsgrundlage": "BinSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/binnschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/binschg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "luft_schiene_wasser"
       ]
     },
     "hat_dokument_generator": false
@@ -6512,13 +6760,16 @@
     "category": "Transport",
     "beschreibung": "Bahnrecht Eisenbahn (Sicherheitsbescheinigung EBA)",
     "rechtsgrundlage": "AEG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/aeg_1994",
+    "quelle_url": "https://www.gesetze-im-internet.de/aeg_1994",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "luft_schiene_wasser"
       ]
     },
     "hat_dokument_generator": false
@@ -6529,13 +6780,18 @@
     "category": "Lebensmittelrecht",
     "beschreibung": "HACCP-Konzept (Eigenkontrolle, Dokumentation, Schulung)",
     "rechtsgrundlage": "VO 852/2004; LMHV",
-    "quelle_url": "https://gesetze-im-internet.de/lmhv",
+    "quelle_url": "https://www.gesetze-im-internet.de/lmhv_2007/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
-        "alle"
+        "Gastronomie & Cafés",
+        "Hotellerie & Beherbergung"
+      ],
+      "merkmale": [
+        "lebensmittel",
+        "fleisch"
       ]
     },
     "hat_dokument_generator": false
@@ -6552,7 +6808,11 @@
         "alle"
       ],
       "branchen": [
-        "alle"
+        "Gastronomie & Cafés",
+        "Hotellerie & Beherbergung"
+      ],
+      "merkmale": [
+        "lebensmittel"
       ]
     },
     "hat_dokument_generator": false
@@ -6563,7 +6823,7 @@
     "category": "Lebensmittelrecht",
     "beschreibung": "LFGB (Inverkehrbringen Lebensmittel und Bedarfsgegenstände)",
     "rechtsgrundlage": "LFGB §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/lfgb",
+    "quelle_url": "https://www.gesetze-im-internet.de/lfgb",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6587,6 +6847,9 @@
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "bio"
       ]
     },
     "hat_dokument_generator": false
@@ -6597,13 +6860,16 @@
     "category": "Lebensmittelrecht",
     "beschreibung": "Fleischhygiene (amtliche Tierärztin, Genusstauglichkeitskennzeichnung)",
     "rechtsgrundlage": "VO 854/2004; Tier-LMHV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "fleisch"
       ]
     },
     "hat_dokument_generator": false
@@ -6631,13 +6897,16 @@
     "category": "Lebensmittelrecht",
     "beschreibung": "Tabakerzeugniskontrolle (Warnhinweise, Track-and-Trace)",
     "rechtsgrundlage": "TabakerzG; EU-RL 2014/40",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "tabak"
       ]
     },
     "hat_dokument_generator": false
@@ -6648,7 +6917,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Baugenehmigung (Landesbauordnungen, Bebauungsplan)",
     "rechtsgrundlage": "BauGB; LBO Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6665,7 +6934,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "WEG Hausverwaltung (IHK-Zertifizierungspflicht ab 2022)",
     "rechtsgrundlage": "WEG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/weg",
+    "quelle_url": "https://www.gesetze-im-internet.de/woeigg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6682,7 +6951,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "MaBV Makler/Bauträger (gesonderte Buchführung, Mindestversicherung)",
     "rechtsgrundlage": "MaBV §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/mabv",
+    "quelle_url": "https://www.gesetze-im-internet.de/mabv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6691,7 +6960,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-schwarzarbg",
@@ -6699,7 +6974,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Schwarzarbeitsgesetz Schriftform (Bau, Gastro, Gebäudereinigung, Spedition)",
     "rechtsgrundlage": "SchwarzArbG §2a",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6716,7 +6991,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Asbest Drei-Zonen-Modell (Sachkundepflicht, seit 2025)",
     "rechtsgrundlage": "GefStoffV; TRGS 519",
-    "quelle_url": "https://gesetze-im-internet.de/gefstoffv",
+    "quelle_url": "https://www.gesetze-im-internet.de/gefstoffv_2010/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6733,7 +7008,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Werkvertrag Generalunternehmer-Haftung (Mindestlohn Subunternehmer)",
     "rechtsgrundlage": "AEntG §14",
-    "quelle_url": "https://gesetze-im-internet.de/aentg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aentg_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6767,7 +7042,7 @@
     "category": "Umwelt",
     "beschreibung": "Tierschutzgesetz (artgerechte Haltung, Betäubungspflicht)",
     "rechtsgrundlage": "TierSchG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/tierschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tierschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6784,7 +7059,7 @@
     "category": "Umwelt",
     "beschreibung": "Tierseuchenrecht (Meldepflicht, Bestandsregister)",
     "rechtsgrundlage": "TierGesG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/tiergesg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tiergesg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6801,7 +7076,7 @@
     "category": "Umwelt",
     "beschreibung": "Forstrecht (Wiederaufforstungspflicht nach Einschlag)",
     "rechtsgrundlage": "BWaldG; Länder",
-    "quelle_url": "https://gesetze-im-internet.de/bwaldg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bwaldg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6818,7 +7093,7 @@
     "category": "Umwelt",
     "beschreibung": "Düngemittelrecht (Zulassung, Schwermetallgrenzwerte)",
     "rechtsgrundlage": "DüngeG; DüMV",
-    "quelle_url": "https://gesetze-im-internet.de/duengg",
+    "quelle_url": "https://www.gesetze-im-internet.de/d_ngg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6835,7 +7110,7 @@
     "category": "Umwelt",
     "beschreibung": "Direktzahlungen Landwirte (jährlicher Antrag, Konditionalität)",
     "rechtsgrundlage": "EU-VO 2021/2116",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6852,7 +7127,7 @@
     "category": "Steuer",
     "beschreibung": "Gaststättenerlaubnis (Zuverlässigkeit, HACCP, Nichtraucherschutz)",
     "rechtsgrundlage": "GastG Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6886,7 +7161,7 @@
     "category": "Steuer",
     "beschreibung": "Branchenmindestlohn Bau (AEntG, Generalunternehmerhaftung)",
     "rechtsgrundlage": "AEntG; Bau-Mindestlohn-TV",
-    "quelle_url": "https://gesetze-im-internet.de/aentg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aentg_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6903,7 +7178,7 @@
     "category": "Steuer",
     "beschreibung": "Reisegewerbekarte (außerhalb fester Niederlassung)",
     "rechtsgrundlage": "GewO §§55-61a",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6920,7 +7195,7 @@
     "category": "Steuer",
     "beschreibung": "Jugendschutz Alkohol/Tabak (Werbeverbot an Minderjährige)",
     "rechtsgrundlage": "JuSchG §6",
-    "quelle_url": "https://gesetze-im-internet.de/juschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/juschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6954,7 +7229,7 @@
     "category": "Produktrecht",
     "beschreibung": "Niederspannungsrichtlinie LVD (50V–1000V, CE)",
     "rechtsgrundlage": "1. ProdSV; LVD 2014/35",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6971,7 +7246,7 @@
     "category": "Produktrecht",
     "beschreibung": "EMV-Richtlinie (elektromagnetische Emissionen, CE)",
     "rechtsgrundlage": "EMVG; EMV-RL 2014/30",
-    "quelle_url": "https://gesetze-im-internet.de/emvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/emvg_2016/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -6988,7 +7263,7 @@
     "category": "Produktrecht",
     "beschreibung": "Funkanlagen-Richtlinie RED (WLAN, Bluetooth, Mobilfunk)",
     "rechtsgrundlage": "FuAg; RED 2014/53",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7005,7 +7280,7 @@
     "category": "Produktrecht",
     "beschreibung": "Druckgeräterichtlinie PED",
     "rechtsgrundlage": "14. ProdSV; DGRL 2014/68",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7039,13 +7314,16 @@
     "category": "Produktrecht",
     "beschreibung": "Spielzeugrichtlinie (CE, Sicherheitsanforderungen, Alterseinstufung)",
     "rechtsgrundlage": "SpielzV; RL 2009/48/EG",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "spielzeug"
       ]
     },
     "hat_dokument_generator": false
@@ -7073,13 +7351,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Rechtsanwaltszulassung (Kammermitgliedschaft, Berufspflichten)",
     "rechtsgrundlage": "BRAO §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/brao",
+    "quelle_url": "https://www.gesetze-im-internet.de/brao",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "rechtsberatung"
       ]
     },
     "hat_dokument_generator": false
@@ -7090,13 +7371,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Notarzulassung (staatliche Bestellung, Amtspflichten)",
     "rechtsgrundlage": "BNotO §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/bnoto",
+    "quelle_url": "https://www.gesetze-im-internet.de/bnoto",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "rechtsberatung"
       ]
     },
     "hat_dokument_generator": false
@@ -7107,13 +7391,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Wirtschaftsprüfer Bestellung (WPK, Unabhängigkeitspflichten)",
     "rechtsgrundlage": "WPO §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/wpo",
+    "quelle_url": "https://www.gesetze-im-internet.de/wipro/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "steuer_wp"
       ]
     },
     "hat_dokument_generator": false
@@ -7124,13 +7411,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Steuerberaterzulassung (Kammer, Berufshaftpflicht)",
     "rechtsgrundlage": "StBerG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/stberg",
+    "quelle_url": "https://www.gesetze-im-internet.de/stberg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "steuer_wp"
       ]
     },
     "hat_dokument_generator": false
@@ -7141,13 +7431,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Architekt (Kammermitgliedschaft, Studium + Praxis)",
     "rechtsgrundlage": "ArchG Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "architektur"
       ]
     },
     "hat_dokument_generator": false
@@ -7158,13 +7451,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Apotheker Approbation",
     "rechtsgrundlage": "ApoApprobO",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "apotheke"
       ]
     },
     "hat_dokument_generator": false
@@ -7175,13 +7471,16 @@
     "category": "Berufsrecht",
     "beschreibung": "Öffentlich bestellter Sachverständiger",
     "rechtsgrundlage": "GewO §36",
-    "quelle_url": "https://gesetze-im-internet.de/gewo",
+    "quelle_url": "https://www.gesetze-im-internet.de/gewo",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "sachverstaendige_labore"
       ]
     },
     "hat_dokument_generator": false
@@ -7209,7 +7508,7 @@
     "category": "Compliance",
     "beschreibung": "Glücksspielstaatsvertrag GlüStV (Lizenz je Produkt, Spielerschutz)",
     "rechtsgrundlage": "GlüStV 2021 §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7226,7 +7525,7 @@
     "category": "Compliance",
     "beschreibung": "Rundfunklizenz / Medienrecht (Streaming-Zulassung, Programmvorschriften)",
     "rechtsgrundlage": "MStV; Landesmediengesetze",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7243,7 +7542,7 @@
     "category": "Compliance",
     "beschreibung": "Presserecht Impressum Print (verantwortlicher Redakteur)",
     "rechtsgrundlage": "LPG Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7260,7 +7559,7 @@
     "category": "Verbraucherschutz",
     "beschreibung": "Barrierefreiheit öffentliche Stellen (WCAG 2.1, Erklärungspflicht)",
     "rechtsgrundlage": "BITV 2.0; BGG §§12a-12k",
-    "quelle_url": "https://gesetze-im-internet.de/bitv_2_0",
+    "quelle_url": "https://www.gesetze-im-internet.de/bitv_2_0",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7294,7 +7593,7 @@
     "category": "Compliance",
     "beschreibung": "Vergaberecht Unterschwelle UVgO (3 Angebote, Dokumentation)",
     "rechtsgrundlage": "UVgO 2017",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7311,7 +7610,7 @@
     "category": "Compliance",
     "beschreibung": "Tariftreue öffentliche Aufträge",
     "rechtsgrundlage": "TVgG Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7328,7 +7627,7 @@
     "category": "Finanzmarkt",
     "beschreibung": "Prospekthaftung Vermögensanlagen (ab 20 Anleger oder 100.000 €)",
     "rechtsgrundlage": "VermAnlG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/vermogeanlg_2011",
+    "quelle_url": "https://www.gesetze-im-internet.de/vermanlg/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7345,7 +7644,7 @@
     "category": "Umwelt",
     "beschreibung": "Klimaschutzgesetz Sektorziele-Monitoring",
     "rechtsgrundlage": "KSG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/ksg",
+    "quelle_url": "https://www.gesetze-im-internet.de/ksg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7362,7 +7661,7 @@
     "category": "Umwelt",
     "beschreibung": "VAwS Anlagen mit wassergefährdenden Stoffen (Fachbetrieb WHG)",
     "rechtsgrundlage": "VAwS Länder; WHG §62",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7379,7 +7678,7 @@
     "category": "Umwelt",
     "beschreibung": "Deponieverordnung (Genehmigung, Grundwassermonitoring)",
     "rechtsgrundlage": "DepV",
-    "quelle_url": "https://gesetze-im-internet.de/depv",
+    "quelle_url": "https://www.gesetze-im-internet.de/depv_2009/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7396,7 +7695,7 @@
     "category": "Umwelt",
     "beschreibung": "TA Lärm / BImSchG §22 (Lärmgrenzwerte Gewerbebetriebe)",
     "rechtsgrundlage": "TA Lärm; BImSchG §22",
-    "quelle_url": "https://gesetze-im-internet.de/bimschg",
+    "quelle_url": "https://www.gesetze-im-internet.de/bimschg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7413,7 +7712,7 @@
     "category": "Umwelt",
     "beschreibung": "Abwasserverordnung (Branchenspezifische Einleitgrenzwerte)",
     "rechtsgrundlage": "AbwV",
-    "quelle_url": "https://gesetze-im-internet.de/abwv",
+    "quelle_url": "https://www.gesetze-im-internet.de/abwv",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7430,7 +7729,7 @@
     "category": "Umwelt",
     "beschreibung": "Klärschlammverordnung (Grenzwerte, Analysen, Meldungen)",
     "rechtsgrundlage": "AbfKlärV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7447,7 +7746,7 @@
     "category": "Umwelt",
     "beschreibung": "Altölannahme (getrennte Erfassung, zugelassener Entsorger)",
     "rechtsgrundlage": "AltölV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7464,7 +7763,7 @@
     "category": "Steuer",
     "beschreibung": "Hinzurechnungsbesteuerung AStG (Passiveinkünfte Niedrigsteuerländer)",
     "rechtsgrundlage": "AStG §§7-13",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7481,7 +7780,7 @@
     "category": "Steuer",
     "beschreibung": "Quellensteuer Aufsichtsrat (30% auf beschränkt Steuerpflichtige)",
     "rechtsgrundlage": "EStG §50a Abs.1 Nr.4",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7498,7 +7797,7 @@
     "category": "Steuer",
     "beschreibung": "Fahrtenbuchpflicht Firmenwagen (1%-Regel oder Fahrtenbuch)",
     "rechtsgrundlage": "EStG §6 Abs.1 Nr.4",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7515,7 +7814,7 @@
     "category": "Steuer",
     "beschreibung": "Reisekostenrecht (Pauschalen: Verpflegung, Unterkunft, Fahrt)",
     "rechtsgrundlage": "EStG §§3 Nr.13-16",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7532,7 +7831,7 @@
     "category": "Steuer",
     "beschreibung": "Bewirtungskosten (70% abzugsfähig, Bewirtungsbeleg mit Pflichtangaben)",
     "rechtsgrundlage": "EStG §4 Abs.5 Nr.2",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7549,7 +7848,7 @@
     "category": "Steuer",
     "beschreibung": "Homeoffice-Pauschale (6 €/Tag, max. 1.260 €/Jahr)",
     "rechtsgrundlage": "EStG §§4/9",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7566,7 +7865,7 @@
     "category": "Steuer",
     "beschreibung": "FZulG Forschungsförderung (25–35% Steuererstattung auf FuE-Aufwendungen)",
     "rechtsgrundlage": "FZulG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/fzulg",
+    "quelle_url": "https://www.gesetze-im-internet.de/fzulg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7583,7 +7882,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Montan-Mitbestimmung (Kohle/Stahl: Arbeitsdirektor, neutrales Mitglied)",
     "rechtsgrundlage": "Montan-MitbestG",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7618,7 +7917,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Sozialkassen Gebäudereiniger ULAK-GRE",
     "rechtsgrundlage": "ULAK-GRE TV",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7635,7 +7934,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Beitragszuschuss Privatkrankenversicherung",
     "rechtsgrundlage": "SGB V §257",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_5",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_5",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7652,7 +7951,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Genossenschaften (Satzung, Mindestreserve, Pflichtprüfung)",
     "rechtsgrundlage": "GenG §§5ff.",
-    "quelle_url": "https://gesetze-im-internet.de/geng",
+    "quelle_url": "https://www.gesetze-im-internet.de/geng",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7669,7 +7968,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Stiftungsrecht (Behördliche Genehmigung, Kapitalerhalt, Jahresrechnung)",
     "rechtsgrundlage": "StiftG Länder",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7686,7 +7985,7 @@
     "category": "Steuer",
     "beschreibung": "Mitarbeiterbeteiligung ESOP (steuerliche Behandlung)",
     "rechtsgrundlage": "EStG §19a",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7720,7 +8019,7 @@
     "category": "Compliance",
     "beschreibung": "Lotterierecht (staatliche Konzession, Spieler-/Jugendschutz)",
     "rechtsgrundlage": "GlüStV 2021 §§12ff.",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7737,7 +8036,7 @@
     "category": "Steuer",
     "beschreibung": "Grunderwerbsteuer (3,5–6,5% je Bundesland, Anzeigepflicht)",
     "rechtsgrundlage": "GrEStG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/grestg_1983",
+    "quelle_url": "https://www.gesetze-im-internet.de/grestg_1983",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7754,7 +8053,7 @@
     "category": "Steuer",
     "beschreibung": "Energiesteuer (Kraftstoffe, Heizöl; Vergütungsanträge)",
     "rechtsgrundlage": "EnergieStG",
-    "quelle_url": "https://gesetze-im-internet.de/energiestg",
+    "quelle_url": "https://www.gesetze-im-internet.de/energiestg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7788,7 +8087,7 @@
     "category": "Umwelt",
     "beschreibung": "Chemikalienverbotsverordnung (Gifte, Beschränkungen)",
     "rechtsgrundlage": "ChemVerbotsV",
-    "quelle_url": "https://gesetze-im-internet.de/chemverbotsv",
+    "quelle_url": "https://www.gesetze-im-internet.de/chemverbotsv_2017/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7814,7 +8113,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (Domain nicht auflösbar).",
+      "quelle_url": "https://oasis-sperrsystem.de/"
+    }
   },
   {
     "id": "reg-dfb-spielervermittlero-2",
@@ -7839,7 +8144,7 @@
     "category": "Finanzmarkt",
     "beschreibung": "Sanierungsplan Banken (Recovery Plan, ab 30 Mrd. € Bilanzsumme)",
     "rechtsgrundlage": "SAG §§12ff.",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7874,7 +8179,7 @@
     "category": "Steuer",
     "beschreibung": "Fahrtenbuch KFZ-Steuer (Nachweis Privatnutzung Firmenwagen)",
     "rechtsgrundlage": "KfzStG; EStG §6",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7891,7 +8196,7 @@
     "category": "Steuer",
     "beschreibung": "Vorsteuerabzug Voraussetzungen (ordnungsgemäße Rechnung)",
     "rechtsgrundlage": "UStG §15",
-    "quelle_url": "https://gesetze-im-internet.de/ustg_1980",
+    "quelle_url": "https://www.gesetze-im-internet.de/ustg_1980",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7908,7 +8213,7 @@
     "category": "Steuer",
     "beschreibung": "Betriebsstätten-Meldepflicht Finanzamt",
     "rechtsgrundlage": "AO §12",
-    "quelle_url": "https://gesetze-im-internet.de/ao_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/ao_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7925,7 +8230,7 @@
     "category": "Compliance",
     "beschreibung": "Post-Recht Briefgeheimnis (TK-Anbieter: Lizenz, Datenschutz)",
     "rechtsgrundlage": "PostG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/postg",
+    "quelle_url": "https://www.gesetze-im-internet.de/postg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7934,7 +8239,13 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false
+    "hat_dokument_generator": false,
+    "aenderungshinweis": {
+      "typ": "rechtsgrundlage",
+      "erkannt_am": "2026-11-29",
+      "text": "Die verlinkte Vorschrift ist unter dieser Adresse nicht mehr veröffentlicht – sie wurde möglicherweise aufgehoben oder durch eine neue Fassung ersetzt.",
+      "quelle_url": "https://www.gesetze-im-internet.de/"
+    }
   },
   {
     "id": "reg-tkg-2",
@@ -7942,7 +8253,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Frequenzzuteilung BNetzA (Nutzung von Frequenzen gebührenpflichtig)",
     "rechtsgrundlage": "TKG §§54ff.",
-    "quelle_url": "https://gesetze-im-internet.de/tkg_2021",
+    "quelle_url": "https://www.gesetze-im-internet.de/tkg_2021",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7959,7 +8270,7 @@
     "category": "Berufsrecht",
     "beschreibung": "Haftpflichtversicherung Berufsausübung (Pflichtversicherung bestimmter Berufe)",
     "rechtsgrundlage": "div. Berufsgesetze",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -7976,7 +8287,7 @@
     "category": "Datenschutz",
     "beschreibung": "Datenspeicherung TKG (Verkehrsdaten 10 Wochen, Standortdaten 4 Wochen)",
     "rechtsgrundlage": "TKG §§170-174",
-    "quelle_url": "https://gesetze-im-internet.de/tkg_2021",
+    "quelle_url": "https://www.gesetze-im-internet.de/tkg_2021",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8010,7 +8321,7 @@
     "category": "Compliance",
     "beschreibung": "Steuerliche Außenprüfung Duldungspflicht",
     "rechtsgrundlage": "AO §200",
-    "quelle_url": "https://gesetze-im-internet.de/ao_1977",
+    "quelle_url": "https://www.gesetze-im-internet.de/ao_1977",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8027,7 +8338,7 @@
     "category": "Gesundheit",
     "beschreibung": "Medizinische Hilfsmittel GKV (Hilfsmittelverzeichnis, Qualitätssicherung)",
     "rechtsgrundlage": "SGB V §§139ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_5",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_5",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8044,7 +8355,7 @@
     "category": "Umwelt",
     "beschreibung": "Erneuerbare Energien Herkunftsnachweise",
     "rechtsgrundlage": "EEG §79; HKNR",
-    "quelle_url": "https://gesetze-im-internet.de/eeg_2023",
+    "quelle_url": "https://www.gesetze-im-internet.de/eeg_2014/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8061,7 +8372,7 @@
     "category": "Compliance",
     "beschreibung": "Wettbewerb unlautere Handelspraktiken B2B (UTP-Richtlinie, Lebensmittellieferkette)",
     "rechtsgrundlage": "UTP-RL; AgrarOLkG",
-    "quelle_url": "https://gesetze-im-internet.de",
+    "quelle_url": "https://www.gesetze-im-internet.de/",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8095,7 +8406,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Telearbeit Arbeitsstättenrecht international (Grenzgänger: Sozialrecht/Steuerrecht)",
     "rechtsgrundlage": "SGB IV; EStG; DSGVO",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_4",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_4",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8112,7 +8423,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Kurzarbeit Weiterbildungsförderung (WBG während KUG)",
     "rechtsgrundlage": "SGB III §82",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_3",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_3",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8129,7 +8440,7 @@
     "category": "Sozialversicherung",
     "beschreibung": "Arbeitslosengeld I Beitragszeiten Nachweispflicht",
     "rechtsgrundlage": "SGB III §§137ff.",
-    "quelle_url": "https://gesetze-im-internet.de/sgb_3",
+    "quelle_url": "https://www.gesetze-im-internet.de/sgb_3",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8146,7 +8457,7 @@
     "category": "Gewerberecht",
     "beschreibung": "Aktienrecht Hauptversammlung (Einberufung, Anfechtung, Präsenz/virtuell)",
     "rechtsgrundlage": "AktG §§118ff.",
-    "quelle_url": "https://gesetze-im-internet.de/aktg",
+    "quelle_url": "https://www.gesetze-im-internet.de/aktg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8163,7 +8474,7 @@
     "category": "Gewerberecht",
     "beschreibung": "GmbH-Gesellschafterversammlung (Einberufung, Ladungsfrist, Mehrheiten)",
     "rechtsgrundlage": "GmbHG §§47ff.",
-    "quelle_url": "https://gesetze-im-internet.de/gmbhg",
+    "quelle_url": "https://www.gesetze-im-internet.de/gmbhg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8180,13 +8491,16 @@
     "category": "Finanzmarkt",
     "beschreibung": "Wertpapierhandel Aufzeichnungspflichten",
     "rechtsgrundlage": "WpHG §§83ff.",
-    "quelle_url": "https://gesetze-im-internet.de/wphg",
+    "quelle_url": "https://www.gesetze-im-internet.de/wphg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
       ],
       "branchen": [
         "alle"
+      ],
+      "merkmale": [
+        "finanzdienstleistungen"
       ]
     },
     "hat_dokument_generator": false
@@ -8197,7 +8511,7 @@
     "category": "Arbeitsrecht",
     "beschreibung": "Tarifvertragsgesetz (Bindung Mitglieder; Allgemeinverbindlicherklärung)",
     "rechtsgrundlage": "TVG §§1ff.",
-    "quelle_url": "https://gesetze-im-internet.de/tvg",
+    "quelle_url": "https://www.gesetze-im-internet.de/tvg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
@@ -8214,7 +8528,7 @@
     "category": "Steuer",
     "beschreibung": "Arbeitnehmer-Beteiligung Aktien (Steuerfreiheit bis 2.000 €, §19a EStG)",
     "rechtsgrundlage": "EStG §19a",
-    "quelle_url": "https://gesetze-im-internet.de/estg",
+    "quelle_url": "https://www.gesetze-im-internet.de/estg",
     "gilt_fuer": {
       "rechtsformen": [
         "alle"
