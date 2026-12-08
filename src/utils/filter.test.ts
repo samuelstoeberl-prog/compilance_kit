@@ -111,6 +111,41 @@ describe('filterRegulations', () => {
   })
 })
 
+describe('filterRegulations – Tätigkeitsmerkmale', () => {
+  const lkwPflicht = regulation({
+    id: 'lkw-maut',
+    gilt_fuer: { rechtsformen: ['alle'], branchen: ['Transport'], merkmale: ['nutzfahrzeuge'] },
+  })
+
+  it('blendet eine reine Merkmal-Pflicht aus, wenn das Profil keine Merkmale hat', () => {
+    const reg = regulation({ gilt_fuer: { rechtsformen: ['alle'], merkmale: ['gefahrgut'] } })
+    const [result] = filterRegulations([reg], profil(), {})
+    expect(result.status).toBe('nicht_relevant')
+  })
+
+  it('zeigt eine reine Merkmal-Pflicht, wenn das Profil das Merkmal hat', () => {
+    const reg = regulation({ gilt_fuer: { rechtsformen: ['alle'], merkmale: ['gefahrgut'] } })
+    const [result] = filterRegulations([reg], profil({ merkmale: ['gefahrgut'] }), {})
+    expect(result.status).toBe('offen')
+  })
+
+  it('verknüpft Branche und Merkmal mit ODER (Merkmal trifft, Branche nicht)', () => {
+    const [result] = filterRegulations([lkwPflicht], profil({ merkmale: ['nutzfahrzeuge'] }), {})
+    expect(result.status).toBe('offen')
+  })
+
+  it('verknüpft Branche und Merkmal mit ODER (Branche trifft, Merkmal nicht)', () => {
+    const [result] = filterRegulations([lkwPflicht], profil({ branche: 'Transport & Logistik' }), {})
+    expect(result.status).toBe('offen')
+  })
+
+  it('behält die Rechtsform als UND-Bedingung, auch wenn das Merkmal trifft', () => {
+    const reg = regulation({ gilt_fuer: { rechtsformen: ['Einzelunternehmen'], merkmale: ['gefahrgut'] } })
+    const [result] = filterRegulations([reg], profil({ rechtsform: 'GmbH', merkmale: ['gefahrgut'] }), {})
+    expect(result.status).toBe('nicht_relevant')
+  })
+})
+
 describe('scoreFunding', () => {
   it('gibt 0 bei Überschreitung der maximalen Mitarbeiterzahl', () => {
     const f = funding({ gilt_fuer: { rechtsformen: ['alle'], mitarbeiter_max: 9 } })

@@ -14,6 +14,31 @@ export interface UnternehmensProfil {
   strasse?: string
   plz_ort?: string
   website?: string
+  /** Optionale Tätigkeitsmerkmale (Schlüssel aus MERKMALE in src/config/profil-optionen.ts) */
+  merkmale?: string[]
+}
+
+// ── Herkunft & Prüfstatus ────────────────────────────────────────────────
+/**
+ * redaktionell: von Hand recherchiert und erfasst (Bestandsdaten)
+ * ungeprueft:   automatisch erfasst, noch nicht von einem Menschen gegen die Quelle geprüft
+ * geprueft:     nach automatischer Erfassung von einem Menschen gegen die Quelle geprüft
+ */
+export type Pruefstatus = 'redaktionell' | 'ungeprueft' | 'geprueft'
+
+export interface Herkunft {
+  /** ISO-Datum, an dem der Eintrag zuletzt gegen die Quelle geprüft wurde */
+  stand?: string
+  /** Fehlt das Feld, gilt 'redaktionell' */
+  pruefstatus?: Pruefstatus
+  /** Automatischer Änderungshinweis (z. B. Rechtsgrundlage geändert) – Prüfung ausstehend */
+  aenderungshinweis?: {
+    /** link: verlinkte Seite nicht erreichbar · rechtsgrundlage: Vorschrift wurde geändert */
+    typ?: 'link' | 'rechtsgrundlage'
+    erkannt_am: string
+    text: string
+    quelle_url: string
+  }
 }
 
 // ── Regulations ──────────────────────────────────────────────────────────
@@ -28,11 +53,16 @@ export type DokumentTyp =
 export interface GiltFuer {
   rechtsformen: string[]
   branchen?: string[]
+  /**
+   * Tätigkeitsmerkmale (MERKMAL_KEYS). Sind Branchen und/oder Merkmale gesetzt, gilt die Pflicht,
+   * wenn die Branche passt ODER das Profil eines der Merkmale hat. Siehe filterRegulations().
+   */
+  merkmale?: string[]
   mitarbeiter_min?: number
   bundeslaender?: string[]
 }
 
-export interface Regulation {
+export interface Regulation extends Herkunft {
   id: string
   title: string
   category: string
@@ -68,7 +98,7 @@ export interface FundingRelevanzBoost {
   gruendungsjahr?: string[]
 }
 
-export interface Funding {
+export interface Funding extends Herkunft {
   id: string
   title: string
   beschreibung: string
@@ -83,6 +113,8 @@ export interface Funding {
   benoetigte_dokumente: BenoetigtsDokument[]
   gilt_fuer: FundingGiltFuer
   relevanz_boost?: FundingRelevanzBoost
+  /** Originalquelle der Information (falls abweichend von antrag_url) */
+  quelle_url?: string
 }
 
 export interface FundingMitScore extends Funding {

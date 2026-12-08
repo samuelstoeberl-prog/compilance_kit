@@ -1,26 +1,9 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useSearchParams, Link } from 'react-router-dom'
+import SiteFooter from '../components/SiteFooter'
 import { useProfil } from '../context/ProfilContext'
 import type { UnternehmensProfil } from '../types'
-
-const RECHTSFORMEN = [
-  'Einzelunternehmen', 'e.K. (eingetragener Kaufmann)', 'GbR',
-  'OHG', 'KG', 'GmbH & Co. KG',
-  'GmbH', 'UG (haftungsbeschränkt)', 'AG',
-  'gGmbH (gemeinnützig)', 'e.V. (Verein)', 'eG (Genossenschaft)',
-]
-
-const BRANCHEN = [
-  'Handwerk', 'Baugewerbe',
-  'Industrie & Fertigung',
-  'Einzelhandel', 'Großhandel', 'E-Commerce',
-  'IT-Dienstleistungen & Software', 'KI & Hochtechnologie',
-  'Unternehmensberatung & Agentur', 'Kreativwirtschaft',
-  'Gastronomie & Cafés', 'Hotellerie & Beherbergung',
-  'Gesundheitswesen & Soziales',
-  'Freie Berufe (Recht, Steuern, Architektur)',
-  'Transport & Logistik', 'Immobilienwesen', 'Land- & Forstwirtschaft',
-]
+import { RECHTSFORMEN, BRANCHEN, BUNDESLAENDER, MERKMALE } from '../config/profil-optionen'
 
 // Werte stimmen jetzt mit MIT_MAP in filter.ts überein
 const MITARBEITER: { label: string; value: string }[] = [
@@ -45,13 +28,6 @@ const UMSATZ = [
 
 const GRUENDUNGSJAHR = ['vor 2000', '2000–2010', '2011–2019', '2020 oder später']
 
-const BUNDESLAENDER = [
-  'Baden-Württemberg', 'Bayern', 'Berlin', 'Brandenburg', 'Bremen',
-  'Hamburg', 'Hessen', 'Mecklenburg-Vorpommern', 'Niedersachsen',
-  'Nordrhein-Westfalen', 'Rheinland-Pfalz', 'Saarland', 'Sachsen',
-  'Sachsen-Anhalt', 'Schleswig-Holstein', 'Thüringen',
-]
-
 const FOERDERZWECKE: { value: string; emoji: string; label: string; beschreibung: string }[] = [
   { value: 'digitalisierung', emoji: '💻', label: 'Digitalisierung', beschreibung: 'Software, IT-Sicherheit, Hardware' },
   { value: 'energie', emoji: '⚡', label: 'Energie & Nachhaltigkeit', beschreibung: 'Energieberatung, Sanierung, CO₂' },
@@ -63,26 +39,36 @@ const FOERDERZWECKE: { value: string; emoji: string; label: string; beschreibung
   { value: 'beratung', emoji: '📋', label: 'Beratung & Zertifizierung', beschreibung: 'Unternehmensberatung, ISO, Audits' },
 ]
 
-type FormState = UnternehmensProfil
+type FormState = Omit<UnternehmensProfil, 'merkmale'> & { merkmale: string[] }
+
+const MERKMAL_GRUPPEN = [...new Set(MERKMALE.map(m => m.gruppe))]
 
 const STEPS = [
-  { title: 'Ihr Unternehmen', subtitle: 'Grunddaten für präzises Matching.' },
+  { title: 'Ihr Unternehmen', subtitle: 'Grunddaten, damit wir Pflichten und Förderungen für Sie vorfiltern können.' },
   { title: 'Größe & Finanzen', subtitle: 'Für Fördergrenzen und Compliance-Schwellen.' },
-  { title: 'Was suchen Sie?', subtitle: 'Wählen Sie alle relevanten Bereiche – wir filtern genau danach.' },
+  { title: 'Ihre Tätigkeit', subtitle: 'Optional: Manche Pflichten hängen an einer Tätigkeit statt an der Branche. Trifft etwas davon zu?' },
+  { title: 'Was suchen Sie?', subtitle: 'Was interessiert Sie? Mehrfachauswahl möglich.' },
 ]
 
 export default function Onboarding() {
   const { profil, setProfil } = useProfil()
   const navigate = useNavigate()
-  const [step, setStep] = useState(0)
+  const [params] = useSearchParams()
+  // Direkteinstieg in einen Schritt (z. B. /onboarding?schritt=3 aus dem Dashboard) – nur mit vorhandenem Profil,
+  // damit keine Pflichtangaben übersprungen werden.
+  const [step, setStep] = useState(() => {
+    const n = Number(params.get('schritt'))
+    return profil && Number.isInteger(n) && n >= 1 && n <= STEPS.length ? n - 1 : 0
+  })
   const [form, setForm] = useState<FormState>(() => ({
     name: '', rechtsform: '', branche: '', mitarbeiter: '',
     bundesland: '', umsatz: '', gruendungsjahr: '',
     foerderzweck: [],
+    merkmale: [],
     ...profil,
   }))
 
-  const set = (k: keyof Omit<FormState, 'foerderzweck'>) =>
+  const set = (k: keyof Omit<FormState, 'foerderzweck' | 'merkmale'>) =>
     (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
       setForm(p => ({ ...p, [k]: e.target.value }))
 
@@ -95,9 +81,17 @@ export default function Onboarding() {
     }))
   }
 
+  const toggleMerkmal = (key: string) => {
+    setForm(p => ({
+      ...p,
+      merkmale: p.merkmale.includes(key) ? p.merkmale.filter(k => k !== key) : [...p.merkmale, key],
+    }))
+  }
+
   const stepValid = [
     form.name && form.rechtsform && form.branche && form.bundesland,
     form.mitarbeiter && form.umsatz && form.gruendungsjahr,
+    true, // Tätigkeitsmerkmale sind optional
     form.foerderzweck.length > 0,
   ]
 
@@ -118,7 +112,8 @@ export default function Onboarding() {
   const labelCls = 'block text-xs font-mono text-muted-dark mb-1.5 uppercase tracking-wider'
 
   return (
-    <div className="min-h-screen bg-sand-light flex items-center justify-center p-6">
+    <div className="min-h-screen bg-sand-light flex flex-col">
+    <div className="flex-1 flex items-center justify-center p-6">
       <div className="w-full max-w-lg">
 
         {/* Logo */}
@@ -231,8 +226,37 @@ export default function Onboarding() {
             </>
           )}
 
-          {/* ── Schritt 3: Förder-Zweck ── */}
+          {/* ── Schritt 3: Tätigkeitsmerkmale (optional) ── */}
           {step === 2 && (
+            <div className="space-y-5">
+              {MERKMAL_GRUPPEN.map(gruppe => (
+                <fieldset key={gruppe}>
+                  <legend className={labelCls}>{gruppe}</legend>
+                  <div className="space-y-1.5">
+                    {MERKMALE.filter(m => m.gruppe === gruppe).map(m => {
+                      const aktiv = form.merkmale.includes(m.key)
+                      return (
+                        <label key={m.key}
+                          className={`flex items-start gap-3 rounded-lg border px-3 py-2 text-sm font-sans cursor-pointer transition-colors ${
+                            aktiv ? 'bg-ink text-sand-light border-ink' : 'bg-white border-sand-border text-ink hover:border-ink'
+                          }`}>
+                          <input type="checkbox" checked={aktiv} onChange={() => toggleMerkmal(m.key)}
+                            className="mt-0.5 accent-teal flex-shrink-0" />
+                          <span>{m.label}</span>
+                        </label>
+                      )
+                    })}
+                  </div>
+                </fieldset>
+              ))}
+              <p className="text-xs text-muted font-sans">
+                Nichts davon? Einfach weiter. Sie können das später im Profil ändern.
+              </p>
+            </div>
+          )}
+
+          {/* ── Schritt 4: Förder-Zweck ── */}
+          {step === 3 && (
             <div>
               <div className="grid grid-cols-2 gap-2">
                 {FOERDERZWECKE.map(({ value, emoji, label, beschreibung }) => {
@@ -271,12 +295,18 @@ export default function Onboarding() {
             <button type="submit" disabled={!stepValid[step]}
               className="flex-1 bg-ink text-sand-light py-3 rounded-lg font-sans font-medium text-sm disabled:opacity-30 hover:bg-ink-light transition-colors">
               {isLastStep
-                ? (profil ? 'Änderungen speichern →' : 'Dashboard öffnen →')
+                ? (profil ? 'Änderungen speichern →' : 'Meine Ergebnisse anzeigen →')
                 : 'Weiter →'}
             </button>
           </div>
+          <p className="text-xs text-muted font-sans pt-1">
+            Ohne Anmeldung bleiben Ihre Angaben in Ihrem Browser.{' '}
+            <Link to="/datenschutz" className="underline hover:text-ink">Datenschutz</Link>
+          </p>
         </form>
       </div>
+    </div>
+    <SiteFooter />
     </div>
   )
 }

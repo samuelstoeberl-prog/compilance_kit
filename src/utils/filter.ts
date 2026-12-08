@@ -110,6 +110,7 @@ export function filterRegulations(
 ): RegulationMitStatus[] {
   const mitZahl = MIT_MAP[profil.mitarbeiter] ?? 0
   const brancheNorm = BRANCHE_NORM[profil.branche] ?? profil.branche
+  const profilMerkmale = profil.merkmale ?? []
 
   return regulations.map(reg => {
     const g = reg.gilt_fuer
@@ -117,9 +118,14 @@ export function filterRegulations(
 
     if (g.rechtsformen[0] !== 'alle' && !g.rechtsformen.includes(profil.rechtsform)) relevant = false
 
-    if (g.branchen && g.branchen[0] !== 'alle') {
-      const match = g.branchen.some(b => b === profil.branche || b === brancheNorm)
-      if (!match) relevant = false
+    // Zielgruppe: Branche ODER Tätigkeitsmerkmal. Ohne beides gilt die Pflicht für alle Branchen.
+    // Merkmale sind optional; ohne Angabe im Profil bleiben reine Merkmal-Pflichten ausgeblendet.
+    const hatBranchen = !!g.branchen?.length && g.branchen[0] !== 'alle'
+    const hatMerkmale = !!g.merkmale?.length
+    if (hatBranchen || hatMerkmale) {
+      const brancheTrifft = hatBranchen && g.branchen!.some(b => b === profil.branche || b === brancheNorm)
+      const merkmalTrifft = hatMerkmale && g.merkmale!.some(m => profilMerkmale.includes(m))
+      if (!brancheTrifft && !merkmalTrifft) relevant = false
     }
 
     if (g.mitarbeiter_min !== undefined && g.mitarbeiter_min > 0 && mitZahl < g.mitarbeiter_min) relevant = false
