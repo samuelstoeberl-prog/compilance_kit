@@ -1,0 +1,26 @@
+# Hält die auf Commit-SHAs gepinnten GitHub Actions und die npm-Abhängigkeiten aktuell.
+# Dependabot öffnet dafür Pull Requests; nichts wird automatisch gemergt.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 5
+    groups:
+      laufzeit:
+        dependency-type: production
+      entwicklung:
+        dependency-type: development
+  - package-ecosystem: npm
+    directory: /backend
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3

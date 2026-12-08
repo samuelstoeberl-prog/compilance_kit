@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Keine vertraulichen Dateien im Repository
+        # .gitignore schützt nicht vor `git add -f` – diese Prüfung schon.
+        run: |
+          if git ls-files | grep -E '(^|/)(\.env($|\.)|INV[-_0-9]|[^/]*[-_]INV[-_.])|\.(pem|key|p12|pfx)$' | grep -v '\.env\.example$'; then
+            echo "::error::Vertrauliche Datei(en) im Repository gefunden (siehe oben)."
+            exit 1
+          fi
+
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Tests
+        run: npm test
+      - name: Build (Typecheck + Vite)
+        run: npm run build
+      - name: Datenqualität
+        run: npm run check:data
+      - name: Abhängigkeiten (nur Laufzeit, hohe Schwere)
+        run: npm audit --omit=dev --audit-level=high

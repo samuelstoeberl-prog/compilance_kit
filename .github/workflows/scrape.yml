@@ -1,0 +1,138 @@
+name: Daten auf Änderungen prüfen
+
+# Läuft wöchentlich und manuell. Schreibt NIE direkt auf main, sondern öffnet bzw. aktualisiert
+# einen Pull Request, der von einem Menschen geprüft werden muss (Vercel baut dazu eine Preview).
+#
+# Standardlauf (zeitgesteuert):
+#   1. Rechtsstand-Monitor: Änderungen an Bundesgesetzen (gesetze-im-internet.de) → Hinweise an Pflichten
+#   2. Link-Prüfung: nicht mehr erreichbare Quellen/Programmseiten → Hinweise an Einträgen
+#   3. Datenqualität prüfen, Report in den PR
+# Optional (nur manuell, Eingabe "seiten_scraper"): regelbasierter HTML-Scraper für neue Einträge.
+# Der Scraper ist standardmäßig aus, bis die Nutzungsbedingungen der Quellen geklärt sind (docs/DATENQUELLEN.md).
+
+on:
+  schedule:
+    - cron: '0 5 * * 1'   # montags 05:00 UTC
+  workflow_dispatch:
+    inputs:
+      seiten_scraper:
+        description: 'Zusätzlich den HTML-Scraper ausführen (nur bei geklärten Nutzungsbedingungen)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daten-pruefung
+  cancel-in-progress: false
+
+# Actions sind auf Commit-SHAs gepinnt (Kommentar = Version). Updates z. B. per Dependabot.
+jobs:
+  # Job 1: Prüfen – nur Leserechte, kein Token im Git-Checkout.
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Rechtsstand-Monitor (Bundesrecht)
+        run: npm run monitor:rechtsstand
+        env:
+          SCRAPER_CONTACT_URL: ${{ vars.SCRAPER_CONTACT_URL }}
+
+      - name: Link-Prüfung
+        run: npm run check:links -- --hinweise
+        env:
+          SCRAPER_CONTACT_URL: ${{ vars.SCRAPER_CONTACT_URL }}
+
+      - name: HTML-Scraper (optional)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.seiten_scraper }}
+        run: npm run scrape:all
+        env:
+          SCRAPER_CONTACT_URL: ${{ vars.SCRAPER_CONTACT_URL }}
+
+      - name: Prüfdatum setzen
+        run: npx tsx scrapers/update-meta.ts
+
+      - name: Datenqualität
+        id: qualitaet
+        continue-on-error: true
+        run: npm run check:data -- --report
+
+      - name: PR-Text zusammenstellen
+        env:
+          QUALITAET: ${{ steps.qualitaet.outcome }}
+        run: |
+          {
+            echo "Automatisch erzeugt. **Nicht ungeprüft mergen.**"
+            echo
+            echo "Checkliste für die Prüfung:"
+            echo "- [ ] Jede Pflicht mit Hinweis gegen die verlinkte amtliche Quelle geprüft"
+            echo "- [ ] Inhalt angepasst oder bewusst belassen; danach \`stand\` gesetzt und \`aenderungshinweis\` entfernt"
+            echo "- [ ] Neue/ungeprüfte Einträge geprüft (\`pruefstatus\` erst nach Prüfung auf \`geprueft\`)"
+            echo "- [ ] Vercel-Preview angesehen"
+            echo
+            if [ "$QUALITAET" != "success" ]; then
+              echo "> ⚠ Die Datenqualitätsprüfung meldet Fehler – CI wird diesen PR blockieren, bis sie behoben sind."
+              echo
+            fi
+            for f in rechtsstand links datenqualitaet foerderung regulatorik; do
+              if [ -f "scrapers/reports/$f.md" ]; then cat "scrapers/reports/$f.md"; echo; fi
+            done
+          } > pr-body.md
+          # GitHub begrenzt PR-Texte auf 65536 Zeichen
+          head -c 60000 pr-body.md > pr-body.trimmed.md
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: daten-pruefung
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            src/data/fundings.json
+            src/data/regulations.json
+            src/data/meta.json
+            scrapers/state/rechtsstand.json
+            pr-body.trimmed.md
+
+  # Job 2: Pull Request erstellen – einziger Job mit Schreibrechten, führt keinen Projektcode aus.
+  pull-request:
+    needs: pruefen
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: daten-pruefung
+          path: .
+      - uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7.0.11
+        with:
+          branch: bot/daten-pruefung
+          title: 'Datenprüfung: Änderungshinweise und Vorschläge (zu prüfen)'
+          body-path: pr-body.trimmed.md
+          add-paths: |
+            src/data/fundings.json
+            src/data/regulations.json
+            src/data/meta.json
+            scrapers/state/rechtsstand.json
+          commit-message: 'chore(data): automatische Datenprüfung (zu prüfen)'
+          author: 'compliancekit-bot <compliancekit-bot@users.noreply.github.com>'
+          committer: 'compliancekit-bot <compliancekit-bot@users.noreply.github.com>'
+          labels: daten, zu-pruefen
+          delete-branch: true
