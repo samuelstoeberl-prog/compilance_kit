@@ -1,0 +1,268 @@
+## Link-Prüfung
+
+Geprüft: 579 · ok: 319 · kaputt: 166 · weitergeleitet: 54 · nicht prüfbar: 34 · robots.txt: 6
+
+> Kaputte Links bitte im PR korrigieren oder den Eintrag prüfen (Programm evtl. eingestellt). "Nicht prüfbar" heißt nur, dass die Seite automatisierte Abrufe ablehnt.
+
+### Kaputt (166)
+
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/Foerderprodukte/ERP-Foerderkredit-Digitalisierung-(511-512)/ – HTTP 404 – betrifft: kfw-digitalisierung, kfw-erp-digitalisierung-kredit
+- https://www.arbeitsagentur.de/unternehmen/finanziell/foerderung-der-berufsausbildung – HTTP 404 – betrifft: foerderung-berufsausbildung
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Gruenden-Nachfolgen/Foerderprodukte/ERP-Gruenderkredit-Startgeld-(067)/ – HTTP 404 – betrifft: kfw-startgeld, kfw-freie-berufe, kfw-erp-gruenderkredit-startgeld
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Gruenden-Nachfolgen/Foerderprodukte/ERP-Gruenderkredit-Universell-(073-074-075-076)/ – HTTP 404 – betrifft: kfw-gruenderkredit-universell
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Erweitern-und-Festigen/Foerderprodukte/KfW-Unternehmerkredit-(037-047)/ – HTTP 404 – betrifft: kfw-unternehmerkredit
+- https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Bundesfoerderung_Effiziente_Gebaeude/bundesfoerderung_effiziente_gebaeude_node.html – HTTP 404 – betrifft: bafa-beg-einzelmassnahmen, beg-einzelmassnahmen-em, waermepumpen-zuschuss-bafa, solarthermie-bafa, lueges-anlagen-foerderung
+- https://www.arbeitsagentur.de/unternehmen/finanziell/eingliederungszuschuss – HTTP 404 – betrifft: eingliederungszuschuss
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/Klimaschutzoffensive-fuer-den-Mittelstand-(293)/ – HTTP 404 – betrifft: kfw-energieeffizienzprogramm, kfw-klimaschutzprogramm
+- https://www.arbeitsagentur.de/unternehmen/finanziell/foerderung-von-qualifizierung – HTTP 404 – betrifft: avgs-coaching, schulungsbonus-regional
+- https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Transformationsberatung/transformationsberatung_node.html – HTTP 404 – betrifft: bafa-transformation
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/Erneuerbare-Energien-Standard-(270)/ – HTTP 404 – betrifft: kfw-erneuerbare-energien
+- https://www.bafa.de/DE/Aussenwirtschaft/Aussenwirtschaftsfoerderung/aussenwirtschaftsfoerderung_node.html – HTTP 404 – betrifft: bafa-aussenwirtschaft
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/Foerderprodukte/KfW-Wachstumskredit-(359-360)/ – HTTP 404 – betrifft: kfw-wachstumskredit
+- https://www.kfw.de/inlandsfoerderung/Privatpersonen/Gruenden-Erweitern/Foerderprodukte/ERP-Kapital-fuer-Gruendung-(058)/ – HTTP 404 – betrifft: kfw-nachrangdarlehen
+- https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/bundesfoerderung_effiziente_gebaeude_node.html – HTTP 404 – betrifft: bafa-heizung-beg
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/Foerderprodukte/ERP-Foerderkredit-Innovation-(513-514)/ – HTTP 404 – betrifft: kfw-innovationsfinanzierung
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/Ladestationen-fuer-Elektrofahrzeuge-Unternehmen-(441)/ – HTTP 404 – betrifft: kfw-wallbox
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Gruenden-Nachfolgen/Foerderprodukte/ERP-Foerderkredit-Gruendung-und-Nachfolge-(077)/ – HTTP 404 – betrifft: nachfolgekredit-kfw
+- https://www.eif.org/what_we_do/guarantees/ – HTTP 404 – betrifft: cosme-kreditgarantie
+- https://www.bafa.de/DE/Energie/Waerme/Waermepumpen/waermepumpen_node.html – HTTP 404 – betrifft: bafa-prozesswaerme
+- https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Foerderprodukte/Altersgerecht-Umbauen-(159)/ – HTTP 404 – betrifft: kfw-barrierefrei
+- https://www.lfa.de/foerderangebote/ – HTTP 404 – betrifft: lfa-startkredit-bay, lfa-digitalisierungskredit-bay, lfa-energiekredit-bay, tourismusfoerderung-bay, lfa-wachstumskredit-bay
+- https://www.bafa.de/DE/Energie/Energieeffizienz/Abwaerme/abwaerme_node.html – HTTP 404 – betrifft: abwaermevermeidung-nutzung
+- https://www.lfa.de/foerderprogramme/technologie/ – HTTP 404 – betrifft: baytp-technologieprogramm
+- https://www.bafa.de/DE/Aussenwirtschaft/Exportfoerderung/exportfoerderung_node.html – HTTP 404 – betrifft: aussenwirtschaftsfoerderung-bafa
+- https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Foerderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455-B)/ – HTTP 404 – betrifft: kfw-altersgerecht-umbauen-455
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/Energieeffizienz-und-Prozesswaerme-aus-Erneuerbaren-Energien-(295)/ – HTTP 404 – betrifft: kfw-kwk-anlagen, ressourceneffizienz-kredit
+- https://www.bafa.de/DE/Energie/Energieberatung/Energieberatung_Mittelstand/energieberatung_mittelstand_node.html – HTTP 404 – betrifft: bafa-bundesfoerderung-em-modul1, bafa-bundesfoerderung-em-modul2, bafa-bundesfoerderung-em-modul3, bafa-bundesfoerderung-em-modul4, bafa-bundesfoerderung-em-modul5, energieberatung-mittelstand-bafa
+- https://wm.baden-wuerttemberg.de/de/wirtschaft/wirtschaftsfoerderung/foerderprogramme/innovationsgutscheine/ – HTTP 404 – betrifft: innovationsgutscheine-bw
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/Bundesfoerderung-fuer-effiziente-Gebaeude-Nichtwohngebaeude-(263)/ – HTTP 404 – betrifft: beg-effizienzgebaeude-wg
+- https://www.bafa.de/DE/Energie/Heizen_mit_Erneuerbaren_Energien/Biomasse/biomasse_node.html – HTTP 404 – betrifft: biomasse-anlagen-foerderung
+- https://wm.baden-wuerttemberg.de/de/wirtschaft/wirtschaftsfoerderung/foerderprogramme/tourismusfoerderung/ – HTTP 404 – betrifft: tourismusinfrastruktur-bw
+- https://www.kfw.de/inlandsfoerderung/Privatkunden/Neubau/Foerderprodukte/Klimafreundlicher-Neubau-(297-298)/ – HTTP 404 – betrifft: beg-klimafreundlicher-neubau
+- https://www.bafa.de/DE/Energie/Energieeffizienz/Energieeffizienz_in_der_Wirtschaft/ – HTTP 404 – betrifft: energieeffizienz-gutschein
+- https://wm.baden-wuerttemberg.de/de/wirtschaft/handwerk/ – HTTP 404 – betrifft: meisterpramie-bw
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/Foerderprodukte/EE-Produktion-292-293/ – HTTP 404 – betrifft: kfw-energieeffizienz-kredit-292
+- https://www.nrwbank.de/de/foerderangebote/ – HTTP 404 – betrifft: nrwbank-gruendung, nrwbank-energiekredit, handwerksprogramm-nrw
+- https://www.kfw.de/inlandsfoerderung/Unternehmen/Gruenden-Nachfolgen/Foerderprodukte/ERP-Kapital-fuer-Gruendung-(058)/ – HTTP 404 – betrifft: kfw-erp-kapital-fuer-gruendung
+- https://wm.baden-wuerttemberg.de/de/wirtschaft/handel/ – HTTP 404 – betrifft: einzelhandel-digitalisierung-bw
+- https://www.nrwbank.de/de/foerderangebote/unternehmensfoerderung/ – HTTP 404 – betrifft: nrwbank-mittelstand, nrwbank-gruendungskredit-digital
+- https://www.ibb.de/angebote/ – HTTP 404 – betrifft: ibb-gruendungskredit
+- https://www.bafa.de/DE/Energie/Effiziente_Waermenetze/effiziente_waermenetze_node.html – HTTP 404 – betrifft: bundesfoerderung-waermenetze
+- https://www.kfw.de/inlandsfoerderung/Privatkunden/Bestandsimmobilie/Foerderprodukte/Bundesfoerderung-fuer-effiziente-Gebaeude-Wohngebaeude-(261)/ – HTTP 404 – betrifft: kfw-261-sanierung
+- https://www.nrwbank.de/de/foerderangebote/gruendungsfoerderung/nrw-gruenderstipendium/ – HTTP 404 – betrifft: nrw-gruenderstipendium
+- https://www.ibb.de/angebote/wirtschaft/ – HTTP 404 – betrifft: ibb-wachstumskredit
+- https://www.kfw.de/inlandsfoerderung/Privatkunden/Bestandsimmobilie/Foerderprodukte/Wohnraum-Modernisieren-(124)/ – HTTP 404 – betrifft: wohnraum-modernisieren
+- https://www.nrwbank.de/de/foerderangebote/gruendungsfoerderung/ – HTTP 404 – betrifft: nrw-startupkredit
+- https://www.ibb.de/angebote/innovation/ – HTTP 404 – betrifft: profit-berlin, efre-berlin
+- https://www.nrwbank.de/de/foerderprodukte/nrwbankdirekt.html – HTTP 404 – betrifft: nrwbank-direktfoerderung
+- https://www.ifbhh.de/programme/wirtschaft/ – HTTP 404 – betrifft: ifb-wachstum-hh
+- https://www.nbank.de/foerderprogramme/ – HTTP 404 – betrifft: nbank-gruendung-ni, niedersachsenkredit, nbank-energie-ni, efre-ni
+- https://www.ifbhh.de/foerderprogramme/profil – HTTP 404 – betrifft: profil-hamburg-innovation
+- https://www.ibb.de/de/foerderprogramme/digitalpraemien-berlin.html – HTTP 404 – betrifft: digitalprämien-berlin
+- https://www.aufbaubank.de/foerderangebote/ – HTTP 404 – betrifft: tab-gruendung-th, tab-buergschaft-th, tab-energie-th, tourismusfoerderung-th
+- https://www.nbank.de/foerderprogramme/innovation/ – HTTP 404 – betrifft: nbank-innovation-ni
+- https://isb.de/foerderangebote/ – HTTP 404 – betrifft: isb-gruendung-rlp, isb-digital-rlp, efre-rlp
+- https://www.ib-sachsen-anhalt.de/foerderprogramme/ – HTTP 404 – betrifft: ibsa-gruendung, ibsa-mittelstand, ibsa-digital-san, efre-san
+- https://www.nbank.de/Unternehmen/Innovation-und-Digitalisierung/Digitalbonus-Niedersachsen/index.jsp – HTTP 404 – betrifft: digitalbonus-niedersachsen
+- https://www.aufbaubank.de/foerderangebote/wirtschaft/ – HTTP 404 – betrifft: tab-innovation-th
+- https://isb.de/foerderangebote/wirtschaft/ – HTTP 404 – betrifft: isb-mittelstand-rlp
+- https://www.ib-sachsen-anhalt.de/foerderung/weiterbildung – HTTP 404 – betrifft: weiterbildung-direkt-san
+- https://www.nbank.de/Unternehmen/Tourismus/ – HTTP 404 – betrifft: tourismusfoerderung-ni
+- https://www.ilb.de/de/foerderprogramme/ – HTTP 404 – betrifft: ilb-gruendung-bb, ilb-energie-bb, tourismusfoerderung-bb
+- https://www.aufbaubank.de/Foerderprogramme/Solar-Invest – HTTP 404 – betrifft: solar-invest-thueringen
+- https://www.lfi-mv.de/foerderung/ – HTTP 404 – betrifft: lfi-gruendung-mv, lfi-mittelstand-mv, lfi-energie-mv, tourismusfoerderung-mv, markteintrittshilfe-mv
+- https://www.bab-bremen.de/foerderangebote/ – HTTP 404 – betrifft: bab-gruendung-hb, bab-mittelstand-hb, bab-innovation-hb, bab-energie-hb
+- https://www.ilb.de/de/foerderprogramme/wirtschaft/ – HTTP 404 – betrifft: ilb-mittelstand-bb, ilb-innovation-bb
+- https://www.lfi-mv.de/foerderung/digitalisierung/ – HTTP 404 – betrifft: cybersecurity-bonus-mv
+- https://www.sikb.de/foerderung/ – HTTP 404 – betrifft: sikb-gruendung-sl, saar-mittelstand
+- https://www.ilb.de/de/wirtschaft/kredite/gruendung/ – HTTP 404 – betrifft: ilb-kredit-gruendung-bb
+- https://www.bmel.de/DE/themen/landwirtschaft/foerderung/gemeinschaftsaufgabe-agrarstruktur.html – HTTP 404 – betrifft: gak-agrar
+- https://www.ilb.de/de/wirtschaft/zuschüsse/gruendung-innovativ-grin/ – HTTP 404 – betrifft: grin-gruendung-bb
+- https://www.ffa.de/foerderung.html – HTTP 404 – betrifft: filmfoerderung-ffa
+- https://www.vdb-info.de/mitglieder/buergschaftsbanken/ – HTTP 404 – betrifft: buergschaften-buergschaftsbanken
+- https://mlr.baden-wuerttemberg.de/de/unsere-themen/laendlicher-raum/foerderprogramme/elr/ – HTTP 404 – betrifft: elr-bw
+- https://www.vdb-info.de/mitglieder/beteiligungsgesellschaften/ – HTTP 404 – betrifft: wagniskapital-regional
+- https://www.wirtschaft.nrw/tourismus – HTTP 404 – betrifft: tourismusfoerderung-nrw
+- https://www.efre.nrw.de/foerderung/ – HTTP 404 – betrifft: efre-nrw
+- https://www.hwk-berlin.de/foerderung/ – HTTP 404 – betrifft: gruenderinnenkonto-berlin
+- https://wirtschaft.hessen.de/wirtschaft/forschung-und-entwicklung/loewe – HTTP 404 – betrifft: loewe-innovation-he
+- https://www.saarland.de/wirtschaft/ – HTTP 404 – betrifft: saar-innovation, saar-energie
+- https://www.hessen-agentur.de/foerdermittel/ – HTTP 404 – betrifft: hessen-innovationsfoerderung
+- https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kulturstaatsministerin/kulturfoerderung – HTTP 404 – betrifft: ausstellungsfoerderung-bkm
+- https://www.bmel.de/DE/themen/landwirtschaft/eu-agrarpolitik-und-foerderung/direktzahlungen/direktzahlungen_node.html – HTTP 404 – betrifft: gap-direktzahlungen
+- https://www.gruenderland.bayern/startzuschuss/ – HTTP 404 – betrifft: start-zuschuss-by
+- https://um.baden-wuerttemberg.de/de/energie/foerderung/klimaschutz-plus/ – HTTP 404 – betrifft: klimaschutz-plus-bw
+- https://www.digitale-technologien.de/DT/Navigation/DE/ProgrammeProjekte/ – HTTP 404 – betrifft: ki-anwendung-aif
+- https://www.bmv.de/DE/Themen/Digitales/Digitale-Logistik/digitale-logistik.html – HTTP 404 – betrifft: logistik-foerderung-bund
+- https://www.bmv.de/DE/Themen/Gueterverkehr/Binnenschifffahrt/ – HTTP 404 – betrifft: bmdv-binnenschifffahrt
+- https://www.digitale-technologien.de/DT/Navigation/DE/ProgrammeProjekte/AktuelleProgramme/KI_Leuchtturm/ki_leuchtturm.html – HTTP 404 – betrifft: bmwk-ki-leuchttuerme
+- https://www.bmv.de/SharedDocs/DE/Artikel/DG/foerderung-drohnen.html – HTTP 404 – betrifft: bmdv-drohnen-innovationen
+- https://www.saarland.de/muv/foerderung/streuobst – HTTP 404 – betrifft: streuobstwiesen-saarland
+- https://www.eba.bund.de/DE/Themen/Infrastruktur/Gleisanschluesse/gleisanschluesse_node.html – HTTP 404 – betrifft: bmdv-bahn-gueter
+- https://www.bmv.de/SharedDocs/DE/Artikel/StV/radverkehr-foerderung.html – HTTP 404 – betrifft: bmdv-radverkehrsfoerderung
+- https://www.ble.de/DE/Foerderung/AFP/agrarinvestitionsfoerderung_node.html – HTTP 404 – betrifft: agrarinvestitionsfoerderung-aif
+- https://www.bmv.de/SharedDocs/DE/Artikel/WS/schiffbau-foerderung.html – HTTP 404 – betrifft: schiffsneubau-innovativ
+- https://www.ble.de/DE/Foerderung/Tierwohl/tierwohl_node.html – HTTP 404 – betrifft: tierwohl-stallumbau
+- https://www.bmuv.de/foerderung/klimaanpassung – HTTP 404 – betrifft: bmu-klimaanpassung-kommunen
+- https://www.ble.de/DE/Foerderung/EIP-Agri/eip-agri_node.html – HTTP 404 – betrifft: agrar-innovationsfoerderung-ble
+- https://www.bmel.de/DE/themen/laendliche-regionen/eu-foerderung/eler/eler_node.html – HTTP 404 – betrifft: eler-laendlicher-raum
+- https://www.bayernlabo.de/foerderprodukte/modernisierung/ – HTTP 404 – betrifft: bayerisches-modernisierungsprogramm
+- https://www.berlin.de/sen/bjf/foerderung/ – HTTP 404 – betrifft: berliner-projektfonds-kultur
+- https://www.berlin.de/sen/wirtschaft/energie/foerderung/solarplus/ – HTTP 404 – betrifft: berlin-solarplus
+- https://www.zdh.de/themen/digitalisierung/ – HTTP 404 – betrifft: e-business-gutscheine
+- https://www.zdh.de/themen/betriebsfuehrung/foerderung/ – HTTP 404 – betrifft: handwerksbonus-regional
+- https://www.bmel.de/DE/themen/laendliche-regionen/tourismus/tourismus_node.html – HTTP 404 – betrifft: tourismusinfrastruktur-bund
+- https://www.inqa.de/DE/handeln/foerderung/inqa-coaching.html – HTTP 404 – betrifft: inqa-coaching, vier-tage-woche-beratung
+- https://www.bmuv.de/foerderung/ressourceneffizienz – HTTP 404 – betrifft: bmuv-ressourceneffizienz
+- https://www.bmel.de/DE/themen/laendliche-regionen/foerderung/leader.html – HTTP 404 – betrifft: leader-foerderung
+- https://www.wtsh.de/foerderung/digitalbonus-nord/ – HTTP 404 – betrifft: digitalbonus-nord-sh
+- https://www.wtsh.de/foerderung/weiterbildung – HTTP 404 – betrifft: betriebliche-weiterbildung-sh
+- https://www.hamburg.de/kulturbehoerde/foerderung/ – HTTP 404 – betrifft: elbkulturfonds-hamburg
+- https://www.hamburg.de/solarcity – HTTP 404 – betrifft: hamburg-solarcity
+- https://www.bmel.de/ackerbau – HTTP 404 – betrifft: ackerbau-strategie-bmel
+- https://www.hamburg.de/agrar-umwelt – HTTP 404 – betrifft: agrar-umwelt-hh
+- https://www.dbu.de/themen/gruendung/ – HTTP 404 – betrifft: dbu-green-startup
+- https://www.hlnug.de/themen/landwirtschaft-boden/agrarumweltfoerderung.html – HTTP 404 – betrifft: halm-hessen-agrar
+- https://www.kfw-capital.de/zukunftsfonds/ – HTTP 404 – betrifft: zukunftsfonds-startup
+- https://www.smwk.sachsen.de/kulturraeume.html – HTTP 404 – betrifft: kulturraumfoerderung-sachsen
+- https://www.lsb.nrw/sportentwicklung/sportstaetten/sportstättenfoerderung.html – HTTP 404 – betrifft: sportstattenbau-nrw
+- https://mwvlw.rlp.de/foerderung/eulle/ – HTTP 404 – betrifft: eulle-rlp
+- https://www.deutscherimkerbund.de/foerderung/ – HTTP 404 – betrifft: foerderung-imkerei
+- https://www.stmwi.bayern.de/foerderung/handwerk/ – HTTP 404 – betrifft: handwerk-premium-by
+- https://www.stmwi.bayern.de/foerderung/handwerk/meisterpraemie/ – HTTP 404 – betrifft: meister-extra-by
+- https://www.rentenbank.de/foerderprogramme/ – HTTP 404 – betrifft: rentenbank-agrar
+- https://www.eba.bund.de/DE/Themen/Foerderung/KombinierterVerkehr/kombinierterverkehr_node.html – HTTP 404 – betrifft: combined-transport-foerderung
+- https://www.bmuv.de/foerderung/plastikvermeidung – HTTP 404 – betrifft: plastikvermeindung-bmuv
+- https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/ErneuerbareEnergien/eeg_node.html – HTTP 404 – betrifft: eeg-einspeisung
+- https://www.verbraucherzentrale.de/foerderung – HTTP 404 – betrifft: verbraucherschutz-projekte
+- https://www.muenchen.de/energie-foerderung – HTTP 404 – betrifft: muenchen-klimaschutz-fes
+- https://www.stadt-koeln.de/klimaschutz-foerderung – HTTP 410 – betrifft: koeln-klimaschutz
+- https://www.bertelsmann-stiftung.de/foerderung/ – HTTP 404 – betrifft: bertelsmann-stiftung
+- https://www.boeckler.de/foerderung/ – HTTP 404 – betrifft: hans-boeckler-stiftung
+- https://www.forstbw.de/foerderung/ – HTTP 404 – betrifft: waldwirtschaft-bw
+- https://www.fnr.de/foerderung/ – HTTP 404 – betrifft: fnr-nachwachsende-rohstoffe
+- https://www.land.nrw/foerderung/dorferneuerung – HTTP 404 – betrifft: dorferneuerung-nrw
+- https://www.isb.rlp.de/foerderprodukte/beteiligungen/ – HTTP 404 – betrifft: wagniskapital-rlp
+- https://www.schleswig-holstein.de/bildungsurlaub – HTTP 404 – betrifft: bildungsurlaub-sh
+- https://www.gesetze-im-internet.de/pangv/ – HTTP 404 – betrifft: preisauszeichnung
+- https://www.gesetze-im-internet.de/trinkwv_2001/__14b.html – HTTP 404 – betrifft: trinkwasser-legionellen
+- https://www.gesetze-im-internet.de/ifsg/__36a.html – HTTP 404 – betrifft: taetowierer-hygiene
+- https://www.gesetze-im-internet.de/mabv/ – HTTP 404 – betrifft: immobilienmakler-mabv
+- https://www.dguv.de/de/praevention/vorschriften_regeln/dguv_vorschrift_1/index.jsp – HTTP 404 – betrifft: erste-hilfe-einrichtung, sicherheitsbeauftragter
+- https://www.dguv.de/de/leistungen-mitglieder/meldung-unfaelle/index.jsp – HTTP 404 – betrifft: unfallmeldepflicht-bg
+- https://www.dguv.de/de/praevention/vorschriften_regeln/dguv_vorschrift_3/index.jsp – HTTP 404 – betrifft: dguv-v3-elektropruefung
+- https://www.dguv.de/de/praevention/vorschriften_regeln/dguv_regeln/index.jsp – HTTP 404 – betrifft: psa-bereitstellung
+- https://www.dguv.de/de/praevention/vorschriften_regeln/dguv_vorschrift_70/index.jsp – HTTP 404 – betrifft: uvv-fahrzeugpruefung
+- https://www.bzst.de/DE/Unternehmen/Aussenpruefungen/DigitaleSchnittstelleFinanzVerwaltungKassenSysteme/digitaleschnittstellefinanzverwaltungkassensysteme_node.html – HTTP 404 – betrifft: kassenfuehrung-tse
+- https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-f-gase – HTTP 404 – betrifft: f-gase-dichteprüfung, ozon-kuehlmittel-ausstieg
+- https://www.bfarm.de/DE/Medizinprodukte/medizinprodukte_node.html – HTTP 404 – betrifft: medizinprodukte-mdr
+- https://www.zentralverband-friseure.de – Domain nicht auflösbar – betrifft: friseur-hygienevorschriften
+- https://www.vdi.de/richtlinien/details/vdi-6022-blatt-1-raumlufttechnik-hygieneanforderungen – HTTP 404 – betrifft: rlt-lueftungsanlage-wartung
+- https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mutterschutz/mutterschutz.html – HTTP 404 – betrifft: mutterschutz
+- https://www.baua.de/DE/Themen/Arbeitsgestaltung-im-Betrieb/Gefaehrdungsbeurteilung/gefaehrdungsbeurteilung_node.html – HTTP 404 – betrifft: gefaehrdungsbeurteilung
+- https://www.gesetze-im-internet.de/tmg – HTTP 404 – betrifft: reg-tmg
+- https://www.gesetze-im-internet.de/pangv – HTTP 404 – betrifft: reg-pangv
+- https://www.gesetze-im-internet.de/battg – HTTP 404 – betrifft: reg-battg
+- https://www.gesetze-im-internet.de/envkv – HTTP 404 – betrifft: reg-envkv
+- https://www.gesetze-im-internet.de/baeppo – HTTP 404 – betrifft: reg-baeo
+- https://oasis-sperrsystem.de – Domain nicht auflösbar – betrifft: reg-gluestv-3
+- https://www.gesetze-im-internet.de/mabv – HTTP 404 – betrifft: reg-mabv
+- https://www.gesetze-im-internet.de/postg – HTTP 404 – betrifft: reg-postg
+- https://ggl.bund.de – Domain nicht auflösbar – betrifft: sportwetten-glueckspiel-konzession
+- https://www.baua.de/DE/Angebote/Rechtstexte-und-Technische-Regeln/Regelwerk/TRLA/TRLA.html – HTTP 404 – betrifft: laermschutz-ta
+- https://www.baua.de/DE/Angebote/Rechtstexte-und-Technische-Regeln/Regelwerk/TRBS/TRBS1201.html – HTTP 404 – betrifft: feuerloesch-pruefung, druckbehaelter-pruefung
+- https://www.baua.de/DE/Angebote/Regelwerk/Verordnungen/9-ProdSV.html – HTTP 404 – betrifft: maschinenrichtlinie-sicherheit
+
+### Weitergeleitet (54)
+
+- https://www.exist.de/EXIST/Navigation/DE/Gruendungsfoerderung/EXIST-Gruenderstipendium/exist-gruenderstipendium.html – → https://exist.de/ – betrifft: exist-gruenderstipendium
+- https://www.exist.de/EXIST/Navigation/DE/Gruendungsfoerderung/EXIST-Forschungstransfer/exist-forschungstransfer.html – → https://exist.de/ – betrifft: exist-forschungstransfer
+- https://www.exist.de/ – → https://exist.de/ – betrifft: exist-transfer-impact
+- https://www.buergschaftsbanken.de/ – → https://buergschaftsbanken.de/ – betrifft: buergschaftsbank
+- https://www.htgf.de/de/ – → Startseite https://www.htgf.de/ – betrifft: htgf
+- https://www.efre.de/ – → https://www.domainmarkt.de/www.efre.de – betrifft: efre-strukturfonds
+- https://www.progres.nrw.de/ – → https://www.bra.nrw.de/energie-bergbau/foerderprogramme-fuer-klimaschutz-und-energiewende – betrifft: progres-nrw
+- https://www.vdb-info.de/ – → https://vdb.ermoeglicher.de/de/ – betrifft: mbg-beteiligung
+- https://www.gesundheitsforschung-bmbf.de/ – → https://www.gesundheitsforschung-bmftr.de/ – betrifft: gesundheitsforschung-bmbf
+- https://www.stmwi.de/themen/wirtschaft/ – → https://www.stmwi.bayern.de/ – betrifft: meisterpramie-bay, energie-innovationsbonus-bay, gesundheitswirtschaft-bay
+- https://www.baybg.de/ – → https://baybg.com/de/ – betrifft: baybg-beteiligung
+- https://www.integrationsaemter.de/ – → https://www.bih.de/integrationsaemter// – betrifft: inklusionspramie
+- https://www.bmfsfj.de/bmfsfj/themen/familie/kinderbetreuung/betriebliche-kinderbetreuung – → https://fwauth.init-ag.de/connect/Access?AgentCode=000&url=aHR0cDovL3d3dy5ibWJmc2ZqLmJ1bmQuZGUvYm1iZnNmai90aGVtZW4vZmFtaWxpZS9raW5kZXJiZXRyZXV1bmcvYmV0cmllYmxpY2hlLWtpbmRlcmJldHJldXVuZw==&cti= – betrifft: betriebliche-kinderbetreuung-bmbf
+- https://www.bmfsfj.de – → https://www.bmbfsfj.bund.de/ – betrifft: gleichstellung-frauenfoerderplan
+- https://www.exportinitiative-umwelttechnologien.de/ – → https://www.exportinitiative-umweltschutz.de/ – betrifft: exportinitiative-umwelt
+- https://www.bmwk.de/Redaktion/DE/Dossier/gemeinschaftsaufgabe-regionale-wirtschaftsfoerderung.html – → https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/gemeinschaftsaufgabe-regionale-wirtschaftsfoerderung.html – betrifft: grw-gemeinschaftsaufgabe
+- https://www.bmwk.de/Redaktion/DE/Dossier/strukturwandel-kohleregionen.html – → https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/strukturwandel-kohleregionen.html – betrifft: stark-strukturwandel
+- https://ec.europa.eu – → https://commission.europa.eu/select-language?destination=/node/1 – betrifft: reg-art-107
+- https://www.buergschaftsbank.de/ – → https://bw.ermoeglicher.de/de/ – betrifft: bob-buergschaft-bw
+- https://ec.europa.eu/consumers/odr – → https://consumer-redress.ec.europa.eu/site-relocation_en – betrifft: verbraucherstreitbeilegung-hinweis
+- https://www.photonikforschung.de/ – → https://quantensysteme.info/ – betrifft: photonik-foerderung-bmbf
+- https://www.auma.de/de/ausstellen/auslandsveranstaltungen/foerderung – → Startseite https://www.auma.de/ – betrifft: messeprogramm-bund
+- https://biologischevielfalt.bfn.de/bundesprogramm.html – → https://www.bfn.de/thema/bundesprogramm-biologische-vielfalt – betrifft: natur-artenschutz-bmuv
+- https://www.bmuv.de/foerderung/umweltinnovationsprogramm – → https://www.bundesumweltministerium.de/foerderung/ueberblick-foerderung – betrifft: umweltinnovationsprogramm
+- https://www.bmel.de/DE/themen/tiere/tiergesundheit/tiergesundheit_node.html – → https://www.bmleh.de/DE/themen/tiere/tiergesundheit/tiergesundheit_node.html – betrifft: tierhaltung-veterinaerueberwachung
+- https://www.dehoga-bundesverband.de/foerderung/ – → https://www.dehoga.de/ – betrifft: dehoga-modernisierung
+- https://www.bmel.de – → https://www.bmleh.de/DE/Home/home_node.html – betrifft: oekologischer-landbau-zertifizierung
+- https://www.loewe.hessen.de/foerderung/kmu-gutscheine – → https://wissenschaft.hessen.de/Forschen/Landesprogramm-LOEWE – betrifft: loewe-innovationsgutschein-he
+- https://www.bundesprogramm.de/ – → https://www.oekolandbau.de/oeko-foerderung/bundesprogramm/ – betrifft: oeko-landbau-foerderung
+- https://www.sovereigntechfund.de/ – → https://www.sovereign.tech/ – betrifft: open-source-foerderung
+- https://www.stift-thueringen.de/ – → https://www.stiftung-innovation.de/ – betrifft: stift-thueringen
+- https://www.vds.de – → https://vds.de/ – betrifft: sprinkleranlage-pruefung
+- https://www.bak.de – → https://bak.de/ – betrifft: architekt-berufspflichten
+- https://dguv.de – → https://www.dguv.de/de/index.jsp – betrifft: reg-dguv, reg-sgb-vii-2
+- https://psvag.de – → https://www.psvag.de/ – betrifft: reg-betravg-2
+- https://soka-bau.de – → https://www.soka-bau.de/ – betrifft: reg-brtv
+- https://bundesfinanzministerium.de – → https://www.bundesfinanzministerium.de/Web/DE/Home/home.html – betrifft: reg-ustg, reg-gobd, reg-minstg, reg-ustg-5, reg-sgb
+- https://zoll.de – → https://www.zoll.de/DE/Home/home_node.html – betrifft: reg-uzk
+- https://elster.de – → https://www.elster.de/eportal/start – betrifft: reg-ustg-4
+- https://bsi.bund.de – → https://www.bsi.bund.de/DE/Home/home_node.html – betrifft: reg-nis, reg-bsig
+- https://bbk.bund.de – → https://www.bbk.bund.de/DE/Home/home_node.html – betrifft: reg-kritis-dachg
+- https://dehst.de – → https://www.dehst.de/DE/Home/home_node.html – betrifft: reg-rl
+- https://bafa.de – → https://www.bafa.de/DE/Home/home_node.html – betrifft: reg-edl-g, reg-dual-use-vo
+- https://marktstammdatenregister.de – → https://www.marktstammdatenregister.de/MaStR – betrifft: reg-mastrv
+- https://bundesnetzagentur.de – → https://www.bundesnetzagentur.de/DE/Home/home_node.html – betrifft: reg-msbg
+- https://transparenzregister.de – → https://www.transparenzregister.de/ – betrifft: reg-gwg-2
+- https://bundesaerztekammer.de – → https://www.bundesaerztekammer.de/ – betrifft: reg-rilibaek
+- https://dakks.de – → https://www.dakks.de/de/home.html – betrifft: reg-iso
+- https://ulak.de – → https://www.soka-bau.de/ – betrifft: reg-ulak-tv
+- https://dfb.de – → https://www.dfb.de/ – betrifft: reg-dfb-spielervermittlero, reg-dfb-spielervermittlero-2
+- https://www.bll.de – → https://www.lebensmittelverband.de/de/ – betrifft: haccp-schulung-personal
+- https://www.antidiskriminierungsstelle.de – → https://www.antidiskriminierungsstelle.gov.de/DE/startseite/startseite-node.html – betrifft: nicht-diskriminierung-stellenausschreibung
+- https://www.bmg.bund.de – → https://www.bundesgesundheitsministerium.de/ – betrifft: pflegeheim-personalschluessel-heimrecht
+- https://www.bmj.de – → https://www.bmjv.de/DE/Startseite/Startseite_node.html – betrifft: zahlungsverzug-geschaeftsverkehr
+
+### Nicht prüfbar (34)
+
+- https://www.mikrokreditfonds.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: mikrokreditfonds
+- https://www.startup-bw.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: start-bw-preseed
+- https://www.gruenderstipendium.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: gsp-bay
+- https://www.sab.de/foerderung/wirtschaft/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: sab-mittelstand-sn, sab-innovationsassistent, efre-sachsen, sab-buergschaft-sn, sachsen-digital-zuschuss
+- https://www.sab.de/foerderung/gruendung/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: sab-gruenderpramie-sn
+- https://www.sab.de/foerderung/unternehmen/gruendung/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: innostart-sachsen
+- https://www.sab.de/foerderung/unternehmen/land-forstwirtschaft/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: teichwirtschaft-sachsen
+- https://www.bmbf.de/bmbf/de/forschung/grundlagenforschung/kmu-innovativ/kmu-innovativ_node.html – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bmbf-kmu-innovativ, kmu-innovativ-material, kmu-innovativ-pharma, kmu-innovativ-ikt
+- https://www.bmbf.de/bmbf/de/forschung/transfer-und-innovation/validierung/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bmbf-validierung
+- https://www.bmbf.de/bmbf/de/bildung/berufliche-bildung/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bmbf-berufsbildung
+- https://www.bmbf.de/bmbf/de/forschung/soziale-innovationen/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: soziale-innovation-bmbf
+- https://www.bmbf.de/bmbf/de/forschung/gesundheitsforschung/pflegeinnovationen/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: pflegeinnovationen-bmbf
+- https://www.bmbf.de/bmbf/de/forschung/quantentechnologien/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bmbf-quantentechnologien
+- https://www.bmbf.de/bmbf/de/forschung/biooekonomiestrategie/kreislaufwirtschaft/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bmbf-kreislaufwirtschaft
+- https://www.mbg-bw.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: mbg-bw
+- https://www.bmbf.de/bmbf/de/forschung/biooekonomiestrategie/forschung-fuer-lebensmittel/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: bundesfoerderung-lebensmittel
+- https://www.bmbf.de – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: ausbildungsvertrag-mindestverguetung
+- https://www.gamefunding.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: digitale-spielefoerderung
+- https://www.bundesregierung.de/breg-de/bundesregierung/staatsministerin-fuer-kultur-und-medien – read ECONNRESET – betrifft: kreativwirtschaft-foerderung
+- https://www.potentialberatung-nrw.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: esf-weiterbildung-nrw
+- https://www.breitbandbuero.de/foerderung/gigabitprogramm/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: breitbandausbau-bund
+- https://www.kompass-weiterbildung.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: kompass-soloselbststaendige
+- https://www.interreg-nordsee.eu/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: interreg-b-nordsee
+- https://www.kreativwirtschaft.de/foerderung/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: kreativ-transfer
+- https://www.frankfurt.de/klimabonus – HTTP 403 – betrifft: frankfurt-klimabonus
+- https://www.wirtschaft.nrw.de/wirtschaft/foerderung/rwp – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: regionales-wirtschaftsfoerderung-nrw
+- https://echa.europa.eu/de/regulations/reach/understanding-reach – HTTP 403 – betrifft: reach-sicherheitsdatenblatt
+- https://echa.europa.eu/de/regulations/clp/understanding-clp – HTTP 403 – betrifft: clp-gefahrstoffkennzeichnung
+- https://echa.europa.eu – HTTP 403 – betrifft: reg-eu-vo-14, reg-eu-vo-15, reg-art-9, reg-reach
+- https://www.bundesfachstelle-barrierefreiheit.de/ – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: barrierefreiheit-kundenverkehr
+- https://minijob-zentrale.de – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: reg-sgb-iv-2
+- https://efrag.eu – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: reg-esrs
+- https://www.bmvi.de – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: taxiunternehmen-konzession-p-schein
+- https://www.bundeskartellamt.de – robots.txt nicht abrufbar – Host wird nicht abgefragt – betrifft: geldbusse-kartellrecht-selbstanzeige

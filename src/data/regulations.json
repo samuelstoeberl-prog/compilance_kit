@@ -2793,13 +2793,7 @@
         "alle"
       ]
     },
-    "hat_dokument_generator": false,
-    "aenderungshinweis": {
-      "typ": "link",
-      "erkannt_am": "2026-11-29",
-      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
-      "quelle_url": "https://www.bundesnetzagentur.de/"
-    }
+    "hat_dokument_generator": false
   },
   {
     "id": "reg-verpackg",
@@ -10202,7 +10196,13 @@
       ]
     },
     "hat_dokument_generator": false,
-    "dokument_typ": null
+    "dokument_typ": null,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-12-08",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (Domain nicht auflösbar).",
+      "quelle_url": "https://ggl.bund.de/"
+    }
   },
   {
     "id": "architektenhonorar-hoai",
