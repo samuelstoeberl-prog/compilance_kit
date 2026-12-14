@@ -9250,7 +9250,13 @@
       ]
     },
     "hat_dokument_generator": false,
-    "dokument_typ": null
+    "dokument_typ": null,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-12-14",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bundesnetzagentur.de/"
+    }
   },
   {
     "id": "pflegezeit-freistellung-gesetz",
@@ -9657,7 +9663,13 @@
       ]
     },
     "hat_dokument_generator": false,
-    "dokument_typ": null
+    "dokument_typ": null,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-12-14",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bundesnetzagentur.de/"
+    }
   },
   {
     "id": "umsatzsteuer-istversteuerung",
@@ -10050,7 +10062,13 @@
       ]
     },
     "hat_dokument_generator": false,
-    "dokument_typ": null
+    "dokument_typ": null,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-12-14",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (HTTP 404).",
+      "quelle_url": "https://www.bundesnetzagentur.de/"
+    }
   },
   {
     "id": "apothekenbot-botendienst-dokumentation",
@@ -10202,7 +10220,13 @@
       ]
     },
     "hat_dokument_generator": false,
-    "dokument_typ": null
+    "dokument_typ": null,
+    "aenderungshinweis": {
+      "typ": "link",
+      "erkannt_am": "2026-12-14",
+      "text": "Die verlinkte Quelle ist nicht mehr erreichbar (Domain nicht auflösbar).",
+      "quelle_url": "https://ggl.bund.de/"
+    }
   },
   {
     "id": "architektenhonorar-hoai",
